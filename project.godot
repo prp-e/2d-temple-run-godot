@@ -7,3 +7,4 @@ config/icon="res://assets/coin.png"
 
 [display]
 window/size/viewport_width=480
+window/size/viewport_height=270
