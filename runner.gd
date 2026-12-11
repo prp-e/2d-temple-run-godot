@@ -162,3 +162,4 @@ func spawn_pattern(speed: float) -> void:
 	if kind == last_kind and repeat_count >= 2:
 		kind = (kind + rng.randi_range(1, 2)) % 3
 	repeat_count = repeat_count + 1 if kind == last_kind else 1
+	last_kind = kind
