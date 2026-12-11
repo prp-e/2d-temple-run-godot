@@ -12,3 +12,4 @@ From a terminal, run:
 godot --path ~/w/2d-temple-run-godot --editor
 ```
 
+- **Enter** starts a run, resumes after pausing, or starts over.
