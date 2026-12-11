@@ -253,6 +253,7 @@ func run_speed() -> float:
 	var practice_speed := START_SPEED + minf(elapsed, TUTORIAL_LENGTH) * 0.34
 	return lerpf(practice_speed, MAX_SPEED, 1.0 - exp(-chase_time / 105.0))
 
+
 func spawn_tutorial() -> void:
 	while tutorial_wave < TUTORIAL_WAVES.size() and elapsed >= TUTORIAL_WAVES[tutorial_wave][0]:
 		var kind: int = TUTORIAL_WAVES[tutorial_wave][1]
