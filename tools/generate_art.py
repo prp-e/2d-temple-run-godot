@@ -118,6 +118,7 @@ def canopy(layer, palette):
                 drift = side * roll.randrange(8, 27)
                 tip = (x + lean + drift, crown + roll.randrange(0, 31))
                 root = (x + lean / 2, tip[1] + roll.randrange(14, 33))
+                elbow = ((root[0] + tip[0]) / 2, tip[1] + 8)
 ground.save("ground")
 
 log=Canvas(44,30)
