@@ -172,6 +172,7 @@ func run_speed() -> float:
 	var chase_time := maxf(0.0, elapsed - TUTORIAL_LENGTH)
 	return minf(START_SPEED + minf(elapsed, TUTORIAL_LENGTH) * 0.34 + chase_time * 0.98, MAX_SPEED)
 
+func spawn_tutorial() -> void:
 func spawn_pattern(speed: float) -> void:
 	var kind := rng.randi_range(Kind.LOG, Kind.ROPE)
 	if kind == last_kind and repeat_count >= 2:
