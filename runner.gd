@@ -88,6 +88,7 @@ func _input(event: InputEvent) -> void:
 	if mode == Mode.PAUSED:
 		if event is InputEventMouseMotion:
 			var hovered := pause_option_at(get_local_mouse_position())
+			if hovered >= 0:
 	if event is not InputEventKey or event.echo:
 		return
 	if event.physical_keycode == KEY_DOWN:
