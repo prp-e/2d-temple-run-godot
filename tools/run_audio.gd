@@ -27,3 +27,4 @@ func add_player(stream: AudioStream, volume: float, polyphony := 1) -> AudioStre
 	player.max_polyphony = polyphony
 	add_child(player)
 	return player
+
