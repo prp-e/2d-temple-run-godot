@@ -1,3 +1,4 @@
+# Mystery of Amazonia
 
 An original side-scrolling pixel-art endless runner. An explorer flees a flame-crowned jungle demon while collecting gold along the trail.
 
