@@ -146,3 +146,4 @@ for row,count in enumerate((8,4,4,1)):
         if row==0:
             s=round(11*math.sin(phase))
             knees=[(hip[0]+s+3,hip[1]+6),(hip[0]-s+3,hip[1]+6)]
+            feet=[(hip[0]+s-3,53-max(0,-s)//2),(hip[0]-s-3,53-max(0,s)//2)]
