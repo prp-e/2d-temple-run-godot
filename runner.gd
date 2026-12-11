@@ -271,7 +271,6 @@ func _draw() -> void:
 			draw_overlay("The spirit caught you", "ENTER   Run again")
 
 func draw_world(scroll: float, sun: float) -> void:
-		var x := fposmod(index * 159.0 - scroll * 0.28, W)
 		var y := 95.0 + fposmod(index * 37.0 + animation * 4.0, 122.0)
 		var flicker := 0.42 + sin(animation * 3.2 + index) * 0.26
 		draw_rect(Rect2(floorf(x), floorf(y), 1, 1), Color(0.96, 0.75, 0.4, flicker))
