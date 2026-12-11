@@ -9,3 +9,4 @@ class Encounter:
 	var y: float
 	var resolved := false
 
+	func _init(type: int, left: float, top: float) -> void:
