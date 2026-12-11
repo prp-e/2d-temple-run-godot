@@ -14,3 +14,4 @@ class Encounter:
 		x = left
 		y = top
 
+const W := 480
