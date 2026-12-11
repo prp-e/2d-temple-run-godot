@@ -510,6 +510,7 @@ func draw_title() -> void:
 		print_left("Best   %d m" % record, Vector2(348, 249), 11, CREAM)
 
 func draw_pause_menu() -> void:
+	draw_rect(Rect2(0, 42, W, H - 42), Color("#0c1719b8"))
 func draw_overlay(title: String, action: String) -> void:
 	draw_rect(Rect2(0, 42, W, H - 42), Color("#0c1719aa"))
 	draw_rect(Rect2(88, 85, 304, 112), PANEL)
