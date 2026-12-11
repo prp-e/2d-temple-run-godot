@@ -88,7 +88,6 @@ for i in range(3):
 
 sky.save("sky")
 
-        if layer==0: continue
         if rr.random()<.30:
             top=y-rr.randrange(18,65)
             c.poly([(x-4,243),(x+3,top),(x+7,top+9),(x+10,235)],palette[0])
