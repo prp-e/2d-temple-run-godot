@@ -231,3 +231,4 @@ func _draw() -> void:
 			draw_title()
 		Mode.PAUSED:
 			draw_overlay("Trail paused", "ENTER / P   Resume")
+		Mode.OVER:
