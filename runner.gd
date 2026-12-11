@@ -78,3 +78,4 @@ func _input(event: InputEvent) -> void:
 		return
 	if event.physical_keycode == KEY_DOWN:
 		slide_held = event.pressed
+	if not event.pressed:
