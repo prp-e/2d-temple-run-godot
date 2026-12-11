@@ -139,6 +139,7 @@ func pause_run() -> void:
 func menu_visible() -> bool:
 	return mode == Mode.PAUSED or mode == Mode.OVER
 
+func menu_actions() -> Array:
 func handle_pause_key(key: int) -> void:
 	match key:
 		KEY_UP:
