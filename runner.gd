@@ -149,3 +149,4 @@ func step_run(delta: float) -> void:
 			continue
 		item.resolved = true
 		if item.kind == Kind.COIN:
+			coins += 1
