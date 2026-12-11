@@ -320,6 +320,7 @@ func draw_encounters(sun: float) -> void:
 func draw_coin(pos: Vector2, width: float = 1.0) -> void:
 	draw_texture_rect(COIN, Rect2(pos.x + 8.0 * (1.0 - width), pos.y, 16.0 * width, 16), false)
 
+func draw_fire(pos: Vector2) -> void:
 
 func draw_actors(sun: float) -> void:
 	var chase := float(3 - health) * 13.0
