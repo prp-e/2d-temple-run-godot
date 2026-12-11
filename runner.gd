@@ -75,3 +75,4 @@ func _notification(what: int) -> void:
 
 func _input(event: InputEvent) -> void:
 	if event is not InputEventKey or event.echo:
+		return
