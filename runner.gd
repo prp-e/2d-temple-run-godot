@@ -655,7 +655,6 @@ func draw_tutorial() -> void:
 	print_center(message, 256, 11, CREAM)
 
 func draw_title() -> void:
-	draw_rect(Rect2(32, 45, 16, 2), GOLD)
 	print_left("JUNGLE ENDLESS RUNNER", Vector2(54, 50), 9, GOLD)
 	print_left("EMBERBOUND", Vector2(31, 84), 29, CREAM)
 	print_left("Outrun the spirit. Take the gold.", Vector2(33, 105), 11, FADED)
