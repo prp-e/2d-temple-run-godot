@@ -5,3 +5,4 @@ config/name="Emberbound"
 run/main_scene="res://main.tscn"
 config/icon="res://assets/coin.png"
 
+[display]
