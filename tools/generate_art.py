@@ -43,6 +43,7 @@ class Canvas:
         for index in range(length + 1):
             t = index / length
             x = a[0] + (b[0] - a[0]) * t
+            y = a[1] + (b[1] - a[1]) * t
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
