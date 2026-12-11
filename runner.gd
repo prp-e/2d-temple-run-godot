@@ -142,3 +142,4 @@ func step_run(delta: float) -> void:
 	spacing -= travel
 	if spacing <= 0.0:
 		spawn_pattern(speed)
+	var body := player_bounds()
