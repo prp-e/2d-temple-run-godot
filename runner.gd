@@ -416,6 +416,7 @@ func draw_fire(pos: Vector2) -> void:
 		draw_rect(Rect2(pos + spark, Vector2(0.7, 0.7)), Color(1, 0.61, 0.25, 1.0 - life))
 
 func draw_actors(sun: float, visual_foot: float) -> void:
+	var tint := Color("#d0cbe8").lerp(Color("#fff8e9"), sun)
 	if mode == Mode.OVER:
 		spirit_x = PLAYER - 91.0
 	if mode == Mode.TITLE:
