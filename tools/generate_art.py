@@ -56,6 +56,7 @@ class Canvas:
     def save(self, name):
         def chunk(tag, data):
             return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data))
+        raw = b"".join(b"\0" + row for row in self.rows)
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
