@@ -159,6 +159,7 @@ func front_actions() -> Array:
 	return ["Motion: " + motion, "Display: " + display, "Back"]
 
 func front_option_bounds(index: int) -> Rect2:
+	return Rect2(26.0, 120.0 + index * 27.0, 140.0, 25.0)
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
