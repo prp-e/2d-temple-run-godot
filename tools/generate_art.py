@@ -126,3 +126,4 @@ rope.save("rope")
 coins=Canvas(16*6,16)
 for f,w in enumerate((13,10,5,3,6,10)):
     c=Canvas(16,16); x=(16-w)//2
+    c.oval(x,1,w,14,"8a492a")
