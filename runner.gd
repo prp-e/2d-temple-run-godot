@@ -150,3 +150,4 @@ func step_run(delta: float) -> void:
 		item.resolved = true
 		if item.kind == Kind.COIN:
 			coins += 1
+			pickup_time = 0.24
