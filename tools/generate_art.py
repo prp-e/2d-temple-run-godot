@@ -123,3 +123,4 @@ for x,y in [(9,47),(17,49),(25,51),(33,49),(41,47)]:
     rope.rect(x-3,y+6,3,2,"e2644d")
 rope.save("rope")
 
+coins=Canvas(16*6,16)
