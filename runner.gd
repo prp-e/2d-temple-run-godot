@@ -83,6 +83,7 @@ func _ready() -> void:
 	var save := ConfigFile.new()
 	if save.load(SAVE_PATH) == OK:
 		record = maxi(0, int(save.get_value("run", "record", 0)))
+		reduced_motion = bool(save.get_value("accessibility", "reduced_motion", true))
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_APPLICATION_FOCUS_OUT:
