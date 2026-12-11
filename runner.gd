@@ -300,3 +300,4 @@ func draw_actors(sun: float) -> void:
 	var x := 386.0 if mode == Mode.TITLE else PLAYER
 	var pos := Vector2(x - 29.0, floorf(foot) - 54.0)
 	frame(RUNNER, pos, Vector2i(56, 56), column, row, tint)
+	if pickup_time > 0.0:
