@@ -561,7 +561,6 @@ func draw_pause_menu() -> void:
 	var actions := menu_actions()
 	var footer_y := 119.0 + actions.size() * 29.0
 	draw_rect(Rect2(0, 42, W, H - 42), Color("#0c1719b8"))
-	draw_rect(Rect2(94, 60, 292, 157), PANEL)
 	draw_line(Vector2(94, 60), Vector2(386, 60), GOLD)
 	print_center("Trail paused", 89, 22, CREAM)
 	print_center("%d m   /   %d gold" % [meters(), coins], 102, 9, FADED)
