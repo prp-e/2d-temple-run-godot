@@ -33,3 +33,4 @@ func play_cue(cue: Cue) -> void:
 		cues[cue].play()
 
 func update_fire(proximity: float, delta: float) -> void:
+	if proximity > 0.0 and not fire.playing:
