@@ -224,3 +224,4 @@ func _draw() -> void:
 	if not preview:
 		draw_encounters(sun)
 	draw_actors(sun)
+	if not preview:
