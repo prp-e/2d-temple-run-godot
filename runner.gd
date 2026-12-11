@@ -32,6 +32,7 @@ const MAX_SPEED := 218.0
 const SAVE_PATH := "user://emberbound.cfg"
 const FOREST := preload("res://assets/ember/forest.png")
 const GROUND := preload("res://assets/ember/path.png")
+const FERNS := preload("res://assets/ember/ferns.png")
 const CREAM := Color("#f9e3b8")
 const GOLD := Color("#ffc76f")
 const FADED := Color("#b4bda0")
