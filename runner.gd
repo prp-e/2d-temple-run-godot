@@ -109,3 +109,4 @@ func start_run() -> void:
 	spacing = 200.0
 	health = 3
 	coins = 0
+	hit_time = 0.0
