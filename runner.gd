@@ -134,3 +134,4 @@ func step_run(delta: float) -> void:
 		velocity = -JUMP_SPEED
 		jump_buffer = 0.0
 	jump_buffer = maxf(0.0, jump_buffer - delta)
+	if velocity < 0.0 or foot < FLOOR:
