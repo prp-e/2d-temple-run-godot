@@ -99,3 +99,4 @@ func _input(event: InputEvent) -> void:
 
 func start_run() -> void:
 	mode = Mode.RUN
+	encounters.clear()
