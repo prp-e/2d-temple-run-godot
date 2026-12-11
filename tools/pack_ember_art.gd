@@ -23,3 +23,4 @@ func _initialize() -> void:
 
 func trim(image: Image) -> Image:
 	var first := image.get_size()
+	var last := Vector2i.ZERO
