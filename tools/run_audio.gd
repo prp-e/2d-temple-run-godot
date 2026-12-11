@@ -59,3 +59,4 @@ func update_fire(proximity: float, delta: float) -> void:
 
 func update_music(in_run: bool, obscured: bool, delta: float) -> void:
 	var target_db := -25.0 if obscured else (-21.0 if in_run else -17.0)
+	music.volume_db = lerpf(music.volume_db, target_db, 1.0 - exp(-delta * 3.5))
