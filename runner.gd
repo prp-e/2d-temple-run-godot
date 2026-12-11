@@ -205,3 +205,4 @@ func take_hit() -> void:
 		return
 	mode = Mode.OVER
 	record = maxi(record, meters())
+	var save := ConfigFile.new()
