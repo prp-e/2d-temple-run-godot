@@ -20,3 +20,4 @@ edit/trim=false
 edit/normalize=false
 edit/loop_mode=0
 edit/loop_begin=0
+edit/loop_end=-1
