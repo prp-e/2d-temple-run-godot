@@ -210,3 +210,4 @@ func take_hit() -> void:
 	save.save(SAVE_PATH)
 
 func meters() -> int:
+	return int(distance / 7.0)
