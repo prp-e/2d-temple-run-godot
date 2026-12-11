@@ -271,7 +271,6 @@ func _draw() -> void:
 			draw_overlay("The spirit caught you", "ENTER   Run again")
 
 func draw_world(scroll: float, sun: float) -> void:
-	draw_texture_rect(SKY, Rect2(0, 0, W, H), false, sky_tint)
 	if sun < 0.55:
 		for index in range(40):
 			var x := float((index * 137 + 41) % W)
