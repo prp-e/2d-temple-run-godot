@@ -443,6 +443,7 @@ func draw_actors(sun: float, visual_foot: float) -> void:
 	if pickup_time > 0.0:
 		print_left("+1", Vector2(x + 13.0, visual_foot - 44.0 - (0.24 - pickup_time) * 31.0), 10, GOLD)
 
+
 func frame(sheet: Texture2D, pos: Vector2, size: Vector2i, column: int, row := 0, tint := Color.WHITE) -> void:
 	var cell := Vector2(size)
 	draw_texture_rect_region(sheet, Rect2(pos, cell), Rect2(Vector2(column, row) * cell * ART_SCALE, cell * ART_SCALE), tint)
