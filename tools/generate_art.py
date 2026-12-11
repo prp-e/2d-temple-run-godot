@@ -54,3 +54,4 @@ sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
     c=Canvas(480,270)
+    palette=[("466c60","53796a","72917a"),("244d47","2e6153","3c7160"),("123b37","195249","28604c")][layer]
