@@ -264,3 +264,4 @@ func draw_encounters(sun: float) -> void:
 		var pos := Vector2(floorf(item.x), item.y)
 		match item.kind:
 			Kind.LOG:
+				draw_texture(LOG, pos, tint)
