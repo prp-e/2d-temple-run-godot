@@ -366,6 +366,7 @@ func draw_tutorial() -> void:
 		message = "HOLD DOWN   Slide beneath the rope"
 	if elapsed >= 45.0:
 		message = "SPACE   Jump the trunk and the fire ahead"
+	if elapsed >= 55.0:
 
 func draw_title() -> void:
 	draw_rect(Rect2(0, 0, W, H), Color("#101d2055"))
