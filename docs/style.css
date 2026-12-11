@@ -81,3 +81,4 @@ kbd { font: inherit; font-weight: 650; }
 }
 
 @media (max-width: 365px) {
+  .site-header { align-items: flex-start; }
