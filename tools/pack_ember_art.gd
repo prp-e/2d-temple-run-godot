@@ -58,3 +58,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 			widest = maxi(widest, sprite.get_width())
 		var height := 252 if basename == "demon" else (57 if row == 2 else 158)
 		var scale := minf(float(height) / tallest, float(size.x - 12) / widest)
+		for col in range(grid.x):
