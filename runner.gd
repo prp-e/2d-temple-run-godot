@@ -190,3 +190,4 @@ func player_bounds() -> Rect2:
 func encounter_bounds(item: Encounter) -> Rect2:
 	match item.kind:
 		Kind.LOG:
+			return Rect2(item.x + 7.0, FLOOR - 16.0, 32.0, 16.0)
