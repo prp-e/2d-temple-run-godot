@@ -262,6 +262,7 @@ func step_run(delta: float) -> void:
 		foot = minf(FLOOR, foot + velocity * delta)
 		if foot >= FLOOR:
 			velocity = 0.0
+			audio.play_cue(RunAudio.Cue.LAND)
 	if elapsed < TUTORIAL_LENGTH:
 		spawn_tutorial()
 	else:
