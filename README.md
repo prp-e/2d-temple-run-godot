@@ -7,3 +7,4 @@ An original side-scrolling pixel-art endless runner. An explorer flees a flame-c
 Import `project.godot` in Godot 4.7 and press **F6** with the main scene open or **F5** from the editor.
 
 From a terminal, run:
+
