@@ -319,3 +319,4 @@ func draw_hud() -> void:
 	draw_rect(Rect2(222, 28, 54.0 * daylight(), 4), GOLD)
 	print_left("SPIRIT", Vector2(373, 28), 9, FADED)
 	for index in range(3):
+		var color := RED if index < health else Color("#3d5147")
