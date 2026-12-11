@@ -189,6 +189,7 @@ func activate_front_option(index: int) -> void:
 	if mode == Mode.OPTIONS:
 		match index:
 			0:
+				toggle_motion()
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
