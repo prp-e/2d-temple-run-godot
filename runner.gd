@@ -243,3 +243,4 @@ func draw_world(scroll: float, sun: float) -> void:
 			var x := float((index * 137 + 41) % W)
 			var y := float(37 + (index * 47) % 98)
 			draw_rect(Rect2(x, y, 1, 1), Color(0.83, 0.9, 1.0, (0.55 - sun) * 1.6))
+	for layer in range(JUNGLE.size()):
