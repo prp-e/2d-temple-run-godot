@@ -457,7 +457,6 @@ func draw_fire(pos: Vector2) -> void:
 	var height := 35.0 + heat * 1.6
 	draw_circle(pos + Vector2(18, 30), 20.0 + heat, Color(1.0, 0.42, 0.14, 0.08))
 	draw_texture_rect(FIRE, Rect2(pos.x, FLOOR - height, 36, height), false)
-	for index in range(7):
 		var life := fposmod(animation * 1.5 + index * 0.29, 1.0)
 		var spark := Vector2(6.0 + index * 3.7 + sin(life * 4.0 + index) * 4.0, 27.0 - life * 33.0)
 		draw_rect(Rect2(pos + spark, Vector2(0.7, 0.7)), Color(1, 0.61, 0.25, 1.0 - life))
