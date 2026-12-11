@@ -74,3 +74,4 @@ kbd { font: inherit; font-weight: 650; }
   .hero-art { position: relative; inset: auto; height: clamp(14rem, 56vw, 24rem); }
   .hero-art img { object-position: 72% 46%; }
   .hero-art::after { background: linear-gradient(0deg, var(--night) 0%, transparent 42%); }
+  .hero-copy { position: relative; padding: 0 .35rem 2.2rem; margin-top: -1.6rem; }
