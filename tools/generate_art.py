@@ -18,6 +18,7 @@ class Canvas:
         if left >= right or top >= bottom:
             return
         stripe = rgba * (right - left)
+        for row in self.rows[top:bottom]:
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
