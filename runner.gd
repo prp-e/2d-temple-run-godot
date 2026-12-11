@@ -399,6 +399,7 @@ func draw_encounters(sun: float, interpolation_offset: float) -> void:
 				draw_texture_rect(ROPE, Rect2(rope_top, Vector2(52, 32)), false, tint)
 			Kind.COIN:
 				if not item.resolved:
+					var spin := maxf(0.19, absf(cos(animation * 5.7 + pos.x * 0.02)))
 					draw_coin(pos, spin)
 
 func draw_coin(pos: Vector2, width: float = 1.0) -> void:
