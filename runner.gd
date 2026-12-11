@@ -173,6 +173,7 @@ func handle_front_mouse(event: InputEventMouse) -> void:
 			activate_front_option(index)
 		return
 
+
 func pause_run() -> void:
 	mode = Mode.PAUSED
 	pause_selection = 0
