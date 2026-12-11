@@ -255,3 +255,4 @@ func draw_world(scroll: float, sun: float) -> void:
 
 func wrap_layer(texture: Texture2D, scroll: float, tint: Color) -> void:
 	var x := -floorf(fposmod(scroll, W))
+	draw_texture(texture, Vector2(x, 0), tint)
