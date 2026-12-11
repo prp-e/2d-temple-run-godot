@@ -75,6 +75,7 @@ var previous_foot := FLOOR
 var demon_x := 7.0
 var pause_selection := 0
 var reduced_motion := true
+var audio := RunAudio.new()
 
 func _ready() -> void:
 	rng.randomize()
