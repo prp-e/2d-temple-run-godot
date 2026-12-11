@@ -148,6 +148,7 @@ func _input(event: InputEvent) -> void:
 			if mode == Mode.RUN:
 				pause_run()
 
+
 func pause_run() -> void:
 	mode = Mode.PAUSED
 	pause_selection = 0
