@@ -135,3 +135,4 @@ for f,w in enumerate((13,10,5,3,6,10)):
 coins.save("coin")
 
 runner=Canvas(56*8,56*4)
+for row,count in enumerate((8,4,4,1)):
