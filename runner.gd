@@ -157,3 +157,4 @@ func step_run(delta: float) -> void:
 				break
 	encounters = encounters.filter(func(item: Encounter) -> bool: return item.x > -70.0)
 
+func spawn_pattern(speed: float) -> void:
