@@ -214,3 +214,4 @@ func meters() -> int:
 
 func daylight() -> float:
 	var cycle := fposmod(elapsed, DAY_LENGTH) / DAY_LENGTH
+	return 0.5 + 0.5 * cos(TAU * cycle)
