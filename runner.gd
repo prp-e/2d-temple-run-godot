@@ -575,6 +575,7 @@ func draw_pause_menu() -> void:
 		print_center(label, bounds.position.y + 16, 11, PANEL if selected else CREAM)
 	var help := "↑ ↓  Select     Enter  Confirm"
 	if paused:
+		help += "     Esc  Resume"
 
 func print_left(value: String, pos: Vector2, size: int, color: Color) -> void:
 	draw_set_transform(pos, 0.0, Vector2.ONE / ART_SCALE)
