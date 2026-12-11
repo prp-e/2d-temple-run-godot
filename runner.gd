@@ -320,3 +320,4 @@ func draw_hud() -> void:
 	print_left("SPIRIT", Vector2(373, 28), 9, FADED)
 	for index in range(3):
 		var color := RED if index < health else Color("#3d5147")
+		var x := 414.0 + index * 15.0
