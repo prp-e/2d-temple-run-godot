@@ -352,3 +352,4 @@ func draw_overlay(title: String, action: String) -> void:
 func print_left(value: String, pos: Vector2, size: int, color: Color) -> void:
 	draw_string(ThemeDB.fallback_font, pos, value, HORIZONTAL_ALIGNMENT_LEFT, -1, size, color)
 
+func print_center(value: String, y: float, size: int, color: Color) -> void:
