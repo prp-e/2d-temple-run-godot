@@ -30,7 +30,6 @@ const JUMP_SPEED := 310.0
 const START_SPEED := 108.0
 const MAX_SPEED := 218.0
 const SAVE_PATH := "user://emberbound.cfg"
-	preload("res://assets/jungle_2.png"),
 	preload("res://assets/jungle_3.png"),
 ]
 const GROUND := preload("res://assets/ground.png")
