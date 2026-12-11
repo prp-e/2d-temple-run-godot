@@ -11,7 +11,6 @@ class Canvas:
         self.w, self.h = width * SCALE, height * SCALE
         self.rows = [bytearray(self.w * 4) for _ in range(self.h)]
 
-sky.oval(362,46,34,32,"f8dfab")
 for i in range(68):
     x,y=rng.randrange(480),rng.randrange(48,193)
     sky.rect(x,y,rng.randrange(3,28),1,"a6a57b55")
