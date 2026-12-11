@@ -327,6 +327,7 @@ func draw_fire(pos: Vector2) -> void:
 	draw_texture_rect(FIRE, Rect2(pos.x, FLOOR - height, 36, height), false)
 	for index in range(7):
 		var life := fposmod(animation * 1.5 + index * 0.29, 1.0)
+		var spark := Vector2(6.0 + index * 3.7 + sin(life * 4.0 + index) * 4.0, 27.0 - life * 33.0)
 
 func draw_actors(sun: float) -> void:
 	var chase := float(3 - health) * 13.0
