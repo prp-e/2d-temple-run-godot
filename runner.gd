@@ -142,7 +142,6 @@ func _input(event: InputEvent) -> void:
 		return
 	match event.physical_keycode:
 		KEY_SPACE:
-			if mode == Mode.TITLE:
 				start_run()
 			elif mode == Mode.RUN:
 				jump_buffer = 0.13
