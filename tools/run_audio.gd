@@ -3,7 +3,6 @@ extends Node
 enum Cue { COIN, JUMP, LAND, HIT, STEP_LEFT, STEP_RIGHT, SLIDE }
 
 const COIN := preload("res://assets/audio/coin.wav")
-const JUMP := preload("res://assets/audio/jump.wav")
 const LAND := preload("res://assets/audio/landing.wav")
 const FIRE := preload("res://assets/audio/fire.ogg")
 
