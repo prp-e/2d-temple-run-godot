@@ -82,3 +82,4 @@ ground=Canvas(480,270)
 ground.rect(0,221,480,49,"142825")
 ground.rect(0,222,480,6,"3b4731")
 ground.rect(0,228,480,8,"253629")
+for i in range(420):
