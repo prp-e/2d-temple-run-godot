@@ -88,7 +88,6 @@ for i in range(3):
 
 sky.save("sky")
 
-            c.oval(x+2,top+2,21,10,palette[2])
     if layer==2:
         for x in [67,248,430]:
             c.rect(x,184,19,45,"294941")
