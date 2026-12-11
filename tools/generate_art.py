@@ -128,3 +128,4 @@ for f,w in enumerate((13,10,5,3,6,10)):
     c=Canvas(16,16); x=(16-w)//2
     c.oval(x,1,w,14,"8a492a")
     c.oval(x,1,w-1 if w>3 else w,12,"f4bb51")
+    c.oval(x+1,2,max(1,w-3),10,"a96330")
