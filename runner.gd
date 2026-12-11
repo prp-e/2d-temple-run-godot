@@ -274,3 +274,4 @@ func draw_encounters(sun: float) -> void:
 					draw_line(top - Vector2(0, 42), top, Color("#7b6648") * tint, 2.0)
 				draw_texture(ROPE, pos, tint)
 			Kind.COIN:
+				if not item.resolved:
