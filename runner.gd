@@ -447,6 +447,7 @@ func draw_world(trail_scroll: float, sun: float) -> void:
 		ground_tint.a = 0.28
 	else:
 		draw_rect(Rect2(0, FLOOR, W, H - FLOOR), Color("#14201d"))
+	wrap_layer(GROUND, trail_scroll, Rect2(0, FLOOR - 2, 119, H - FLOOR + 3), ground_tint)
 	for index in range(0 if reduced_motion else 16):
 		var x := fposmod(index * 159.0 - scroll * 0.26, W)
 		var y := 80.0 + fposmod(index * 37.0 + animation * 3.0, 133.0)
