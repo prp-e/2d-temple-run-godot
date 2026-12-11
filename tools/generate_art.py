@@ -150,3 +150,4 @@ for row,count in enumerate((8,4,4,1)):
         elif row==1: knees=[(21,39),(36,37)]; feet=[(16,34+f),(31,47+f)]
         elif row==2: knees=[(21,43),(35,46)]; feet=[(8+f,52),(44,53)]
         else: knees=[(25,46),(33,45)]; feet=[(23,53),(39,53)]
+        for i,(k,e) in enumerate(zip(knees,feet)):
