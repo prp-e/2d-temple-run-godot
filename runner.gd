@@ -127,6 +127,7 @@ func pause_run() -> void:
 	previous_foot = foot
 
 func handle_pause_key(key: int) -> void:
+	match key:
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
