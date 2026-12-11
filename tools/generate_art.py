@@ -76,6 +76,7 @@ for scan in range(540):
     color = bytes(round(a + (b - a) * t) for a, b in zip((25, 68, 84), (203, 169, 117)))
     sky.rect(0, y, 480, .5, color.hex())
 sky.oval(344, 36, 62, 62, "e0b87d")
+sky.oval(349, 40, 54, 54, "efd29b")
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
