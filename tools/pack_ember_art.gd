@@ -27,3 +27,4 @@ func trim(image: Image) -> Image:
 	for y in range(image.get_height()):
 		for x in range(image.get_width()):
 			var pixel := image.get_pixel(x, y)
+			if pixel.a < 0.10:
