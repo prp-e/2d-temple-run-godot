@@ -38,3 +38,4 @@ func trim(image: Image) -> Image:
 
 func fit_and_align(image: Image, size: Vector2i, limit: Vector2i) -> Image:
 	var scale := minf(float(limit.x) / image.get_width(), float(limit.y) / image.get_height())
+	var extent := Vector2i(Vector2(image.get_size()) * scale)
