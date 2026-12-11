@@ -162,6 +162,7 @@ ground = Canvas(480, 270)
 ground.rect(0, 221, 480, 49, "1c302c")
 ground.rect(0, 222, 480, 6, "776549")
 ground.rect(0, 228, 480, 8, "413f33")
+for i in range(940):
 ground.save("ground")
 
 log=Canvas(44,30)
