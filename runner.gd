@@ -219,3 +219,4 @@ func daylight() -> float:
 func _draw() -> void:
 	var preview := mode == Mode.TITLE
 	var scroll := animation * 22.0 if preview else distance
+	var sun := daylight()
