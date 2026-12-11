@@ -112,3 +112,4 @@ func start_run() -> void:
 	hit_time = 0.0
 	pickup_time = 0.0
 	last_kind = Kind.LOG
+	repeat_count = 1
