@@ -38,3 +38,4 @@ class Canvas:
         (OUT/f"{name}.png").write_bytes(b"\x89PNG\r\n\x1a\n"+chunk(b"IHDR",struct.pack(">IIBBBBB",self.w,self.h,8,6,0,0,0))+chunk(b"IDAT",zlib.compress(raw,9))+chunk(b"IEND",b""))
     def frame(self,src,x,y):
         for j,row in enumerate(src.rows):
+            self.rows[y+j][x*4:(x+src.w)*4]=row
