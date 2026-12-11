@@ -81,3 +81,4 @@ func _input(event: InputEvent) -> void:
 	if not event.pressed:
 		return
 	match event.physical_keycode:
+		KEY_ENTER, KEY_KP_ENTER:
