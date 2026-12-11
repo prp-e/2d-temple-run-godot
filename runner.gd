@@ -326,6 +326,7 @@ func draw_fire(pos: Vector2) -> void:
 	draw_circle(pos + Vector2(18, 30), 20.0 + heat, Color(1.0, 0.42, 0.14, 0.08))
 	draw_texture_rect(FIRE, Rect2(pos.x, FLOOR - height, 36, height), false)
 	for index in range(7):
+		var life := fposmod(animation * 1.5 + index * 0.29, 1.0)
 
 func draw_actors(sun: float) -> void:
 	var chase := float(3 - health) * 13.0
