@@ -123,6 +123,7 @@ def canopy(layer, palette):
                 image.line(elbow, tip, max(.5, width/3), bark)
                 for tuft in range(11):
                     cx = tip[0] + roll.randrange(-15, 15)
+                    cy = tip[1] + roll.randrange(-9, 8)
 ground.save("ground")
 
 log=Canvas(44,30)
