@@ -307,6 +307,7 @@ func _physics_process(delta: float) -> void:
 		step_run(delta)
 
 func _process(delta: float) -> void:
+	if mode == Mode.RUN:
 		animation += delta
 		var pace := (run_speed() - START_SPEED) / (speed_cap() - START_SPEED)
 		var previous_stride := stride_phase
