@@ -47,3 +47,4 @@ nav a:hover, .site-footer a:hover { color: var(--ink); text-decoration: underlin
 
 .trail { display: grid; grid-template-columns: repeat(12, 1fr); align-items: center; gap: clamp(1rem, 2.5vw, 2.5rem); row-gap: clamp(2.2rem, 6vw, 5.4rem); padding-block: clamp(3rem, 8vw, 7rem); }
 .trail h2, .downloads h2 { font-size: clamp(2.15rem, 4vw, 3.6rem); letter-spacing: -.045em; }
+.trail p { margin-top: 1rem; max-width: 33rem; }
