@@ -175,6 +175,7 @@ func run_speed() -> float:
 func spawn_tutorial() -> void:
 	while tutorial_wave < TUTORIAL_WAVES.size() and elapsed >= TUTORIAL_WAVES[tutorial_wave][0]:
 		var kind: int = TUTORIAL_WAVES[tutorial_wave][1]
+		add_pattern(kind, float(W + 20))
 func spawn_pattern(speed: float) -> void:
 	var kind := rng.randi_range(Kind.LOG, Kind.ROPE)
 	if kind == last_kind and repeat_count >= 2:
