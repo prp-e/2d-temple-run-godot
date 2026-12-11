@@ -133,7 +133,6 @@ func _physics_process(delta: float) -> void:
 
 func step_run(delta: float) -> void:
 	elapsed += delta
-	var speed := minf(START_SPEED + elapsed * 1.32, MAX_SPEED)
 	var travel := speed * delta
 	distance += travel
 	hit_time = maxf(0.0, hit_time - delta)
