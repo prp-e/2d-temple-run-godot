@@ -158,3 +158,4 @@ func step_run(delta: float) -> void:
 	encounters = encounters.filter(func(item: Encounter) -> bool: return item.x > -70.0)
 
 func spawn_pattern(speed: float) -> void:
+	var kind := rng.randi_range(Kind.LOG, Kind.ROPE)
