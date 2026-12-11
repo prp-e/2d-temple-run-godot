@@ -100,6 +100,7 @@ def canopy(layer, palette):
     for x in range(-480, 960, 12):
         local = x % 480
         roll = random.Random(1130 + local + layer * 439)
+        base = 136 + layer * 25 + round(16 * math.sin(local * math.tau / 240 + layer))
 ground.save("ground")
 
 log=Canvas(44,30)
