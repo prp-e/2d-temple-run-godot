@@ -50,3 +50,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 		var sprites: Array[Image] = []
 		var tallest := 0
 		var widest := 0
+		for col in range(grid.x):
