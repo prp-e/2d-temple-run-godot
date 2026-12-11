@@ -94,6 +94,7 @@ palettes = [
     ("153733", "235347", "326b56", "4d8364"),
 ]
 
+def canopy(layer, palette):
 ground.save("ground")
 
 log=Canvas(44,30)
