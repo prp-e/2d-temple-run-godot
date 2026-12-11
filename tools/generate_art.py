@@ -174,3 +174,4 @@ for row,count in enumerate((8,4,4,1)):
         c.poly([(x-9,y-7),(x-4,y-11),(x+3,y-10),(x+5,y-8),(x-2,y-6),(x-5,y-3),(x-8,y-2)],"44303a")
         c.rect(x-3,y+6,8,2,"e67156")
         c.line((x-2,y+7),(x-13,y+11+(f%3)),2,"bd584e")
+        runner.frame(c,f*56,row*56)
