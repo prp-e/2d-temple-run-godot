@@ -6,7 +6,6 @@ run/main_scene="res://main.tscn"
 config/icon="res://assets/ember/coin.png"
 
 [display]
-window/size/viewport_height=540
 window/size/window_width_override=1280
 window/size/window_height_override=720
 window/stretch/mode="viewport"
