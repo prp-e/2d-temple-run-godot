@@ -335,3 +335,4 @@ func draw_title() -> void:
 	print_left("EMBERBOUND", Vector2(31, 84), 29, CREAM)
 	print_left("Outrun the spirit. Take the gold.", Vector2(33, 105), 11, FADED)
 	draw_rect(Rect2(33, 120, 115, 24), GOLD)
+	print_left("ENTER   Run", Vector2(44, 136), 12, PANEL)
