@@ -67,3 +67,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 			var offset := Vector2i((size.x - extent.x) / 2, size.y - extent.y - 5)
 			canvas.blit_rect(sprite, Rect2i(Vector2i.ZERO, extent), Vector2i(col, row) * size + offset)
 	save(canvas, basename)
+
