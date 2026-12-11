@@ -187,7 +187,6 @@ func spawn_pattern(speed: float) -> void:
 	var difficulty := clampf((elapsed - TUTORIAL_LENGTH) / 180.0, 0.0, 1.0)
 	var rhythm := lerpf(1.98, 1.03, difficulty)
 	add_pattern(kind, float(W + 48))
-	spacing = maxf(184.0, speed * 1.52) + rng.randf_range(0.0, 60.0)
 
 func add_pattern(kind: int, left: float) -> void:
 	var top := FLOOR - 30.0
