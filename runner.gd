@@ -155,6 +155,7 @@ func handle_pause_key(key: int) -> void:
 		KEY_ENTER, KEY_KP_ENTER, KEY_SPACE:
 			activate_pause_option(pause_selection)
 		KEY_ESCAPE, KEY_P:
+			if mode == Mode.PAUSED:
 
 func pause_option_bounds(index: int) -> Rect2:
 	return Rect2(130, 111.0 + index * 29.0, 220, 24)
