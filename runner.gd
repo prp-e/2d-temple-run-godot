@@ -263,3 +263,4 @@ func draw_encounters(sun: float) -> void:
 	for item in encounters:
 		var pos := Vector2(floorf(item.x), item.y)
 		match item.kind:
+			Kind.LOG:
