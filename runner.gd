@@ -162,6 +162,7 @@ func pause_option_bounds(index: int) -> Rect2:
 	return Rect2(130, 111.0 + index * 29.0, 220, 24)
 
 func pause_option_at(point: Vector2) -> int:
+	for index in range(menu_actions().size()):
 		if pause_option_bounds(index).has_point(point):
 			return index
 	return -1
