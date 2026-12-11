@@ -193,3 +193,4 @@ func encounter_bounds(item: Encounter) -> Rect2:
 			return Rect2(item.x + 7.0, FLOOR - 16.0, 32.0, 16.0)
 		Kind.FIRE:
 			return Rect2(item.x + 7.0, FLOOR - 25.0, 22.0, 25.0)
+		Kind.ROPE:
