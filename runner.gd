@@ -289,3 +289,4 @@ func draw_actors(sun: float) -> void:
 	var row := 0
 	var column := int(animation * 13.0) % 8
 	if foot < FLOOR:
+		row = 1
