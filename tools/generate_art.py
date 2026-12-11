@@ -7,7 +7,6 @@ SCALE = 2
 
 
 class Canvas:
-            self.rows[y+j][x*4:(x+src.w)*4]=row
 
 rng=random.Random(632)
 sky=Canvas(480,270)
