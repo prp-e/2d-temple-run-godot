@@ -346,3 +346,4 @@ func draw_overlay(title: String, action: String) -> void:
 	draw_line(Vector2(88, 85), Vector2(392, 85), GOLD)
 	print_center(title, 116, 22, CREAM)
 	print_center("%d m   /   %d gold   /   Best %d m" % [meters(), coins, maxi(record, meters())], 144, 12, FADED)
+	draw_rect(Rect2(158, 158, 164, 23), GOLD)
