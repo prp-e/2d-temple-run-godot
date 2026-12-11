@@ -10,3 +10,4 @@ func _initialize() -> void:
 	if explorer == null or demon == null or trail == null:
 		push_error("Missing one or more Emberbound source atlases.")
 		quit(1)
+		return
