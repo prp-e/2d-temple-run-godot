@@ -373,6 +373,7 @@ func draw_tutorial() -> void:
 	var remaining := ceili(TUTORIAL_LENGTH - elapsed)
 	draw_rect(Rect2(76, 230, 328, 32), Color("#122321ee"))
 	draw_rect(Rect2(76, 230, 328.0 * elapsed / TUTORIAL_LENGTH, 2), GOLD)
+	print_center("TUTORIAL   %02ds" % remaining, 243, 8, GOLD)
 
 func draw_title() -> void:
 	draw_rect(Rect2(0, 0, W, H), Color("#101d2055"))
