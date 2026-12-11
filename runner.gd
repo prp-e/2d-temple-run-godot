@@ -173,6 +173,7 @@ func start_run() -> void:
 	reset_run()
 	mode = Mode.RUN
 
+func reset_run() -> void:
 	encounters.clear()
 	foot = FLOOR
 	velocity = 0.0
