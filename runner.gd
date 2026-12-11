@@ -135,6 +135,7 @@ func _input(event: InputEvent) -> void:
 		toggle_motion()
 		return
 	if front_menu_visible():
+		handle_front_key(event.physical_keycode)
 	if menu_visible():
 		handle_pause_key(event.physical_keycode)
 		return
