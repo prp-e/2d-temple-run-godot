@@ -60,3 +60,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 		var scale := minf(float(height) / tallest, float(size.x - 12) / widest)
 		for col in range(grid.x):
 			var sprite := sprites[col]
+			var extent := Vector2i(Vector2(sprite.get_size()) * scale)
