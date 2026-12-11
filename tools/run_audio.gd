@@ -57,3 +57,4 @@ func update_fire(proximity: float, delta: float) -> void:
 	if proximity <= 0.0 and fire.volume_linear < 0.001:
 		fire.stop()
 
+func update_music(in_run: bool, obscured: bool, delta: float) -> void:
