@@ -11,3 +11,4 @@ func _initialize() -> void:
 		push_error("Missing one or more Emberbound source atlases.")
 		quit(1)
 		return
+	pack_actor(explorer, Vector2i(4, 4), Vector2i(216, 224), "explorer")
