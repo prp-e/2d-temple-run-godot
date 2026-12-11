@@ -161,3 +161,4 @@ for row,count in enumerate((8,4,4,1)):
         c.rect(hip[0]+2,hip[1]-2,2,2,"f2bd6d")
         swing=round(6*math.cos(phase)) if row==0 else 4
         elbow=(x-7+swing,y+11); hand=(x+1+swing,y+9) if row!=2 else (x+10,y+3)
+        c.line(chest,elbow,4,"a86352"); c.line(elbow,hand,4,"d59471")
