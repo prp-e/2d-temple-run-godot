@@ -152,3 +152,4 @@ func step_run(delta: float) -> void:
 			coins += 1
 			pickup_time = 0.24
 		else:
+			take_hit()
