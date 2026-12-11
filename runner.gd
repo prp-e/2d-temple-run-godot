@@ -207,3 +207,4 @@ func take_hit() -> void:
 	record = maxi(record, meters())
 	var save := ConfigFile.new()
 	save.set_value("run", "record", record)
+	save.save(SAVE_PATH)
