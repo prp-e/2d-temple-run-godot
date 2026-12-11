@@ -419,6 +419,7 @@ func _draw() -> void:
 	if not preview:
 		draw_encounters(sun, camera)
 	draw_actors(sun, visual_foot, lead)
+	draw_foreground(scenery_scroll(trail_scroll), sun)
 	if not preview:
 		draw_hud()
 	match mode:
