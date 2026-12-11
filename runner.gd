@@ -140,6 +140,7 @@ func menu_visible() -> bool:
 	return mode == Mode.PAUSED or mode == Mode.OVER
 
 func menu_actions() -> Array:
+	return PAUSE_ACTIONS if mode == Mode.PAUSED else CAUGHT_ACTIONS
 func handle_pause_key(key: int) -> void:
 	match key:
 		KEY_UP:
