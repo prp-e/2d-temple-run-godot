@@ -565,6 +565,7 @@ func draw_pause_menu() -> void:
 	draw_line(Vector2(94, 60), Vector2(386, 60), GOLD)
 	print_center("Trail paused" if paused else "The spirit caught you", 89, 22, CREAM)
 	print_center("%d m   /   %d gold   /   Best %d m" % [meters(), coins, maxi(record, meters())], 102, 9, FADED)
+	for index in range(actions.size()):
 		var bounds := pause_option_bounds(index)
 		var selected := index == pause_selection
 		draw_rect(bounds, GOLD if selected else Color("#2c413a"))
