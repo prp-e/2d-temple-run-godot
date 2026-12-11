@@ -33,3 +33,4 @@ The source sprite and prop atlases live in `art_source/`. Run `godot --headless 
 ## Sound credits
 
 - Coin pickup uses [Picked Coin Echo](https://opengameart.org/content/picked-coin-echo) by NenadSimic, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- Jump uses jump_04.wav from [Platformer Jumping Sounds](https://opengameart.org/content/platformer-jumping-sounds) by dklon, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
