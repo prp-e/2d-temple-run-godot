@@ -655,6 +655,7 @@ func draw_tutorial() -> void:
 	print_center(message, 256, 11, CREAM)
 
 func draw_title() -> void:
+	draw_texture_rect(TITLE_ART, Rect2(0, 0, W, H), false)
 
 func draw_pause_menu() -> void:
 	var paused := mode == Mode.PAUSED
