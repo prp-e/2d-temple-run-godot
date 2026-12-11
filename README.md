@@ -12,6 +12,7 @@ From a terminal, run:
 godot --path ~/w/2d-temple-run-godot --editor
 ```
 
+- Use the arrow keys and **Enter**, or click, to select **Start Run**, **Options**, or **Quit Game**. Options contains Motion and Display.
 - **Space** jumps over logs and fire.
 - **Down Arrow** slides under ropes while held.
 - **P** or **Escape** opens the pause menu. Use the arrow keys and **Enter**, or click **Resume**, **Back To Main Menu**, or **Quit Game**.
