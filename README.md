@@ -23,3 +23,4 @@ Gold counts toward the run total. Each hit brings the spirit closer, and the thi
 
 `assets/` contains the game's original RGBA pixel art. `tools/generate_art.py` reproduces it with Python 3 and the standard library.
 
+The explorer sheet uses 56 × 56 cells, with one row each for the run, jump, slide, and stumble. The chase spirit uses eight 92 × 76 cells. The coin and fire each use six frames.
