@@ -29,3 +29,4 @@ func add_player(stream: AudioStream, volume: float, polyphony := 1) -> AudioStre
 	return player
 
 func play_cue(cue: Cue) -> void:
+	if not cues.is_empty():
