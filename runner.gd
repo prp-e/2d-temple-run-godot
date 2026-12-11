@@ -278,3 +278,4 @@ func draw_encounters(sun: float) -> void:
 					frame(COIN, pos, Vector2i(16, 16), int(animation * 10.0 + item.x * 0.028 + 12.0) % 6)
 
 func draw_actors(sun: float) -> void:
+	var chase := float(3 - health) * 13.0
