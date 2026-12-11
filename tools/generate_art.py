@@ -110,3 +110,4 @@ for f in range(6):
     c.rect(8+f*3%18,3+f*4%12,2,2,"f1ab56")
     fire.frame(c,f*36,0)
 fire.save("fire")
+
