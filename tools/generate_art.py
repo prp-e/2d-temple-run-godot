@@ -111,3 +111,4 @@ for f in range(6):
     fire.frame(c,f*36,0)
 fire.save("fire")
 
+rope=Canvas(52,70)
