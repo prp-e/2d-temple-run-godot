@@ -170,6 +170,7 @@ func toggle_fullscreen() -> void:
 	window.position = work_area.position + (work_area.size - window.size) / 2
 
 func start_run() -> void:
+	reset_run()
 	mode = Mode.RUN
 	encounters.clear()
 	foot = FLOOR
