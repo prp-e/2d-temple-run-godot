@@ -558,6 +558,7 @@ func draw_title() -> void:
 
 func draw_pause_menu() -> void:
 	var paused := mode == Mode.PAUSED
+	var actions := menu_actions()
 	draw_rect(Rect2(0, 42, W, H - 42), Color("#0c1719b8"))
 	draw_rect(Rect2(94, 60, 292, 157), PANEL)
 	draw_line(Vector2(94, 60), Vector2(386, 60), GOLD)
