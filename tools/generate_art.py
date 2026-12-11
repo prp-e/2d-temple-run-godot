@@ -54,6 +54,7 @@ class Canvas:
             self._rect(round(x * SCALE) + left, round(y * SCALE) + j, width - 2 * left, 1, color)
 
     def save(self, name):
+        def chunk(tag, data):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
