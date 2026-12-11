@@ -39,6 +39,7 @@ const BACKDROP_OFFSETS := [64.0, 142.0, 100.0, 64.0, 100.0, 125.0, 109.0]
 const FORESTS := [
 	preload("res://assets/ember/forest.png"),
 	preload("res://assets/ember/day_2.png"),
+	preload("res://assets/ember/day_3.png"),
 const GROUND := preload("res://assets/ember/path.png")
 const FERNS := preload("res://assets/ember/ferns.png")
 const LOG := preload("res://assets/ember/trunk.png")
