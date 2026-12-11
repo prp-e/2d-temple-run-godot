@@ -143,6 +143,7 @@ func pause_option_bounds(index: int) -> Rect2:
 func pause_option_at(point: Vector2) -> int:
 	for index in range(PAUSE_ACTIONS.size()):
 		if pause_option_bounds(index).has_point(point):
+			return index
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
