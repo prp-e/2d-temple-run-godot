@@ -366,6 +366,7 @@ func encounter_bounds(item: Encounter) -> Rect2:
 		Kind.ROPE:
 			return Rect2(x + 5.0, item.y, 43.0, 57.0)
 		_:
+			return Rect2(x + 2.0, item.y + 2.0, 12.0, 12.0)
 
 func take_hit() -> void:
 	hit_time = 0.34
