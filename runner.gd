@@ -428,6 +428,7 @@ func _draw() -> void:
 		Mode.PAUSED, Mode.OVER:
 			draw_pause_menu()
 
+func camera_lead(travel: float) -> float:
 func scenery_scroll(world_distance: float) -> float:
 	return 0.0 if reduced_motion else world_distance
 
