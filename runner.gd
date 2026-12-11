@@ -101,3 +101,4 @@ func start_run() -> void:
 	mode = Mode.RUN
 	encounters.clear()
 	foot = FLOOR
+	velocity = 0.0
