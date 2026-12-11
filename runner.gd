@@ -18,3 +18,4 @@ const W := 480
 const H := 270
 const FLOOR := 221.0
 const PLAYER := 133.0
+const DAY_LENGTH := 720.0
