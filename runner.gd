@@ -128,6 +128,7 @@ func pause_run() -> void:
 
 func handle_pause_key(key: int) -> void:
 	match key:
+		KEY_UP:
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
