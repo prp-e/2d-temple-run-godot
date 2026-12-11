@@ -444,6 +444,7 @@ func draw_world(trail_scroll: float, sun: float) -> void:
 		var surface := Color("#384148").lerp(Color("#787255"), sun)
 		draw_rect(Rect2(0, FLOOR - 2, W, H - FLOOR + 2), soil)
 		draw_rect(Rect2(0, FLOOR - 2, W, 6), surface)
+		ground_tint.a = 0.28
 	for index in range(0 if reduced_motion else 16):
 		var x := fposmod(index * 159.0 - scroll * 0.26, W)
 		var y := 80.0 + fposmod(index * 37.0 + animation * 3.0, 133.0)
