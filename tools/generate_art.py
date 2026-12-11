@@ -88,7 +88,6 @@ for i in range(3):
 
 sky.save("sky")
 
-    for x in range(-480,960,9):
         local=x%480
         rr=random.Random(500+layer*199+local)
         y=base+round(math.sin(local*math.tau/480*(layer+1))*17)+rr.randrange(-14,12)
