@@ -655,7 +655,6 @@ func draw_tutorial() -> void:
 	print_center(message, 256, 11, CREAM)
 
 func draw_title() -> void:
-	print_left("F11  Full screen    M  Motion", Vector2(33, 179), 8, FADED)
 	if record > 0:
 		print_left("Best   %d m" % record, Vector2(348, 249), 11, CREAM)
 
