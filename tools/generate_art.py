@@ -19,3 +19,4 @@ class Canvas:
             edges=[]
             for (a,b),(d,e) in zip(pts,pts[1:]+pts[:1]):
                 if min(b,e)<=y<max(b,e): edges.append(round(a+(d-a)*(y-b)/(e-b)))
+            edges.sort()
