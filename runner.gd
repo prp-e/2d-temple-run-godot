@@ -136,6 +136,7 @@ func pause_run() -> void:
 	previous_distance = distance
 	previous_foot = foot
 
+func menu_visible() -> bool:
 func handle_pause_key(key: int) -> void:
 	match key:
 		KEY_UP:
