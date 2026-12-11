@@ -78,6 +78,7 @@ var reduced_motion := true
 var audio := RunAudio.new()
 
 func _ready() -> void:
+	add_child(audio)
 	rng.randomize()
 	var save := ConfigFile.new()
 	if save.load(SAVE_PATH) == OK:
