@@ -62,6 +62,7 @@ const FADED := Color("#b4bda0")
 const PANEL := Color("#122321")
 const RED := Color("#f4876c")
 const MENU_CREAM := Color("#fff1d2")
+const MENU_EMBER := Color("#ef9050")
 
 var mode := Mode.TITLE
 var rng := RandomNumberGenerator.new()
