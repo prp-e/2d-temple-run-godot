@@ -226,7 +226,6 @@ func take_hit() -> void:
 	if elapsed < TUTORIAL_LENGTH:
 		return
 	health -= 1
-	hit_time = 0.34
 	if health > 0:
 		return
 	mode = Mode.OVER
