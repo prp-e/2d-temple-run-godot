@@ -51,3 +51,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 		var tallest := 0
 		var widest := 0
 		for col in range(grid.x):
+			var cell := Rect2(float(col) / grid.x, float(row) / grid.y, 1.0 / grid.x, 1.0 / grid.y)
