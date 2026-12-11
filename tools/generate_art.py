@@ -73,6 +73,7 @@ sky = Canvas(480, 270)
 for scan in range(540):
     y = scan / 2
     t = min(y / 218, 1)
+    color = bytes(round(a + (b - a) * t) for a, b in zip((25, 68, 84), (203, 169, 117)))
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
