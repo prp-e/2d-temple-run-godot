@@ -17,3 +17,4 @@ dest_files=["res://.godot/imported/explorer.png-6b64ae36bf0b553cdf22aae360212059
 
 compress/mode=0
 compress/high_quality=false
+compress/lossy_quality=0.7
