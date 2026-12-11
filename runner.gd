@@ -511,6 +511,7 @@ func draw_title() -> void:
 
 func draw_pause_menu() -> void:
 	draw_rect(Rect2(0, 42, W, H - 42), Color("#0c1719b8"))
+	draw_rect(Rect2(94, 60, 292, 157), PANEL)
 func draw_overlay(title: String, action: String) -> void:
 	draw_rect(Rect2(0, 42, W, H - 42), Color("#0c1719aa"))
 	draw_rect(Rect2(88, 85, 304, 112), PANEL)
