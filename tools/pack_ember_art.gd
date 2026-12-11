@@ -87,3 +87,4 @@ func extract(source: Image, area: Rect2) -> Image:
 	result.convert(Image.FORMAT_RGBA8)
 	return result
 
+func save(image: Image, name: String) -> void:
