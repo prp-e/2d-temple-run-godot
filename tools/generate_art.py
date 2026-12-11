@@ -48,3 +48,4 @@ for y in range(270):
 sky.oval(355,42,47,47,"efd499")
 sky.oval(362,46,34,32,"f8dfab")
 for i in range(68):
+    x,y=rng.randrange(480),rng.randrange(48,193)
