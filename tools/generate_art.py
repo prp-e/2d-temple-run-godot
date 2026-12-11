@@ -11,7 +11,6 @@ class Canvas:
         self.w, self.h = width * SCALE, height * SCALE
         self.rows = [bytearray(self.w * 4) for _ in range(self.h)]
 
-rng=random.Random(632)
 sky=Canvas(480,270)
 for y in range(270):
     t=min(y/213,1)
