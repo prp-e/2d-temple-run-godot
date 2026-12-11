@@ -182,6 +182,7 @@ func handle_front_key(key: int) -> void:
 		KEY_ENTER, KEY_KP_ENTER, KEY_SPACE:
 			activate_front_option(front_selection)
 		KEY_ESCAPE:
+			if mode == Mode.OPTIONS:
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
