@@ -73,3 +73,4 @@ func _notification(what: int) -> void:
 		if mode == Mode.RUN:
 			mode = Mode.PAUSED
 
+func _input(event: InputEvent) -> void:
