@@ -41,6 +41,7 @@ func play_cue(cue: Cue) -> void:
 
 func play_step() -> void:
 	play_cue(Cue.STEP_LEFT if left_step else Cue.STEP_RIGHT)
+	left_step = not left_step
 func update_fire(proximity: float, delta: float) -> void:
 	if proximity > 0.0 and not fire.playing:
 		fire.volume_linear = 0.0
