@@ -44,3 +44,4 @@ const RED := Color("#f4876c")
 
 var mode := Mode.TITLE
 var rng := RandomNumberGenerator.new()
+var encounters: Array[Encounter] = []
