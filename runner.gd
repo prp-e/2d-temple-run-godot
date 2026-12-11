@@ -437,6 +437,7 @@ func draw_backdrop(scroll: float, tint: Color) -> void:
 	var dawn := fposmod(elapsed, DAY_LENGTH)
 	if day_number() > 1 and dawn < DAWN_BLEND:
 		var previous := posmod(index - 1, FORESTS.size())
+		wrap_layer(FORESTS[previous], parallax + BACKDROP_OFFSETS[previous], tile, tint)
 
 func draw_foreground(scroll: float, sun: float) -> void:
 	var tint := Color("#323f5e").lerp(Color("#75816a"), sun)
