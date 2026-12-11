@@ -233,3 +233,4 @@ func _draw() -> void:
 			draw_overlay("Trail paused", "ENTER / P   Resume")
 		Mode.OVER:
 			draw_overlay("The spirit caught you", "ENTER   Run again")
+
