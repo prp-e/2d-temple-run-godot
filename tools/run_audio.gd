@@ -24,3 +24,4 @@ func add_player(stream: AudioStream, volume: float, polyphony := 1) -> AudioStre
 	var player := AudioStreamPlayer.new()
 	player.stream = stream
 	player.volume_db = volume
+	player.max_polyphony = polyphony
