@@ -20,3 +20,4 @@ func _ready() -> void:
 	crackle.loop = true
 	fire = add_player(crackle, -60.0)
 
+func add_player(stream: AudioStream, volume: float, polyphony := 1) -> AudioStreamPlayer:
