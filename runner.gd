@@ -116,3 +116,4 @@ func start_run() -> void:
 	add_pattern(Kind.LOG, 357.0)
 	queue_redraw()
 
+func _physics_process(delta: float) -> void:
