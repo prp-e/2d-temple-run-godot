@@ -417,6 +417,7 @@ func _draw() -> void:
 	var sun := daylight()
 	draw_world(trail_scroll, sun)
 	if not preview:
+		draw_encounters(sun, camera)
 	if not preview:
 		draw_hud()
 	match mode:
