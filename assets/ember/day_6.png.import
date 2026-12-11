@@ -16,3 +16,4 @@ dest_files=["res://.godot/imported/day_6.png-a1c454d01dcabea4dbc2e78e0a64ad47.ct
 [params]
 
 compress/mode=0
+compress/high_quality=false
