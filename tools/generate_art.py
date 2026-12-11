@@ -114,3 +114,4 @@ fire.save("fire")
 rope=Canvas(52,70)
 for x in (4,45):
     rope.rect(x,0,3,63,"624b36")
+    rope.rect(x+1,0,1,62,"bc9e66")
