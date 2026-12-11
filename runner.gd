@@ -372,6 +372,7 @@ func draw_foreground(scroll: float, sun: float) -> void:
 	var offset := -fposmod(scroll * 0.64 + 47.0, 221.0)
 	for index in range(4):
 		var x := offset + index * 221.0
+		draw_texture_rect(FERNS, Rect2(x, 237.0 + index % 2 * 6.0, 121, 44), false, tint)
 
 func wrap_layer(texture: Texture2D, scroll: float, tile: Rect2, tint: Color) -> void:
 	var step := floori(scroll / tile.size.x)
