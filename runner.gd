@@ -55,3 +55,4 @@ var distance := 0.0
 var spacing := 0.0
 var health := 3
 var coins := 0
+var record := 0
