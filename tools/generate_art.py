@@ -72,3 +72,4 @@ for layer,base in enumerate((119,136,157)):
     if layer==2:
         for x in [67,248,430]:
             c.rect(x,184,19,45,"294941")
+            c.rect(x+3,189,12,35,"345951")
