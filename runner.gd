@@ -297,3 +297,4 @@ func draw_actors(sun: float) -> void:
 	if hit_time > 0.0 or mode == Mode.OVER:
 		row = 3
 		column = 0
+	var x := 386.0 if mode == Mode.TITLE else PLAYER
