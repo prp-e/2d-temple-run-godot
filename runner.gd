@@ -183,3 +183,4 @@ func add_pattern(kind: int, left: float) -> void:
 func sliding() -> bool:
 	return slide_held and foot >= FLOOR
 
+func player_bounds() -> Rect2:
