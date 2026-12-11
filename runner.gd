@@ -147,6 +147,7 @@ func pause_option_at(point: Vector2) -> int:
 	return -1
 
 func activate_pause_option(index: int) -> void:
+	match index:
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
