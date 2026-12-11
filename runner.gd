@@ -16,3 +16,4 @@ class Encounter:
 
 const W := 480
 const H := 270
+const FLOOR := 221.0
