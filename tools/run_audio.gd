@@ -23,3 +23,4 @@ func _ready() -> void:
 func add_player(stream: AudioStream, volume: float, polyphony := 1) -> AudioStreamPlayer:
 	var player := AudioStreamPlayer.new()
 	player.stream = stream
+	player.volume_db = volume
