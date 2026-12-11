@@ -487,7 +487,6 @@ func _draw() -> void:
 	draw_world(camera, sun)
 	draw_encounters(sun, camera)
 	draw_actors(sun, visual_foot, lead)
-		Mode.PAUSED, Mode.OVER:
 			draw_pause_menu()
 
 func camera_lead(travel: float) -> float:
