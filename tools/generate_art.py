@@ -11,6 +11,7 @@ class Canvas:
         self.w, self.h = width * SCALE, height * SCALE
         self.rows = [bytearray(self.w * 4) for _ in range(self.h)]
 
+    def _rect(self, x, y, width, height, color):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
