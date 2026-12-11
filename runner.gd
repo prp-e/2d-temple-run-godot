@@ -323,6 +323,7 @@ func draw_coin(pos: Vector2, width: float = 1.0) -> void:
 func draw_fire(pos: Vector2) -> void:
 	var heat := sin(animation * 17.0 + pos.x * 0.065)
 	var height := 35.0 + heat * 1.6
+	draw_circle(pos + Vector2(18, 30), 20.0 + heat, Color(1.0, 0.42, 0.14, 0.08))
 
 func draw_actors(sun: float) -> void:
 	var chase := float(3 - health) * 13.0
