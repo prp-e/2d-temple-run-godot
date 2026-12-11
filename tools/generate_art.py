@@ -295,6 +295,7 @@ for f in range(8):
         x = 26 + (index * 7) % 28
         stripe_y = 32 + (index * 11) % 18 + y
         c.line((x, stripe_y), (x-2, stripe_y+3), .5,
+               ("4e3e52", "655266", "795968")[index % 3])
     for i in range(9): c.rect(16+(i*11+f*4)%58,7+(i*13+f*6)%46,1+i%2,1+i%2,"df775299")
     spirit.frame(c,f*92,0)
 spirit.save("spirit")
