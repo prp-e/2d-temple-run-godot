@@ -7,7 +7,6 @@ SCALE = 2
 
 
 class Canvas:
-        for j in range(h):
             k=math.sqrt(max(0,1-((j+.5-h/2)/(h/2))**2))
             l=round(w/2*(1-k))
             self.rect(x+l,y+j,w-2*l,1,c)
