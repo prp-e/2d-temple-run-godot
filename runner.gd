@@ -143,6 +143,7 @@ func menu_actions() -> Array:
 	return PAUSE_ACTIONS if mode == Mode.PAUSED else CAUGHT_ACTIONS
 
 func toggle_motion() -> void:
+	reduced_motion = not reduced_motion
 func handle_pause_key(key: int) -> void:
 	match key:
 		KEY_UP:
