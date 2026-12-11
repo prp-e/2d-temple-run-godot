@@ -85,3 +85,4 @@ func _input(event: InputEvent) -> void:
 			if mode == Mode.TITLE or mode == Mode.OVER:
 				start_run()
 			elif mode == Mode.PAUSED:
+				mode = Mode.RUN
