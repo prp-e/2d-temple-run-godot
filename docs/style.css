@@ -18,3 +18,4 @@ body { margin: 0; }
 a { color: inherit; text-underline-offset: .25em; }
 a:focus-visible { outline: 2px solid var(--ember); outline-offset: 5px; }
 img { display: block; width: 100%; }
+h1, h2, h3, p, figure, dl, dd { margin: 0; }
