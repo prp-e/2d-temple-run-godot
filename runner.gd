@@ -186,6 +186,7 @@ func handle_front_key(key: int) -> void:
 				return_to_title(1)
 
 func activate_front_option(index: int) -> void:
+	if mode == Mode.OPTIONS:
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
