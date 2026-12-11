@@ -41,6 +41,7 @@ class Canvas:
     def line(self, a, b, width, color):
         length = max(math.ceil(math.dist(a, b) * SCALE), 1)
         for index in range(length + 1):
+            t = index / length
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
