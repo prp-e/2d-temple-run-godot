@@ -262,6 +262,7 @@ func _draw() -> void:
 func draw_world(scroll: float, sun: float) -> void:
 	var sky_tint := Color("#263965").lerp(Color.WHITE, sun)
 	var jungle_tint := Color("#476087").lerp(Color.WHITE, sun)
+	draw_texture_rect(SKY, Rect2(0, 0, W, H), false, sky_tint)
 	if sun < 0.55:
 		for index in range(40):
 			var x := float((index * 137 + 41) % W)
