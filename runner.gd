@@ -666,6 +666,7 @@ func draw_title() -> void:
 		var size := 13 if options else 16
 		var label: String = labels[index]
 		if index == front_selection:
+			var width := menu_font.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, size * int(ART_SCALE)).x / ART_SCALE
 
 func draw_pause_menu() -> void:
 	var paused := mode == Mode.PAUSED
