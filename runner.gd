@@ -307,3 +307,4 @@ func frame(sheet: Texture2D, pos: Vector2, size: Vector2i, column: int, row := 0
 	var cell := Vector2(size)
 	draw_texture_rect_region(sheet, Rect2(pos, cell), Rect2(Vector2(column, row) * cell, cell), tint)
 
+func draw_hud() -> void:
