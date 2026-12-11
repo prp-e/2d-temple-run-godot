@@ -128,6 +128,7 @@ def canopy(layer, palette):
                     image.poly([(cx-radius, cy), (cx-radius*.76, cy-2), (cx-radius*.49, cy-2.5),
                                 (cx-radius*.42, cy-4), (cx-2, cy-4), (cx, cy-5),
                                 (cx+radius*.55, cy-4), (cx+radius*.64, cy-2),
+                                (cx+radius, cy+1), (cx+radius*.73, cy+1.5),
 ground.save("ground")
 
 log=Canvas(44,30)
