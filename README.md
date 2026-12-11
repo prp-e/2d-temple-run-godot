@@ -22,3 +22,4 @@ Gold counts toward the run total. Each hit brings the spirit closer, and the thi
 ## Artwork
 
 `assets/` contains the game's original RGBA pixel art. `tools/generate_art.py` reproduces it with Python 3 and the standard library.
+
