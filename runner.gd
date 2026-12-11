@@ -104,3 +104,4 @@ func start_run() -> void:
 	velocity = 0.0
 	jump_buffer = 0.0
 	elapsed = 0.0
+	animation = 0.0
