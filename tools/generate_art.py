@@ -66,3 +66,4 @@ for layer,base in enumerate((119,136,157)):
             top=y-rr.randrange(18,65)
             c.poly([(x-4,243),(x+3,top),(x+7,top+9),(x+10,235)],palette[0])
             c.line((x+4,top+36),(x-12,top+15),3,palette[0])
+            c.oval(x-22,top-6,43,22,palette[0])
