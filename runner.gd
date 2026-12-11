@@ -149,6 +149,7 @@ func _input(event: InputEvent) -> void:
 				pause_run()
 
 func front_menu_visible() -> bool:
+	return mode == Mode.TITLE or mode == Mode.OPTIONS
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
