@@ -94,7 +94,6 @@ palettes = [
     ("153733", "235347", "326b56", "4d8364"),
 ]
 
-ground.rect(0,222,480,6,"3b4731")
 ground.rect(0,228,480,8,"253629")
 for i in range(420):
     x,y=rng.randrange(480),rng.randrange(220,270)
