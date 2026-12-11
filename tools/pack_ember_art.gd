@@ -69,3 +69,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 	save(canvas, basename)
 
 func pack_tile(source: Image, name: String, area: Rect2, size: Vector2i) -> void:
+	var item := trim(extract(source, area))
