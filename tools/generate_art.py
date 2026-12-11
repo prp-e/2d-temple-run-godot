@@ -139,3 +139,4 @@ for row,count in enumerate((8,4,4,1)):
     for f in range(count):
         c=Canvas(56,56)
         phase=f*math.tau/8
+        bob=[0,1,2,1,0,1,2,1][f] if row==0 else 0
