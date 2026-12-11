@@ -655,7 +655,6 @@ func draw_tutorial() -> void:
 	print_center(message, 256, 11, CREAM)
 
 func draw_title() -> void:
-	draw_rect(Rect2(18, 29, 249, 159), Color("#112724f3"))
 	draw_line(Vector2(18, 29), Vector2(266, 29), Color("#70836b"))
 	draw_rect(Rect2(32, 45, 16, 2), GOLD)
 	print_left("JUNGLE ENDLESS RUNNER", Vector2(54, 50), 9, GOLD)
