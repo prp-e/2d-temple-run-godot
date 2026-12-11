@@ -92,7 +92,6 @@ func _notification(what: int) -> void:
 			pause_run()
 
 func _input(event: InputEvent) -> void:
-	if mode == Mode.PAUSED:
 		if event is InputEventMouseMotion:
 			var hovered := pause_option_at(get_local_mouse_position())
 			if hovered >= 0:
