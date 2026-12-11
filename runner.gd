@@ -260,3 +260,4 @@ func wrap_layer(texture: Texture2D, scroll: float, tint: Color) -> void:
 
 func draw_encounters(sun: float) -> void:
 	var tint := Color("#8d91b9").lerp(Color.WHITE, sun)
+	for item in encounters:
