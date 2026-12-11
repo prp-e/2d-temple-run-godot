@@ -19,3 +19,4 @@ func _initialize() -> void:
 	pack_tile(trail, "rope", Rect2(.04, .56, .24, .33), Vector2i(208, 128))
 	pack_tile(trail, "path", Rect2(.30, .61, .36, .28), Vector2i.ZERO)
 	pack_tile(trail, "ferns", Rect2(.66, .61, .34, .29), Vector2i.ZERO)
+	quit()
