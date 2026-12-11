@@ -48,3 +48,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 	var canvas := Image.create_empty(size.x * grid.x, size.y * grid.y, false, Image.FORMAT_RGBA8)
 	for row in range(grid.y):
 		var sprites: Array[Image] = []
+		var tallest := 0
