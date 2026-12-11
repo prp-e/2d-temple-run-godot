@@ -435,6 +435,7 @@ func scenery_scroll(world_distance: float) -> float:
 	return 0.0 if reduced_motion else world_distance
 
 func draw_world(trail_scroll: float, sun: float) -> void:
+	var scroll := scenery_scroll(trail_scroll)
 	var jungle_tint := Color("#3a4d6c").lerp(Color("#bbcac1"), sun)
 	var ground_tint := Color("#606e88").lerp(Color("#bfb8a6"), sun)
 	draw_backdrop(scroll, jungle_tint)
