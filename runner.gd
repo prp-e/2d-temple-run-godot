@@ -317,3 +317,4 @@ func draw_hud() -> void:
 	print_left("DAY %02d" % (int(elapsed / DAY_LENGTH) + 1), Vector2(222, 22), 9, CREAM)
 	draw_rect(Rect2(222, 28, 54, 4), Color("#354840"))
 	draw_rect(Rect2(222, 28, 54.0 * daylight(), 4), GOLD)
+	print_left("SPIRIT", Vector2(373, 28), 9, FADED)
