@@ -51,3 +51,4 @@ var foot := FLOOR
 var velocity := 0.0
 var elapsed := 0.0
 var animation := 0.0
+var distance := 0.0
