@@ -217,3 +217,4 @@ func daylight() -> float:
 	return 0.5 + 0.5 * cos(TAU * cycle)
 
 func _draw() -> void:
+	var preview := mode == Mode.TITLE
