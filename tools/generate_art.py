@@ -7,6 +7,7 @@ SCALE = 2
 
 
 class Canvas:
+    def __init__(self, width, height):
 
 rng=random.Random(632)
 sky=Canvas(480,270)
