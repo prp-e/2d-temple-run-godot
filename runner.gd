@@ -487,6 +487,7 @@ func _draw() -> void:
 	draw_world(camera, sun)
 	draw_encounters(sun, camera)
 	draw_actors(sun, visual_foot, lead)
+	draw_foreground(scenery_scroll(camera), sun)
 
 func camera_lead(travel: float) -> float:
 	return 40.0 * (1.0 - exp(-travel / 260.0)) + 48.0 * (1.0 - exp(-travel / 2900.0))
