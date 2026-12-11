@@ -317,6 +317,7 @@ func draw_encounters(sun: float) -> void:
 					var spin := maxf(0.19, absf(cos(animation * 5.7 + item.x * 0.02)))
 					draw_coin(pos, spin)
 
+func draw_coin(pos: Vector2, width: float = 1.0) -> void:
 
 func draw_actors(sun: float) -> void:
 	var chase := float(3 - health) * 13.0
