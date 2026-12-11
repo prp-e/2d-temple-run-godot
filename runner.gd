@@ -110,3 +110,4 @@ func start_run() -> void:
 	health = 3
 	coins = 0
 	hit_time = 0.0
+	pickup_time = 0.0
