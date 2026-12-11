@@ -28,7 +28,6 @@ const TUTORIAL_WAVES := [
 const DAY_LENGTH := 720.0
 const JUMP_SPEED := 310.0
 const START_SPEED := 108.0
-const MAX_SPEED := 218.0
 const SAVE_PATH := "user://emberbound.cfg"
 const FOREST := preload("res://assets/ember/forest.png")
 const GROUND := preload("res://assets/ember/path.png")
