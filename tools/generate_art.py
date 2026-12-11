@@ -36,6 +36,7 @@ class Canvas:
                 for (x1, y1), (x2, y2) in edges if min(y1, y2) <= y < max(y1, y2)
             )
             for left, right in zip(crossings[::2], crossings[1::2]):
+                self._rect(left, y, right - left + 1, 1, color)
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
