@@ -164,3 +164,4 @@ for row,count in enumerate((8,4,4,1)):
         c.line(chest,elbow,4,"a86352"); c.line(elbow,hand,4,"d59471")
         c.line((x-4,y+3),(x-4,y+7),4,"ba765e")
         tail=y+(f%3-1)
+        c.poly([(x-4,y-8),(x-12,y-7),(x-20,tail-3),(x-25,tail+2),(x-14,tail+1),(x-7,y+3)],"2b222c")
