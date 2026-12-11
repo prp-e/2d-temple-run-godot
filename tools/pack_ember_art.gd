@@ -45,3 +45,4 @@ func fit_and_align(image: Image, size: Vector2i, limit: Vector2i) -> Image:
 	return canvas
 
 func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String) -> void:
+	var canvas := Image.create_empty(size.x * grid.x, size.y * grid.y, false, Image.FORMAT_RGBA8)
