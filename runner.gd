@@ -154,3 +154,4 @@ func step_run(delta: float) -> void:
 		else:
 			take_hit()
 			if mode == Mode.OVER:
+				break
