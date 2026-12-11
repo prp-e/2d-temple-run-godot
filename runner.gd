@@ -294,6 +294,7 @@ func wrap_layer(texture: Texture2D, scroll: float, tile: Rect2, tint: Color) -> 
 	var left := tile.position.x - fposmod(scroll, tile.size.x)
 	for index in range(ceili(float(W) / tile.size.x) + 1):
 		var x := floorf(left + index * tile.size.x)
+		var width := tile.size.x if (step + index) % 2 == 0 else -tile.size.x
 
 func draw_encounters(sun: float) -> void:
 	var tint := Color("#8d91b9").lerp(Color.WHITE, sun)
