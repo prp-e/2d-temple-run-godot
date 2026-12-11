@@ -18,3 +18,4 @@ class Canvas:
         for y in range(max(0,min(t[1] for t in pts)), min(self.h,max(t[1] for t in pts)+1)):
             edges=[]
             for (a,b),(d,e) in zip(pts,pts[1:]+pts[:1]):
+                if min(b,e)<=y<max(b,e): edges.append(round(a+(d-a)*(y-b)/(e-b)))
