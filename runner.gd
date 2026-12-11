@@ -487,7 +487,6 @@ func _draw() -> void:
 	draw_world(camera, sun)
 	draw_encounters(sun, camera)
 	draw_actors(sun, visual_foot, lead)
-	match mode:
 		Mode.TITLE:
 			draw_title()
 		Mode.PAUSED, Mode.OVER:
