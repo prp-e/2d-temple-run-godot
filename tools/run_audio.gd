@@ -58,3 +58,4 @@ func update_fire(proximity: float, delta: float) -> void:
 		fire.stop()
 
 func update_music(in_run: bool, obscured: bool, delta: float) -> void:
+	var target_db := -25.0 if obscured else (-21.0 if in_run else -17.0)
