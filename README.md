@@ -30,3 +30,4 @@ The approved jungle art and demon are integrated as PNG textures in `assets/embe
 The source sprite and prop atlases live in `art_source/`. Run `godot --headless --path . --script res://tools/pack_ember_art.gd` to rebuild the aligned gameplay textures.
 
 
+## Sound credits
