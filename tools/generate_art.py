@@ -94,7 +94,6 @@ palettes = [
     ("153733", "235347", "326b56", "4d8364"),
 ]
 
-    ground.rect(x,y,rng.randrange(1,11),rng.choice((1,1,2)),rng.choice(colors))
 ground.save("ground")
 
 log=Canvas(44,30)
