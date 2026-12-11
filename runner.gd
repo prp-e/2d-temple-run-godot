@@ -113,6 +113,7 @@ func toggle_fullscreen() -> void:
 	window.mode = Window.MODE_WINDOWED
 	var width := floori(minf(work_area.size.x * 0.9, work_area.size.y * 0.9 * W / H))
 	window.size = Vector2i(width, floori(float(width) * H / W))
+	window.position = work_area.position + (work_area.size - window.size) / 2
 
 func start_run() -> void:
 	mode = Mode.RUN
