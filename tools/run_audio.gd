@@ -32,3 +32,4 @@ func play_cue(cue: Cue) -> void:
 	if not cues.is_empty():
 		cues[cue].play()
 
+func update_fire(proximity: float, delta: float) -> void:
