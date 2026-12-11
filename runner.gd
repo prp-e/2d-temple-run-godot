@@ -106,6 +106,7 @@ func _input(event: InputEvent) -> void:
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
+	if window.mode == Window.MODE_WINDOWED:
 
 func start_run() -> void:
 	mode = Mode.RUN
