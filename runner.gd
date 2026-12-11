@@ -418,6 +418,7 @@ func _draw() -> void:
 	draw_world(trail_scroll, sun)
 	if not preview:
 		draw_encounters(sun, camera)
+	draw_actors(sun, visual_foot, lead)
 	if not preview:
 		draw_hud()
 	match mode:
