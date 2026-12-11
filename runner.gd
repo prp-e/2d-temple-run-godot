@@ -256,6 +256,7 @@ func activate_pause_option(index: int) -> void:
 		1:
 			save_record()
 			reset_run()
+			return_to_title()
 		2:
 			save_record()
 			get_tree().quit()
