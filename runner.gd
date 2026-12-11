@@ -352,6 +352,7 @@ func draw_hud() -> void:
 		draw_colored_polygon(PackedVector2Array([Vector2(x, 18), Vector2(x + 5, 24), Vector2(x, 31), Vector2(x - 5, 24)]), color)
 	if elapsed < TUTORIAL_LENGTH:
 		draw_tutorial()
+	elif elapsed < TUTORIAL_LENGTH + 4.0:
 
 func draw_title() -> void:
 	draw_rect(Rect2(0, 0, W, H), Color("#101d2055"))
