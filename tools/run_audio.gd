@@ -12,6 +12,7 @@ const THEME := preload("res://assets/audio/moonlit_rainforest_chase.ogg")
 
 var cues: Array[AudioStreamPlayer] = []
 var fire: AudioStreamPlayer
+var music: AudioStreamPlayer
 var left_step := true
 
 func _ready() -> void:
