@@ -349,3 +349,4 @@ func draw_overlay(title: String, action: String) -> void:
 	draw_rect(Rect2(158, 158, 164, 23), GOLD)
 	print_center(action, 174, 11, PANEL)
 
+func print_left(value: String, pos: Vector2, size: int, color: Color) -> void:
