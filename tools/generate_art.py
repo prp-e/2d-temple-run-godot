@@ -25,6 +25,7 @@ class Canvas:
         self._rect(round(x * SCALE), round(y * SCALE),
                    round(width * SCALE), round(height * SCALE), color)
 
+    def poly(self, points, color):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
