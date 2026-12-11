@@ -23,3 +23,4 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.06; }
 p { color: var(--muted); }
 
 .frame { width: min(100% - 3.5rem, 76rem); margin-inline: auto; }
+.site-header { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding-block: 1.2rem; }
