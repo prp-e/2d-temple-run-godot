@@ -144,6 +144,7 @@ func menu_actions() -> Array:
 
 func toggle_motion() -> void:
 	reduced_motion = not reduced_motion
+	write_save()
 func handle_pause_key(key: int) -> void:
 	match key:
 		KEY_UP:
