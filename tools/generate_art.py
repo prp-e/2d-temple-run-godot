@@ -53,3 +53,4 @@ for i in range(68):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
+    c=Canvas(480,270)
