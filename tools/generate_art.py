@@ -7,7 +7,6 @@ SCALE = 2
 
 
 class Canvas:
-        rgba = bytes.fromhex(c.removeprefix("#")) + (b"\xff" if len(c.removeprefix("#")) == 6 else b"")
         l,r = max(0,x),min(self.w,x+w)
         if l >= r: return
         for row in self.rows[max(0,y):max(0,min(self.h,y+h))]:
