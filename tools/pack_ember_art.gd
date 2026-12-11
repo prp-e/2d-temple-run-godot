@@ -30,3 +30,4 @@ func trim(image: Image) -> Image:
 			if pixel.a < 0.10:
 				image.set_pixel(x, y, Color.TRANSPARENT)
 			else:
+				first = first.min(Vector2i(x, y))
