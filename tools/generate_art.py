@@ -35,6 +35,7 @@ class Canvas:
                 round(x1 + (x2 - x1) * (y - y1) / (y2 - y1))
                 for (x1, y1), (x2, y2) in edges if min(y1, y2) <= y < max(y1, y2)
             )
+            for left, right in zip(crossings[::2], crossings[1::2]):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
