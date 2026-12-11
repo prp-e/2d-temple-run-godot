@@ -113,3 +113,4 @@ func start_run() -> void:
 	pickup_time = 0.0
 	last_kind = Kind.LOG
 	repeat_count = 1
+	add_pattern(Kind.LOG, 357.0)
