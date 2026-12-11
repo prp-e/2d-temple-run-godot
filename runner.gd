@@ -563,6 +563,7 @@ func draw_pause_menu() -> void:
 	draw_rect(Rect2(0, 42, W, H - 42), Color("#0c1719b8"))
 	draw_rect(Rect2(94, 60, 292, footer_y - 49.0), PANEL)
 	draw_line(Vector2(94, 60), Vector2(386, 60), GOLD)
+	print_center("Trail paused" if paused else "The spirit caught you", 89, 22, CREAM)
 		var bounds := pause_option_bounds(index)
 		var selected := index == pause_selection
 		draw_rect(bounds, GOLD if selected else Color("#2c413a"))
