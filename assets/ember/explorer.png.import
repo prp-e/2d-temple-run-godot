@@ -29,3 +29,4 @@ roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0
 process/channel_remap/green=1
+process/channel_remap/blue=2
