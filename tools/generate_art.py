@@ -85,3 +85,4 @@ ground.rect(0,228,480,8,"253629")
 for i in range(420):
     x,y=rng.randrange(480),rng.randrange(220,270)
     colors=("6d7850","87915c","3d6545") if y<228 else ("233631","304139","435040","192c27")
+    ground.rect(x,y,rng.randrange(1,11),rng.choice((1,1,2)),rng.choice(colors))
