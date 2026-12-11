@@ -412,6 +412,7 @@ func _draw() -> void:
 	var visual_distance := lerpf(previous_distance, distance, blend)
 	var visual_foot := lerpf(previous_foot, foot, blend)
 	var lead := camera_lead(visual_distance)
+	var camera := visual_distance - lead
 	var sun := daylight()
 	draw_world(scroll, sun)
 	if not preview:
