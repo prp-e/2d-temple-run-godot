@@ -124,3 +124,4 @@ for x,y in [(9,47),(17,49),(25,51),(33,49),(41,47)]:
 rope.save("rope")
 
 coins=Canvas(16*6,16)
+for f,w in enumerate((13,10,5,3,6,10)):
