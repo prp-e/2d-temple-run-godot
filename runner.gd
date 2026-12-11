@@ -314,3 +314,4 @@ func draw_hud() -> void:
 	print_left("%05d m" % meters(), Vector2(20, 35), 12, CREAM)
 	frame(COIN, Vector2(124, 17), Vector2i(16, 16), 0)
 	print_left("%03d" % coins, Vector2(143, 30), 12, GOLD)
+	print_left("DAY %02d" % (int(elapsed / DAY_LENGTH) + 1), Vector2(222, 22), 9, CREAM)
