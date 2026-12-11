@@ -318,6 +318,7 @@ func take_hit() -> void:
 	save_record()
 
 func save_record() -> void:
+	var result := meters()
 	var save := ConfigFile.new()
 	save.set_value("run", "record", record)
 	save.save(SAVE_PATH)
