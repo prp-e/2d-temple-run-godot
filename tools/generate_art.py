@@ -136,6 +136,7 @@ def canopy(layer, palette):
                         vx = cx + roll.uniform(-radius*.6, radius*.6)
                         vy = cy + roll.uniform(-2, 3)
                         image.rect(vx, vy, roll.choice((1, 1.5, 2, 2.5)), .5,
+                                   roll.choices((shadow, leaf, lit), (7, 6, 2))[0])
 ground.save("ground")
 
 log=Canvas(44,30)
