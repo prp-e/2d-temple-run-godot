@@ -475,7 +475,6 @@ func daylight() -> float:
 	return 0.5 + 0.5 * cos(TAU * cycle)
 
 func _draw() -> void:
-	var preview := mode == Mode.TITLE
 	var blend := Engine.get_physics_interpolation_fraction() if mode == Mode.RUN else 1.0
 	var visual_distance := lerpf(previous_distance, distance, blend)
 	var visual_foot := lerpf(previous_foot, foot, blend)
