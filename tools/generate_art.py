@@ -69,3 +69,4 @@ for layer,base in enumerate((119,136,157)):
             c.oval(x-22,top-6,43,22,palette[0])
             c.oval(x-16,top-8,28,12,palette[1])
             c.oval(x+2,top+2,21,10,palette[2])
+    if layer==2:
