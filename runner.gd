@@ -138,3 +138,4 @@ func step_run(delta: float) -> void:
 		velocity += 890.0 * delta
 		foot = minf(FLOOR, foot + velocity * delta)
 		if foot >= FLOOR:
+			velocity = 0.0
