@@ -49,3 +49,4 @@ nav a:hover, .site-footer a:hover { color: var(--ink); text-decoration: underlin
 .trail h2, .downloads h2 { font-size: clamp(2.15rem, 4vw, 3.6rem); letter-spacing: -.045em; }
 .trail p { margin-top: 1rem; max-width: 33rem; }
 .trail-story { grid-column: 1 / 5; }
+.trail-image { grid-column: 5 / 13; }
