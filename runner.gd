@@ -241,3 +241,4 @@ func draw_world(scroll: float, sun: float) -> void:
 	if sun < 0.55:
 		for index in range(40):
 			var x := float((index * 137 + 41) % W)
+			var y := float(37 + (index * 47) % 98)
