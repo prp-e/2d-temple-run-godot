@@ -85,3 +85,4 @@ func extract(source: Image, area: Rect2) -> Image:
 	var dims := Vector2(source.get_size())
 	var result := source.get_region(Rect2i(Vector2i(area.position * dims), Vector2i(area.size * dims)))
 	result.convert(Image.FORMAT_RGBA8)
+	return result
