@@ -655,7 +655,6 @@ func draw_tutorial() -> void:
 	print_center(message, 256, 11, CREAM)
 
 func draw_title() -> void:
-	draw_rect(Rect2(33, 120, 115, 24), GOLD)
 	print_left("ENTER   Run", Vector2(44, 136), 12, PANEL)
 	print_left("SPACE  Jump       DOWN  Slide", Vector2(33, 165), 10, CREAM)
 	print_left("F11  Full screen    M  Motion", Vector2(33, 179), 8, FADED)
