@@ -310,6 +310,7 @@ func draw_actors(sun: float) -> void:
 	var lead := clampf((elapsed - TUTORIAL_LENGTH) / 135.0, 0.0, 1.0)
 	var spirit_x := lerpf(7.0, -49.0, lead) + chase
 	if mode == Mode.OVER:
+		spirit_x = PLAYER - 91.0
 	if mode == Mode.TITLE:
 		spirit_x = 257.0
 	frame(SPIRIT, Vector2(spirit_x, FLOOR - 73.0), Vector2i(92, 76), int(animation * 11.0) % 8)
