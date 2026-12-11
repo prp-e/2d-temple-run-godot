@@ -236,3 +236,4 @@ func _draw() -> void:
 
 func draw_world(scroll: float, sun: float) -> void:
 	var sky_tint := Color("#263965").lerp(Color.WHITE, sun)
+	var jungle_tint := Color("#476087").lerp(Color.WHITE, sun)
