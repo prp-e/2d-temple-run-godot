@@ -86,6 +86,7 @@ func _notification(what: int) -> void:
 
 func _input(event: InputEvent) -> void:
 	if mode == Mode.PAUSED:
+		if event is InputEventMouseMotion:
 	if event is not InputEventKey or event.echo:
 		return
 	if event.physical_keycode == KEY_DOWN:
