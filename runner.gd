@@ -65,3 +65,4 @@ func _ready() -> void:
 	rng.randomize()
 	var save := ConfigFile.new()
 	if save.load(SAVE_PATH) == OK:
+		record = maxi(0, int(save.get_value("run", "record", 0)))
