@@ -158,6 +158,7 @@ func front_actions() -> Array:
 	var display := "Windowed" if get_window().mode == Window.MODE_WINDOWED else "Full Screen"
 	return ["Motion: " + motion, "Display: " + display, "Back"]
 
+
 func pause_run() -> void:
 	mode = Mode.PAUSED
 	pause_selection = 0
