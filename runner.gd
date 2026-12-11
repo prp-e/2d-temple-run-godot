@@ -204,3 +204,4 @@ func take_hit() -> void:
 	if health > 0:
 		return
 	mode = Mode.OVER
+	record = maxi(record, meters())
