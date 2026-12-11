@@ -262,3 +262,4 @@ func draw_encounters(sun: float) -> void:
 	var tint := Color("#8d91b9").lerp(Color.WHITE, sun)
 	for item in encounters:
 		var pos := Vector2(floorf(item.x), item.y)
+		match item.kind:
