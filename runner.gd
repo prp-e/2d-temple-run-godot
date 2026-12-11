@@ -89,3 +89,4 @@ func _input(event: InputEvent) -> void:
 		KEY_SPACE:
 			if mode == Mode.TITLE:
 				start_run()
+			elif mode == Mode.RUN:
