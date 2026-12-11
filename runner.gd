@@ -483,7 +483,6 @@ func _draw() -> void:
 	var visual_foot := lerpf(previous_foot, foot, blend)
 	var lead := camera_lead(visual_distance)
 	var camera := visual_distance - lead
-	var trail_scroll := animation * 12.0 if preview and not reduced_motion else camera
 	var sun := daylight()
 	draw_world(trail_scroll, sun)
 	if not preview:
