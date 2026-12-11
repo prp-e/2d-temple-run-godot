@@ -103,6 +103,7 @@ def canopy(layer, palette):
         base = 136 + layer * 25 + round(16 * math.sin(local * math.tau / 240 + layer))
         peak = base - roll.randrange(10, 28)
         image.oval(x-14, peak, roll.randrange(24, 49), 36, shadow)
+        image.rect(x-12, peak+16, 29, 270-peak, shadow)
 ground.save("ground")
 
 log=Canvas(44,30)
