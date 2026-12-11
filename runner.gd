@@ -5,3 +5,4 @@ enum Kind { LOG, FIRE, ROPE, COIN }
 
 class Encounter:
 	var kind: int
+	var x: float
