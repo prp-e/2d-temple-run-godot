@@ -62,3 +62,4 @@ kbd { font: inherit; font-weight: 650; }
 
 .downloads { border-top: 1px solid var(--line); padding-block: clamp(2.5rem, 6vw, 5rem); }
 .download-list { margin-top: 1.5rem; max-width: 47rem; }
+.download-row { display: flex; justify-content: space-between; align-items: center; gap: .85rem; padding-block: .95rem; border-bottom: 1px solid var(--line); }
