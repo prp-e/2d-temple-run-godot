@@ -112,6 +112,7 @@ func _input(event: InputEvent) -> void:
 		return
 	if event.physical_keycode == KEY_M:
 		toggle_motion()
+		return
 		handle_pause_key(event.physical_keycode)
 		return
 	match event.physical_keycode:
