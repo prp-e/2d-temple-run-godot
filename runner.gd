@@ -201,6 +201,7 @@ func activate_front_option(index: int) -> void:
 		1:
 			mode = Mode.OPTIONS
 			front_selection = 0
+		2:
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
