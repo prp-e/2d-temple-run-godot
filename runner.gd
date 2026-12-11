@@ -172,6 +172,7 @@ func toggle_fullscreen() -> void:
 func start_run() -> void:
 	reset_run()
 	mode = Mode.RUN
+
 	encounters.clear()
 	foot = FLOOR
 	velocity = 0.0
