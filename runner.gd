@@ -115,3 +115,4 @@ func start_run() -> void:
 	repeat_count = 1
 	add_pattern(Kind.LOG, 357.0)
 	queue_redraw()
+
