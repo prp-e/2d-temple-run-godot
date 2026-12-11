@@ -7,7 +7,6 @@ SCALE = 2
 
 
 class Canvas:
-        self.rows = [bytearray(w*4) for _ in range(h)]
     def rect(self,x,y,w,h,c):
         if not c: return
         rgba = bytes.fromhex(c.removeprefix("#")) + (b"\xff" if len(c.removeprefix("#")) == 6 else b"")
