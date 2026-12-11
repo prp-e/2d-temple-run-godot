@@ -98,3 +98,4 @@ func _input(event: InputEvent) -> void:
 				mode = Mode.RUN
 
 func start_run() -> void:
+	mode = Mode.RUN
