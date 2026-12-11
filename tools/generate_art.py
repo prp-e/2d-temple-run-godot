@@ -7,7 +7,6 @@ SCALE = 2
 
 
 class Canvas:
-            self.rect(x+l,y+j,w-2*l,1,c)
     def save(self,name):
         def chunk(tag,data):
             return struct.pack(">I",len(data))+tag+data+struct.pack(">I",zlib.crc32(tag+data))
