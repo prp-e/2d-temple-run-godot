@@ -58,3 +58,4 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: .85rem; }
 .controls div { display: grid; grid-template-columns: 5.7rem 1fr; gap: .65rem; border-bottom: 1px solid var(--line); padding-block: .6rem; }
 .controls dt { color: var(--ember); }
 .controls dd { color: var(--muted); }
+kbd { font: inherit; font-weight: 650; }
