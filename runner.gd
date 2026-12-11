@@ -350,6 +350,7 @@ func draw_actors(sun: float) -> void:
 		column = clampi(int((velocity + JUMP_SPEED) / (JUMP_SPEED / 2.0)), 0, 3)
 	if sliding():
 		row = 2
+		column = 2 + int(animation * 9.0) % 2
 	if hit_time > 0.0 or mode == Mode.OVER:
 		row = 3
 		column = 0
