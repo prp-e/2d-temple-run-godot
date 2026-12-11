@@ -480,7 +480,6 @@ func wrap_layer(texture: Texture2D, scroll: float, tile: Rect2, tint: Color) -> 
 		var width := tile.size.x if (step + index) % 2 == 0 else -tile.size.x
 		draw_texture_rect(texture, Rect2(x, tile.position.y, width, tile.size.y), false, tint)
 
-func draw_encounters(sun: float, interpolation_offset: float) -> void:
 	var tint := Color("#858db7").lerp(Color.WHITE, sun)
 	for item in encounters:
 		var pos := Vector2(item.x + interpolation_offset, item.y)
