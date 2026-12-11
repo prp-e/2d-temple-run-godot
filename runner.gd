@@ -290,3 +290,4 @@ func draw_actors(sun: float) -> void:
 	var column := int(animation * 13.0) % 8
 	if foot < FLOOR:
 		row = 1
+		column = clampi(int((velocity + JUMP_SPEED) / (JUMP_SPEED / 2.0)), 0, 3)
