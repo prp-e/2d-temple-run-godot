@@ -519,6 +519,7 @@ func draw_pause_menu() -> void:
 		var bounds := pause_option_bounds(index)
 		var selected := index == pause_selection
 		draw_rect(bounds, GOLD if selected else Color("#2c413a"))
+		print_center(PAUSE_ACTIONS[index], bounds.position.y + 16, 11, PANEL if selected else CREAM)
 func draw_overlay(title: String, action: String) -> void:
 	draw_rect(Rect2(0, 42, W, H - 42), Color("#0c1719aa"))
 	draw_rect(Rect2(88, 85, 304, 112), PANEL)
