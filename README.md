@@ -18,3 +18,4 @@ godot --path ~/w/2d-temple-run-godot --editor
 - **P** or **Escape** pauses and resumes.
 
 Gold counts toward the run total. Each hit brings the spirit closer, and the third ends the run. The game stores your best distance locally. A full day takes 12 minutes of active play, with the darkest point halfway through. The sky, three jungle layers, and ground scroll at different rates.
+
