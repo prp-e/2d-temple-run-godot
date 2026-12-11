@@ -25,6 +25,7 @@ const TUTORIAL_WAVES := [
 	[30.0, Kind.ROPE], [37.0, Kind.ROPE], [45.0, Kind.LOG], [50.0, Kind.FIRE],
 	[55.0, Kind.ROPE],
 ]
+const DAY_LENGTH := 240.0
 const JUMP_SPEED := 310.0
 const START_SPEED := 108.0
 const MAX_SPEED := 254.0
