@@ -96,6 +96,7 @@ var audio := RunAudio.new()
 
 func _ready() -> void:
 	menu_font.font_names = PackedStringArray(["Georgia", "Liberation Serif", "DejaVu Serif"])
+	menu_font.font_weight = 400
 	add_child(audio)
 	rng.randomize()
 	var save := ConfigFile.new()
