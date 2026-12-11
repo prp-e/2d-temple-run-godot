@@ -102,3 +102,4 @@ func start_run() -> void:
 	encounters.clear()
 	foot = FLOOR
 	velocity = 0.0
+	jump_buffer = 0.0
