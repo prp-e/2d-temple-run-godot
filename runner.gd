@@ -334,6 +334,7 @@ func spawn_pattern(speed: float) -> void:
 	add_pattern(kind, float(W + 48))
 	spacing = speed * (rhythm + rng.randf_range(0.0, lerpf(0.42, 0.17, difficulty)))
 
+func add_pattern(kind: int, offset: float) -> void:
 	var top := FLOOR - 30.0
 	match kind:
 		Kind.FIRE:
