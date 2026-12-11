@@ -108,3 +108,4 @@ func start_run() -> void:
 	distance = 0.0
 	spacing = 200.0
 	health = 3
+	coins = 0
