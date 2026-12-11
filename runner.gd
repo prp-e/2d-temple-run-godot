@@ -171,6 +171,7 @@ func activate_pause_option(index: int) -> void:
 	match index:
 		0:
 			if mode == Mode.OVER:
+				start_run()
 		1:
 			save_record()
 			reset_run()
