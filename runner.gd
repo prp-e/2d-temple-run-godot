@@ -114,3 +114,4 @@ func start_run() -> void:
 	last_kind = Kind.LOG
 	repeat_count = 1
 	add_pattern(Kind.LOG, 357.0)
+	queue_redraw()
