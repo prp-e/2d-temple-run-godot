@@ -25,3 +25,4 @@ func trim(image: Image) -> Image:
 	var first := image.get_size()
 	var last := Vector2i.ZERO
 	for y in range(image.get_height()):
+		for x in range(image.get_width()):
