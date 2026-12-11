@@ -43,3 +43,4 @@ func fit_and_align(image: Image, size: Vector2i, limit: Vector2i) -> Image:
 	var canvas := Image.create_empty(size.x, size.y, false, Image.FORMAT_RGBA8)
 	canvas.blit_rect(image, Rect2i(Vector2i.ZERO, extent), Vector2i((size.x - extent.x) / 2, size.y - extent.y))
 	return canvas
+
