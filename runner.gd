@@ -169,6 +169,7 @@ func handle_front_mouse(event: InputEventMouse) -> void:
 		if event is InputEventMouseMotion:
 			front_selection = index
 		elif event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+			front_selection = index
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
