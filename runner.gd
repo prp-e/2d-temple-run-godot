@@ -155,6 +155,7 @@ func front_actions() -> Array:
 	if mode == Mode.TITLE:
 		return TITLE_ACTIONS
 	var motion := "Reduced" if reduced_motion else "Full"
+	var display := "Windowed" if get_window().mode == Window.MODE_WINDOWED else "Full Screen"
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
