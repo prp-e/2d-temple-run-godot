@@ -51,3 +51,4 @@ for i in range(68):
     x,y=rng.randrange(480),rng.randrange(48,193)
     sky.rect(x,y,rng.randrange(3,28),1,"a6a57b55")
 sky.save("sky")
+
