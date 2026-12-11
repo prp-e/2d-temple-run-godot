@@ -29,3 +29,4 @@ class Canvas:
     def oval(self,x,y,w,h,c):
         for j in range(h):
             k=math.sqrt(max(0,1-((j+.5-h/2)/(h/2))**2))
+            l=round(w/2*(1-k))
