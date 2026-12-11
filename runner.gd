@@ -453,6 +453,7 @@ func draw_coin(pos: Vector2, width: float = 1.0) -> void:
 	draw_texture_rect(COIN, Rect2(pos.x + 8.0 * (1.0 - width), pos.y, 16.0 * width, 16), false)
 
 func draw_fire(pos: Vector2) -> void:
+	var heat := 0.0 if reduced_motion else sin(animation * 9.0 + pos.x * 0.035)
 	var height := 35.0 + heat * 1.6
 	draw_circle(pos + Vector2(18, 30), 20.0 + heat, Color(1.0, 0.42, 0.14, 0.08))
 	draw_texture_rect(FIRE, Rect2(pos.x, FLOOR - height, 36, height), false)
