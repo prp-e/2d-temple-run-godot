@@ -123,3 +123,4 @@ func _physics_process(delta: float) -> void:
 		step_run(delta)
 	queue_redraw()
 
+func step_run(delta: float) -> void:
