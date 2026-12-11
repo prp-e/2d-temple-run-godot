@@ -42,3 +42,4 @@ class Canvas:
 
 rng=random.Random(632)
 sky=Canvas(480,270)
+for y in range(270):
