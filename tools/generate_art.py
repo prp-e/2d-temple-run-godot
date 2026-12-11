@@ -111,6 +111,7 @@ def canopy(layer, palette):
         width = roll.choice((2, 3, 4, 6)) + layer
         base_y = 229
         image.poly([(x-width*3, base_y), (x-width, 211), (x+lean-width/2, crown),
+                    (x+lean+width/2, crown-1), (x+width, 210), (x+width*2, base_y)], shadow)
 ground.save("ground")
 
 log=Canvas(44,30)
