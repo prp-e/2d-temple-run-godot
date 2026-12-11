@@ -223,6 +223,7 @@ func reset_run() -> void:
 	previous_distance = 0.0
 	demon_x = 7.0
 	slide_held = false
+	was_sliding = false
 	spacing = 0.0
 	health = 3
 	coins = 0
