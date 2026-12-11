@@ -338,6 +338,7 @@ func _draw() -> void:
 	var blend := Engine.get_physics_interpolation_fraction() if mode == Mode.RUN else 1.0
 	var visual_distance := lerpf(previous_distance, distance, blend)
 	var visual_foot := lerpf(previous_foot, foot, blend)
+	var scroll := animation * 12.0 if preview else visual_distance
 	var sun := daylight()
 	draw_world(scroll, sun)
 	if not preview:
