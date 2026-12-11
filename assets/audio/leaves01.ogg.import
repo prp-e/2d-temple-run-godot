@@ -8,3 +8,4 @@ path="res://.godot/imported/leaves01.ogg-40664d772e9add51408f9320918aa4ef.oggvor
 [deps]
 
 source_file="res://assets/audio/leaves01.ogg"
+dest_files=["res://.godot/imported/leaves01.ogg-40664d772e9add51408f9320918aa4ef.oggvorbisstr"]
