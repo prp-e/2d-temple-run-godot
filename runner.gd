@@ -657,6 +657,7 @@ func draw_tutorial() -> void:
 func draw_title() -> void:
 	draw_texture_rect(TITLE_ART, Rect2(0, 0, W, H), false)
 	var options := mode == Mode.OPTIONS
+	if options:
 
 func draw_pause_menu() -> void:
 	var paused := mode == Mode.PAUSED
