@@ -425,6 +425,7 @@ func draw_actors(sun: float, visual_foot: float) -> void:
 	if spirit_x > -DEMON_WIDTH:
 		var demon_frame := int(animation * 11.0) % 8
 		actor_frame(SPIRIT, Vector2(spirit_x, FLOOR - 73.0), Vector2i(98, 74),
+			demon_frame % 4, floori(demon_frame / 4.0), tint, Color("#090b10bc"), Color("#d28a6544"))
 	var row := 0
 	var column := int(animation * 12.0) % 4
 	if foot < FLOOR:
