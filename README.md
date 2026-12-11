@@ -33,6 +33,7 @@ The source sprite and prop atlases live in `art_source/`. Run `godot --headless 
 ## Sound credits
 
 - The title and gameplay theme is **Moonlit Rainforest Chase**, supplied by the project owner. The [original MP3](art_source/Moonlit%20Rainforest%20Chase.mp3) is preserved. The game uses a beat-aligned, crossfaded [Vorbis loop](assets/audio/moonlit_rainforest_chase.ogg).
+
 - Coin pickups use a trimmed recording from [Coin Drop](https://opengameart.org/content/coin-drop) by Vinrax, [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - Running, takeoff, and sliding use leaf and gravel recordings from [Different steps on wood, stone, leaves, gravel and mud](https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud) by TinyWorlds, [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - Landing and impact use [Jump Landing Sound](https://opengameart.org/content/jump-landing-sound) by MentalSanityOff, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The impact plays at a lower pitch.
