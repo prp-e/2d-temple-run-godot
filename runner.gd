@@ -282,7 +282,6 @@ func draw_world(scroll: float, sun: float) -> void:
 		var glow := 0.31 + sin(animation * 3.2 + index) * 0.27
 		draw_rect(Rect2(floorf(x), floorf(y), 0.75, 0.75), Color(0.98, 0.83, 0.48, glow))
 
-func wrap_layer(texture: Texture2D, scroll: float, tint: Color) -> void:
 	var x := -floorf(fposmod(scroll, W))
 	draw_texture_rect(texture, Rect2(x, 0, W, H), false, tint)
 	draw_texture_rect(texture, Rect2(x + W, 0, W, H), false, tint)
