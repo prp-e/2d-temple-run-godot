@@ -289,7 +289,6 @@ func draw_encounters(sun: float) -> void:
 		var pos := Vector2(floorf(item.x), item.y)
 		match item.kind:
 			Kind.LOG:
-				draw_texture(LOG, pos, tint)
 			Kind.FIRE:
 				draw_circle(pos + Vector2(18, 27), 25.0, Color(1.0, 0.42, 0.15, 0.09))
 				frame(FIRE, pos, Vector2i(36, 36), int(animation * 12.0) % 6)
