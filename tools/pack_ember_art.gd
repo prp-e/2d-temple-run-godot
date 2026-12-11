@@ -15,3 +15,4 @@ func _initialize() -> void:
 	pack_actor(demon, Vector2i(4, 2), Vector2i(392, 296), "demon")
 	pack_tile(trail, "coin", Rect2(.09, .12, .15, .26), Vector2i(64, 64))
 	pack_tile(trail, "trunk", Rect2(.31, .12, .35, .29), Vector2i(176, 120))
+	pack_tile(trail, "fire", Rect2(.68, .06, .30, .36), Vector2i(144, 144))
