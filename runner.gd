@@ -120,6 +120,7 @@ func start_run() -> void:
 	hit_time = 0.0
 	pickup_time = 0.0
 	last_kind = -1
+	repeat_count = 0
 	queue_redraw()
 
 func _physics_process(delta: float) -> void:
