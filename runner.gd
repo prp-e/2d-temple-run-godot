@@ -43,3 +43,4 @@ const PANEL := Color("#122321")
 const RED := Color("#f4876c")
 
 var mode := Mode.TITLE
+var rng := RandomNumberGenerator.new()
