@@ -26,3 +26,4 @@ class Canvas:
         for i in range(n+1):
             t=i/n
             self.rect(round(a[0]+(b[0]-a[0])*t)-width//2,round(a[1]+(b[1]-a[1])*t)-width//2,width,width,c)
+    def oval(self,x,y,w,h,c):
