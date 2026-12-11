@@ -113,6 +113,7 @@ def canopy(layer, palette):
         image.poly([(x-width*3, base_y), (x-width, 211), (x+lean-width/2, crown),
                     (x+lean+width/2, crown-1), (x+width, 210), (x+width*2, base_y)], shadow)
         image.line((x-width/3, base_y-13), (x+lean-width/4, crown+18), max(1, width/3), bark)
+        for side in (-1, 1):
 ground.save("ground")
 
 log=Canvas(44,30)
