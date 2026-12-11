@@ -36,3 +36,4 @@ func trim(image: Image) -> Image:
 	assert(bounds.has_area(), "An art cell is empty.")
 	return image.get_region(bounds)
 
+func fit_and_align(image: Image, size: Vector2i, limit: Vector2i) -> Image:
