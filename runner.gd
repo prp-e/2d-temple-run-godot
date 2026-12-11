@@ -129,3 +129,4 @@ func step_run(delta: float) -> void:
 	var travel := speed * delta
 	distance += travel
 	hit_time = maxf(0.0, hit_time - delta)
+	pickup_time = maxf(0.0, pickup_time - delta)
