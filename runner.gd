@@ -7,3 +7,4 @@ class Encounter:
 	var kind: int
 	var x: float
 	var y: float
+	var resolved := false
