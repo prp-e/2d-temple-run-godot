@@ -172,3 +172,4 @@ func add_pattern(kind: int, left: float) -> void:
 		Kind.FIRE:
 			top = FLOOR - 36.0
 		Kind.ROPE:
+			top = FLOOR - 68.0
