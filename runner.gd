@@ -439,6 +439,7 @@ func draw_world(trail_scroll: float, sun: float) -> void:
 	var jungle_tint := Color("#3a4d6c").lerp(Color("#bbcac1"), sun)
 	var ground_tint := Color("#606e88").lerp(Color("#bfb8a6"), sun)
 	draw_backdrop(scroll, jungle_tint)
+	if reduced_motion:
 	for index in range(0 if reduced_motion else 16):
 		var x := fposmod(index * 159.0 - scroll * 0.26, W)
 		var y := 80.0 + fposmod(index * 37.0 + animation * 3.0, 133.0)
