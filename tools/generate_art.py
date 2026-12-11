@@ -102,3 +102,4 @@ log.save("log")
 fire=Canvas(36*6,36)
 for f in range(6):
     c=Canvas(36,36)
+    x=2+(f*3)%7
