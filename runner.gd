@@ -97,3 +97,4 @@ func _input(event: InputEvent) -> void:
 			elif mode == Mode.PAUSED:
 				mode = Mode.RUN
 
+func start_run() -> void:
