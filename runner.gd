@@ -307,6 +307,7 @@ func draw_actors(sun: float) -> void:
 	if mode == Mode.OVER:
 		chase += 19.0
 	var tint := Color("#a9a7ce").lerp(Color.WHITE, sun)
+	var lead := clampf((elapsed - TUTORIAL_LENGTH) / 135.0, 0.0, 1.0)
 	if mode == Mode.TITLE:
 		spirit_x = 257.0
 	frame(SPIRIT, Vector2(spirit_x, FLOOR - 73.0), Vector2i(92, 76), int(animation * 11.0) % 8)
