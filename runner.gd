@@ -369,6 +369,7 @@ func save_record() -> void:
 func write_save() -> void:
 	var save := ConfigFile.new()
 	save.set_value("run", "record", record)
+	save.set_value("accessibility", "reduced_motion", reduced_motion)
 	save.save(SAVE_PATH)
 
 func meters() -> int:
