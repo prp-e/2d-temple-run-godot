@@ -59,6 +59,7 @@ class Canvas:
         raw = b"".join(b"\0" + row for row in self.rows)
         header = struct.pack(">IIBBBBB", self.w, self.h, 8, 6, 0, 0, 0)
         png = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header)
+        png += chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b"")
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
