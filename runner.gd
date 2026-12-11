@@ -174,6 +174,7 @@ func handle_front_mouse(event: InputEventMouse) -> void:
 		return
 
 func handle_front_key(key: int) -> void:
+	match key:
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
