@@ -168,3 +168,4 @@ for row,count in enumerate((8,4,4,1)):
         c.line((x-8,y-7),(x-20,tail-1),2,"583640")
         c.oval(x-9,y-11,16,17,"30242d")
         c.poly([(x-5,y-7),(x+3,y-8),(x+6,y-4),(x+8,y-1),(x+5,y),(x+5,y+3),(x,y+5),(x-5,y+2)],"cb8b68")
+        c.rect(x-3,y-4,7,4,"ecb28a")
