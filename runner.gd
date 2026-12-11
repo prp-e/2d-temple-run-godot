@@ -83,3 +83,4 @@ func _input(event: InputEvent) -> void:
 	match event.physical_keycode:
 		KEY_ENTER, KEY_KP_ENTER:
 			if mode == Mode.TITLE or mode == Mode.OVER:
+				start_run()
