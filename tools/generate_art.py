@@ -83,6 +83,7 @@ for i in range(83):
 for i in range(3):
     offset = i * 7
     sky.poly([(60+offset, 75+offset), (65+offset, 72+offset), (69+offset, 74+offset),
+              (73+offset, 70+offset), (77+offset, 71+offset), (72+offset, 72+offset),
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
