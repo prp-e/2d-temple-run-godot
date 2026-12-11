@@ -18,6 +18,7 @@ func _ready() -> void:
 	cues.append(add_player(GRAVEL, -24.0))
 	cues.append(add_player(LAND, -25.0))
 	cues.append(add_player(LAND, -19.0))
+	cues[Cue.HIT].pitch_scale = 0.82
 	var crackle := FIRE.duplicate() as AudioStreamOggVorbis
 	crackle.loop = true
 	fire = add_player(crackle, -60.0)
