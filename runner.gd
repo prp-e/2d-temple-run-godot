@@ -671,6 +671,7 @@ func draw_title() -> void:
 			draw_rect(Rect2(bounds.position.x - 3.0, y, minf(width + 17.0, bounds.size.x), 1.0), MENU_EMBER)
 		draw_set_transform(baseline, 0.0, Vector2.ONE / ART_SCALE)
 		draw_string(menu_font, Vector2.ZERO, label, HORIZONTAL_ALIGNMENT_LEFT, -1, size * int(ART_SCALE), MENU_CREAM)
+		draw_set_transform(Vector2.ZERO)
 
 func draw_pause_menu() -> void:
 	var paused := mode == Mode.PAUSED
