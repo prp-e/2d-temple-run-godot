@@ -422,6 +422,7 @@ func draw_actors(sun: float, visual_foot: float) -> void:
 		spirit_x = PLAYER - 91.0
 	if mode == Mode.TITLE:
 		spirit_x = 257.0
+	if spirit_x > -DEMON_WIDTH:
 	var row := 0
 	var column := int(animation * 12.0) % 4
 	if foot < FLOOR:
