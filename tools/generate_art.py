@@ -107,6 +107,7 @@ def canopy(layer, palette):
         crown = peak - roll.randrange(13, 61)
         if roll.random() > (0.50 if layer else .67):
             continue
+        lean = roll.randint(-12, 12)
 ground.save("ground")
 
 log=Canvas(44,30)
