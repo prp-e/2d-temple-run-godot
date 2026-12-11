@@ -572,7 +572,6 @@ func draw_pause_menu() -> void:
 		if label == "Motion":
 			label = "Motion: Reduced" if reduced_motion else "Motion: Full"
 		draw_rect(bounds, GOLD if selected else Color("#2c413a"))
-	print_center(title, 116, 22, CREAM)
 	print_center("%d m   /   %d gold   /   Best %d m" % [meters(), coins, maxi(record, meters())], 144, 12, FADED)
 	draw_rect(Rect2(158, 158, 164, 23), GOLD)
 	print_center(action, 174, 11, PANEL)
