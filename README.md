@@ -16,3 +16,4 @@ godot --path ~/w/2d-temple-run-godot --editor
 - **Space** jumps over logs and fire.
 - **Down Arrow** slides under ropes while held.
 - **P** or **Escape** pauses and resumes.
+
