@@ -1,3 +1,4 @@
 import math, random, struct, zlib
 from pathlib import Path
 
+OUT = Path(__file__).parents[1] / "assets"
