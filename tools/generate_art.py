@@ -149,6 +149,7 @@ def canopy(layer, palette):
             image.poly([(x-14, 224), (x-10, 173), (x+3, 167), (x+15, 171), (x+13, 224)], "2d4d47")
             image.poly([(x-8, 221), (x-7, 178), (x+4, 174), (x+9, 177), (x+6, 222)], "44645a")
             for y in (178, 191, 207):
+                image.line((x-8, y+1), (x+7, y), 1, "29483f")
 ground.save("ground")
 
 log=Canvas(44,30)
