@@ -88,7 +88,6 @@ for i in range(3):
 
 sky.save("sky")
 
-        c.rect(x,y+15,13,270-y,palette[0])
         c.oval(x-rr.randrange(2,10),y,rr.randrange(15,35),31,palette[0])
         if layer==0: continue
         if rr.random()<.30:
