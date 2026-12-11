@@ -317,6 +317,7 @@ func take_hit() -> void:
 	mode = Mode.OVER
 	save_record()
 
+func save_record() -> void:
 	var save := ConfigFile.new()
 	save.set_value("run", "record", record)
 	save.save(SAVE_PATH)
