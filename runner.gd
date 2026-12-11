@@ -227,3 +227,4 @@ func _draw() -> void:
 	if not preview:
 		draw_hud()
 	match mode:
+		Mode.TITLE:
