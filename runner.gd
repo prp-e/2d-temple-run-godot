@@ -280,6 +280,7 @@ func draw_world(scroll: float, sun: float) -> void:
 		var x := fposmod(index * 159.0 - scroll * 0.42, W)
 		var y := 80.0 + fposmod(index * 37.0 + animation * 3.0, 133.0)
 		var glow := 0.31 + sin(animation * 3.2 + index) * 0.27
+		draw_rect(Rect2(floorf(x), floorf(y), 0.75, 0.75), Color(0.98, 0.83, 0.48, glow))
 
 func wrap_layer(texture: Texture2D, scroll: float, tint: Color) -> void:
 	var x := -floorf(fposmod(scroll, W))
