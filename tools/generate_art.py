@@ -180,3 +180,4 @@ runner.save("runner")
 spirit=Canvas(92*8,76)
 for f in range(8):
     c=Canvas(92,76)
+    t=f*math.tau/8; s=round(8*math.sin(t)); y=round(2*math.cos(t))
