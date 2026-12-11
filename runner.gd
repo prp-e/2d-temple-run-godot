@@ -141,7 +141,6 @@ func _input(event: InputEvent) -> void:
 		handle_pause_key(event.physical_keycode)
 		return
 	match event.physical_keycode:
-		KEY_ENTER, KEY_KP_ENTER:
 			if mode == Mode.TITLE:
 				start_run()
 		KEY_SPACE:
