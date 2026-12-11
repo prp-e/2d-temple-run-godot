@@ -61,3 +61,4 @@ var pickup_time := 0.0
 var last_kind := -1
 var repeat_count := 0
 
+func _ready() -> void:
