@@ -46,6 +46,7 @@ class Canvas:
             y = a[1] + (b[1] - a[1]) * t
             self.rect(x - width / 2, y - width / 2, width, width, color)
 
+    def oval(self, x, y, width, height, color):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
