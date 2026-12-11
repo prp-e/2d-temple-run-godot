@@ -26,3 +26,4 @@ p { color: var(--muted); }
 .site-header { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding-block: 1.2rem; }
 .wordmark { font-family: var(--display); font-size: 1.15rem; text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; gap: .25rem 1.35rem; padding-left: 1rem; }
+nav a, .site-footer a { color: var(--muted); font-size: .9rem; text-decoration: none; }
