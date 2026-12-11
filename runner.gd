@@ -265,3 +265,4 @@ func draw_encounters(sun: float) -> void:
 		match item.kind:
 			Kind.LOG:
 				draw_texture(LOG, pos, tint)
+			Kind.FIRE:
