@@ -153,3 +153,4 @@ func step_run(delta: float) -> void:
 			pickup_time = 0.24
 		else:
 			take_hit()
+			if mode == Mode.OVER:
