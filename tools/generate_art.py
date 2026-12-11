@@ -32,6 +32,7 @@ class Canvas:
         end = min(self.h, max(y for _, y in points))
         for y in range(start, end):
             crossings = sorted(
+                round(x1 + (x2 - x1) * (y - y1) / (y2 - y1))
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
