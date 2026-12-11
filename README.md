@@ -11,3 +11,4 @@ From a terminal, run:
 ```sh
 godot --path ~/w/2d-temple-run-godot --editor
 ```
+
