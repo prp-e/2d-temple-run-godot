@@ -16,3 +16,4 @@ dest_files=["res://.godot/imported/rope.png-3c593b2451c6eb71b66b5c6cb438d2f4.cte
 [params]
 
 compress/mode=0
+compress/high_quality=false
