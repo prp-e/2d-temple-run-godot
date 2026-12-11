@@ -56,3 +56,4 @@ var spacing := 0.0
 var health := 3
 var coins := 0
 var record := 0
+var hit_time := 0.0
