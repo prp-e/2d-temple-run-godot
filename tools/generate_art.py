@@ -37,6 +37,7 @@ class Canvas:
             )
             for left, right in zip(crossings[::2], crossings[1::2]):
                 self._rect(left, y, right - left + 1, 1, color)
+
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
