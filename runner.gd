@@ -282,3 +282,4 @@ func draw_actors(sun: float) -> void:
 	if mode == Mode.OVER:
 		chase += 19.0
 	var tint := Color("#a9a7ce").lerp(Color.WHITE, sun)
+	var spirit_x := 7.0 + chase
