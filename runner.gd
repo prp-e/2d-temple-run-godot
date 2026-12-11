@@ -71,3 +71,4 @@ func _notification(what: int) -> void:
 	if what == NOTIFICATION_APPLICATION_FOCUS_OUT:
 		slide_held = false
 		if mode == Mode.RUN:
+			mode = Mode.PAUSED
