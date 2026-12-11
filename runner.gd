@@ -318,6 +318,7 @@ func _process(delta: float) -> void:
 	if mode == Mode.RUN:
 		demon_x = lerpf(demon_x, demon_target(), 1.0 - exp(-delta * 1.5))
 	audio.update_fire(fire_proximity() if mode == Mode.RUN else 0.0, delta)
+	audio.update_music(mode == Mode.RUN, menu_visible(), delta)
 	queue_redraw()
 
 func fire_proximity() -> float:
