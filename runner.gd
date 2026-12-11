@@ -597,6 +597,7 @@ func draw_actors(sun: float, visual_foot: float, lead: float) -> void:
 	if hit_time > 0.0 or mode == Mode.OVER:
 		row = 3
 		column = clampi(int((0.34 - hit_time) * 11.8), 0, 3)
+	var x := PLAYER + lead
 	var pos := Vector2(x - 27.0, visual_foot - 55.0)
 	actor_frame(RUNNER, pos, Vector2i(54, 56), column, row, tint, Color("#090f12e6"), Color("#ffe4aaab"))
 	if pickup_time > 0.0:
