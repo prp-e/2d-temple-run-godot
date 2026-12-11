@@ -106,3 +106,4 @@ func start_run() -> void:
 	elapsed = 0.0
 	animation = 0.0
 	distance = 0.0
+	spacing = 200.0
