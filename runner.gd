@@ -328,3 +328,4 @@ func draw_hud() -> void:
 
 func draw_title() -> void:
 	draw_rect(Rect2(0, 0, W, H), Color("#101d2055"))
+	draw_rect(Rect2(18, 29, 249, 159), Color("#112724f3"))
