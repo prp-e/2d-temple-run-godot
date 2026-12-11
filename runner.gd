@@ -311,6 +311,7 @@ func draw_encounters(sun: float) -> void:
 				for strap in [8, 44]:
 					var anchor := rope_top + Vector2(strap, 1)
 					draw_line(anchor - Vector2(0, 60), anchor, Color("#9b815b") * tint, 1.4)
+				draw_texture_rect(ROPE, Rect2(rope_top, Vector2(52, 32)), false, tint)
 			Kind.COIN:
 				if not item.resolved:
 					frame(COIN, pos, Vector2i(16, 16), int(animation * 10.0 + item.x * 0.028 + 12.0) % 6)
