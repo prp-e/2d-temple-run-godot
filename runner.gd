@@ -301,3 +301,4 @@ func draw_actors(sun: float) -> void:
 	var pos := Vector2(x - 29.0, floorf(foot) - 54.0)
 	frame(RUNNER, pos, Vector2i(56, 56), column, row, tint)
 	if pickup_time > 0.0:
+		print_left("+1", Vector2(x + 13.0, foot - 44.0 - (0.24 - pickup_time) * 31.0), 10, GOLD)
