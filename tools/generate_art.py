@@ -7,7 +7,6 @@ SCALE = 2
 
 
 class Canvas:
-        if l >= r: return
         for row in self.rows[max(0,y):max(0,min(self.h,y+h))]:
             row[l*4:r*4] = rgba*(r-l)
     def poly(self,pts,c):
