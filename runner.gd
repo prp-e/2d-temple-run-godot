@@ -30,7 +30,6 @@ const JUMP_SPEED := 310.0
 const START_SPEED := 108.0
 const MAX_SPEED := 218.0
 const SAVE_PATH := "user://emberbound.cfg"
-const COIN := preload("res://assets/coin.png")
 const RUNNER := preload("res://assets/runner.png")
 const SPIRIT := preload("res://assets/spirit.png")
 const CREAM := Color("#f9e3b8")
