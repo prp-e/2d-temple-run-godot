@@ -95,6 +95,7 @@ palettes = [
 ]
 
 def canopy(layer, palette):
+    shadow, bark, leaf, lit = palette
 ground.save("ground")
 
 log=Canvas(44,30)
