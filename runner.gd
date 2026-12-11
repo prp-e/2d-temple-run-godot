@@ -361,7 +361,6 @@ func draw_world(scroll: float, sun: float) -> void:
 	wrap_layer(FOREST, scroll * 0.11 + 64.0, Rect2(0, 0, 692, 236), jungle_tint)
 	draw_rect(Rect2(0, FLOOR, W, H - FLOOR), Color("#14201d"))
 	wrap_layer(GROUND, scroll, Rect2(0, FLOOR - 2, 119, H - FLOOR + 3), ground_tint)
-	for index in range(26):
 		var x := fposmod(index * 159.0 - scroll * 0.42, W)
 		var y := 80.0 + fposmod(index * 37.0 + animation * 3.0, 133.0)
 		var glow := 0.31 + sin(animation * 3.2 + index) * 0.27
