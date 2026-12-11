@@ -159,6 +159,7 @@ for index, colors in enumerate(palettes):
     canopy(index, colors).save(f"jungle_{index + 1}")
 
 ground = Canvas(480, 270)
+ground.rect(0, 221, 480, 49, "1c302c")
 ground.save("ground")
 
 log=Canvas(44,30)
