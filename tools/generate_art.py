@@ -16,3 +16,4 @@ class Canvas:
             row[l*4:r*4] = rgba*(r-l)
     def poly(self,pts,c):
         for y in range(max(0,min(t[1] for t in pts)), min(self.h,max(t[1] for t in pts)+1)):
+            edges=[]
