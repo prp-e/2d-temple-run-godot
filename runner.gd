@@ -353,6 +353,7 @@ func draw_hud() -> void:
 	if elapsed < TUTORIAL_LENGTH:
 		draw_tutorial()
 	elif elapsed < TUTORIAL_LENGTH + 4.0:
+		draw_rect(Rect2(115, 237, 250, 22), Color("#122321ed"))
 
 func draw_title() -> void:
 	draw_rect(Rect2(0, 0, W, H), Color("#101d2055"))
