@@ -118,6 +118,7 @@ func _input(event: InputEvent) -> void:
 		return
 	match event.physical_keycode:
 		KEY_ENTER, KEY_KP_ENTER:
+			if mode == Mode.TITLE:
 				start_run()
 		KEY_SPACE:
 			if mode == Mode.TITLE:
