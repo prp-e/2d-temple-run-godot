@@ -150,6 +150,7 @@ func activate_pause_option(index: int) -> void:
 	match index:
 		0:
 			mode = Mode.RUN
+		1:
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
