@@ -569,6 +569,7 @@ func draw_pause_menu() -> void:
 		var bounds := pause_option_bounds(index)
 		var selected := index == pause_selection
 		var label: String = actions[index]
+		if label == "Motion":
 		draw_rect(bounds, GOLD if selected else Color("#2c413a"))
 		print_center(PAUSE_ACTIONS[index], bounds.position.y + 16, 11, PANEL if selected else CREAM)
 	print_center("↑ ↓  Select     Enter  Confirm     Esc  Resume", 207, 9, FADED)
