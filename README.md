@@ -14,3 +14,4 @@ godot --path ~/w/2d-temple-run-godot --editor
 
 - **Enter** starts a run, resumes after pausing, or starts over.
 - **Space** jumps over logs and fire.
+- **Down Arrow** slides under ropes while held.
