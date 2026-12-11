@@ -64,3 +64,4 @@ var repeat_count := 0
 func _ready() -> void:
 	rng.randomize()
 	var save := ConfigFile.new()
+	if save.load(SAVE_PATH) == OK:
