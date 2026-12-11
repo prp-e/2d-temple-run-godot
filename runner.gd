@@ -104,6 +104,7 @@ func _input(event: InputEvent) -> void:
 		toggle_fullscreen()
 		return
 	if mode == Mode.PAUSED:
+		handle_pause_key(event.physical_keycode)
 	match event.physical_keycode:
 		KEY_ENTER, KEY_KP_ENTER:
 			if mode == Mode.TITLE or mode == Mode.OVER:
