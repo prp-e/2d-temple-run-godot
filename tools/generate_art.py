@@ -81,3 +81,4 @@ for layer,base in enumerate((119,136,157)):
 ground=Canvas(480,270)
 ground.rect(0,221,480,49,"142825")
 ground.rect(0,222,480,6,"3b4731")
+ground.rect(0,228,480,8,"253629")
