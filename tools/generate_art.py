@@ -142,3 +142,4 @@ for row,count in enumerate((8,4,4,1)):
         bob=[0,1,2,1,0,1,2,1][f] if row==0 else 0
         h=(30,23+bob) if row==0 else [(30,20),(29,19),(29,20),(30,22)][f] if row==1 else (35,47) if row==2 else (30,32)
         x,y=h
+        hip=(x-5,y+15) if row!=2 else (x-12,y-1)
