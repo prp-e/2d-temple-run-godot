@@ -201,6 +201,7 @@ func _physics_process(delta: float) -> void:
 		step_run(delta)
 
 func _process(delta: float) -> void:
+	if mode == Mode.RUN or mode == Mode.TITLE:
 	queue_redraw()
 
 func step_run(delta: float) -> void:
