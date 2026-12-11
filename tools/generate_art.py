@@ -39,3 +39,4 @@ class Canvas:
     def frame(self,src,x,y):
         for j,row in enumerate(src.rows):
             self.rows[y+j][x*4:(x+src.w)*4]=row
+
