@@ -151,6 +151,7 @@ func step_run(delta: float) -> void:
 		spawn_tutorial()
 	else:
 		spacing -= travel
+		if spacing <= 0.0:
 	var body := player_bounds()
 	for item in encounters:
 		item.x -= travel
