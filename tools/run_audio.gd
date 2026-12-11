@@ -30,6 +30,7 @@ func _ready() -> void:
 	fire = add_player(crackle, -60.0)
 	var theme := THEME.duplicate() as AudioStreamOggVorbis
 	theme.loop = true
+	music = add_player(theme, -17.0)
 
 func add_player(stream: AudioStream, volume: float, polyphony := 1) -> AudioStreamPlayer:
 	var player := AudioStreamPlayer.new()
