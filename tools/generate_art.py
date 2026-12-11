@@ -5,3 +5,4 @@ OUT = Path(__file__).parents[1] / "assets"
 
 class Canvas:
     def __init__(self, w, h):
+        self.w, self.h = w,h
