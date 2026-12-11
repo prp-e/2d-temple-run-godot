@@ -12,3 +12,4 @@ dest_files=["res://.godot/imported/moonlit_rainforest_chase.ogg-ba4705dd764ece12
 
 [params]
 
+loop=false
