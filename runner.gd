@@ -121,6 +121,7 @@ func start_run() -> void:
 	pickup_time = 0.0
 	last_kind = -1
 	repeat_count = 0
+	tutorial_wave = 0
 	queue_redraw()
 
 func _physics_process(delta: float) -> void:
