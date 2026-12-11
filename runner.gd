@@ -302,6 +302,7 @@ func step_run(delta: float) -> void:
 			take_hit()
 			if mode == Mode.OVER:
 				break
+	encounters = encounters.filter(func(item: Encounter) -> bool: return item.x > distance - 70.0)
 
 func run_speed() -> float:
 	var chase_time := maxf(0.0, elapsed - TUTORIAL_LENGTH)
