@@ -78,3 +78,4 @@ func pack_tile(source: Image, name: String, area: Rect2, size: Vector2i) -> void
 			limit.y = 95
 		if name == "coin":
 			limit = Vector2i(52, 52)
+		item = fit_and_align(item, size, limit)
