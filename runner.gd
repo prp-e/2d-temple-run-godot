@@ -248,3 +248,4 @@ func draw_world(scroll: float, sun: float) -> void:
 		wrap_layer(JUNGLE[layer], scroll * factor, jungle_tint)
 	wrap_layer(GROUND, scroll, jungle_tint)
 	for index in range(25):
+		var x := fposmod(index * 159.0 - scroll * 0.28, W)
