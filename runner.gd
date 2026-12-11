@@ -61,6 +61,7 @@ const GOLD := Color("#ffc76f")
 const FADED := Color("#b4bda0")
 const PANEL := Color("#122321")
 const RED := Color("#f4876c")
+const MENU_CREAM := Color("#fff1d2")
 
 var mode := Mode.TITLE
 var rng := RandomNumberGenerator.new()
