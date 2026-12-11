@@ -2,3 +2,4 @@ config_version=5
 
 [application]
 config/name="Emberbound"
+run/main_scene="res://main.tscn"
