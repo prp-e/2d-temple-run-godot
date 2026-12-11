@@ -21,6 +21,7 @@ class Canvas:
         for row in self.rows[top:bottom]:
             row[left * 4:right * 4] = stripe
 
+    def rect(self, x, y, width, height, color):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
