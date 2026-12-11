@@ -226,3 +226,4 @@ func _draw() -> void:
 	draw_actors(sun)
 	if not preview:
 		draw_hud()
+	match mode:
