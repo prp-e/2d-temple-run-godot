@@ -311,3 +311,4 @@ func draw_hud() -> void:
 	draw_rect(Rect2(10, 9, 460, 33), Color("#122321ec"))
 	draw_line(Vector2(10, 42), Vector2(470, 42), Color("#61745a"))
 	print_left("DISTANCE", Vector2(20, 21), 8, FADED)
+	print_left("%05d m" % meters(), Vector2(20, 35), 12, CREAM)
