@@ -72,6 +72,7 @@ rng = random.Random(632)
 sky = Canvas(480, 270)
 for scan in range(540):
     y = scan / 2
+    t = min(y / 218, 1)
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
