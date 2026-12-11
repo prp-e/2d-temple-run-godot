@@ -17,3 +17,4 @@ func _initialize() -> void:
 	pack_tile(trail, "trunk", Rect2(.31, .12, .35, .29), Vector2i(176, 120))
 	pack_tile(trail, "fire", Rect2(.68, .06, .30, .36), Vector2i(144, 144))
 	pack_tile(trail, "rope", Rect2(.04, .56, .24, .33), Vector2i(208, 128))
+	pack_tile(trail, "path", Rect2(.30, .61, .36, .28), Vector2i.ZERO)
