@@ -24,3 +24,4 @@ class Canvas:
     def line(self,a,b,width,c):
         n = max(abs(a[0]-b[0]),abs(a[1]-b[1]),1)
         for i in range(n+1):
+            t=i/n
