@@ -256,6 +256,7 @@ func fire_proximity() -> float:
 	var closest := 125.0
 	for item in encounters:
 		if item.kind == Kind.FIRE:
+			closest = minf(closest, absf(item.x + 18.0 - distance - PLAYER))
 	return 1.0 - closest / 125.0
 
 func step_run(delta: float) -> void:
