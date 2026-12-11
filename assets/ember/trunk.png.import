@@ -16,3 +16,4 @@ dest_files=["res://.godot/imported/trunk.png-2372ff8cd344e3dc16d6b673a0c764a8.ct
 [params]
 
 compress/mode=0
+compress/high_quality=false
