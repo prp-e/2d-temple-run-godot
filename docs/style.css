@@ -50,3 +50,4 @@ nav a:hover, .site-footer a:hover { color: var(--ink); text-decoration: underlin
 .trail p { margin-top: 1rem; max-width: 33rem; }
 .trail-story { grid-column: 1 / 5; }
 .trail-image { grid-column: 5 / 13; }
+.chase-image { grid-column: 1 / 8; }
