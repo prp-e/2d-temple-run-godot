@@ -35,3 +35,4 @@ func trim(image: Image) -> Image:
 	var bounds := Rect2i(first, last - first + Vector2i.ONE)
 	assert(bounds.has_area(), "An art cell is empty.")
 	return image.get_region(bounds)
+
