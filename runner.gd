@@ -10,3 +10,4 @@ class Encounter:
 	var resolved := false
 
 	func _init(type: int, left: float, top: float) -> void:
+		kind = type
