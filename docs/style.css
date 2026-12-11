@@ -53,3 +53,4 @@ nav a:hover, .site-footer a:hover { color: var(--ink); text-decoration: underlin
 .chase-image { grid-column: 1 / 8; }
 .field-notes { grid-column: 8 / 13; }
 figure img { aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--line); }
+figcaption { margin-top: .5rem; color: var(--muted); font-size: .85rem; }
