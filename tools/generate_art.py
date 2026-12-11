@@ -179,3 +179,4 @@ runner.save("runner")
 
 spirit=Canvas(92*8,76)
 for f in range(8):
+    c=Canvas(92,76)
