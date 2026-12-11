@@ -95,6 +95,7 @@ var reduced_motion := true
 var audio := RunAudio.new()
 
 func _ready() -> void:
+	menu_font.font_names = PackedStringArray(["Georgia", "Liberation Serif", "DejaVu Serif"])
 	add_child(audio)
 	rng.randomize()
 	var save := ConfigFile.new()
