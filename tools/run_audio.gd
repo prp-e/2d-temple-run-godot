@@ -37,3 +37,4 @@ func update_fire(proximity: float, delta: float) -> void:
 		fire.volume_linear = 0.0
 		fire.play()
 	fire.volume_linear = lerpf(fire.volume_linear, proximity * 0.15, 1.0 - exp(-delta * 9.0))
+	if proximity <= 0.0 and fire.volume_linear < 0.001:
