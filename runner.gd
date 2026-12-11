@@ -222,3 +222,4 @@ func _draw() -> void:
 	var sun := daylight()
 	draw_world(scroll, sun)
 	if not preview:
+		draw_encounters(sun)
