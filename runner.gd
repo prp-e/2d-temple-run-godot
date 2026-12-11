@@ -415,7 +415,6 @@ func _draw() -> void:
 	var camera := visual_distance - lead
 	var trail_scroll := animation * 12.0 if preview and not reduced_motion else camera
 	var sun := daylight()
-	draw_world(scroll, sun)
 	if not preview:
 		draw_encounters(sun, distance - visual_distance)
 	draw_actors(sun, visual_foot)
