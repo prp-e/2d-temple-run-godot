@@ -78,3 +78,4 @@ for layer,base in enumerate((119,136,157)):
             c.rect(x+7,189,2,18,"23443c")
     c.save(f"jungle_{layer+1}")
 
+ground=Canvas(480,270)
