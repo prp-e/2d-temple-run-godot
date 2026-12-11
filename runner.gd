@@ -177,3 +177,4 @@ func add_pattern(kind: int, left: float) -> void:
 	for index in range(5):
 		var coin_y := FLOOR - 14.0
 		if kind != Kind.ROPE:
+			coin_y -= sin(index * PI / 4.0) * 47.0
