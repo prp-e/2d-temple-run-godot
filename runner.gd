@@ -209,3 +209,4 @@ func take_hit() -> void:
 	save.set_value("run", "record", record)
 	save.save(SAVE_PATH)
 
+func meters() -> int:
