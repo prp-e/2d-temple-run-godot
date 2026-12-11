@@ -427,7 +427,6 @@ func draw_actors(sun: float, visual_foot: float) -> void:
 		actor_frame(SPIRIT, Vector2(spirit_x, FLOOR - 73.0), Vector2i(98, 74),
 			demon_frame % 4, floori(demon_frame / 4.0), tint, Color("#090b10bc"), Color("#d28a6544"))
 	var row := 0
-	if foot < FLOOR:
 		row = 1
 		column = clampi(int((velocity + JUMP_SPEED) / (JUMP_SPEED / 2.0)), 0, 3)
 	if sliding():
