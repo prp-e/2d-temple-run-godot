@@ -235,3 +235,4 @@ func _draw() -> void:
 			draw_overlay("The spirit caught you", "ENTER   Run again")
 
 func draw_world(scroll: float, sun: float) -> void:
+	var sky_tint := Color("#263965").lerp(Color.WHITE, sun)
