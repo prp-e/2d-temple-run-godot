@@ -572,7 +572,6 @@ func draw_pause_menu() -> void:
 		if label == "Motion":
 			label = "Motion: Reduced" if reduced_motion else "Motion: Full"
 		draw_rect(bounds, GOLD if selected else Color("#2c413a"))
-		print_center(PAUSE_ACTIONS[index], bounds.position.y + 16, 11, PANEL if selected else CREAM)
 	print_center("↑ ↓  Select     Enter  Confirm     Esc  Resume", 207, 9, FADED)
 
 func draw_overlay(title: String, action: String) -> void:
