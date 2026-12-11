@@ -246,6 +246,7 @@ func _process(delta: float) -> void:
 		stride_phase = fposmod(stride_phase + delta * lerpf(9.1, 11.6, pace), 4.0)
 		if mode == Mode.RUN and foot >= FLOOR and not sliding() and hit_time == 0.0:
 			if floori(previous_stride / 2.0) != floori(stride_phase / 2.0):
+				audio.play_step()
 	if mode == Mode.RUN:
 		demon_x = lerpf(demon_x, demon_target(), 1.0 - exp(-delta * 1.5))
 	audio.update_fire(fire_proximity() if mode == Mode.RUN else 0.0, delta)
