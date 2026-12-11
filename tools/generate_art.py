@@ -140,6 +140,7 @@ def canopy(layer, palette):
                 for _ in range(12):
                     cx, cy = tip[0] + roll.uniform(-15, 15), tip[1] + roll.uniform(-5, 2)
                     image.rect(cx, cy, roll.choice((.5, 1, 1.5, 2)), .5, lit)
+    if layer == 0:
 ground.save("ground")
 
 log=Canvas(44,30)
