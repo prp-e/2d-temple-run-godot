@@ -263,6 +263,7 @@ for row,count in enumerate((8,4,4,1)):
         c.line((x-6,y+8),(hip[0]+1,hip[1]-2),1,"77a296")
         c.rect(hip[0]-5,hip[1]-1,3,4,"8a6250")
         c.rect(x-3,y+6,8,2,"e67156")
+        c.rect(x,y+6,4,.5,"ffd08a")
         c.line((x-2,y+7),(x-13,y+11+(f%3)),2,"bd584e")
         runner.frame(c,f*56,row*56)
 runner.save("runner")
