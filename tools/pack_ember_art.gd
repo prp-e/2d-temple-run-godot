@@ -22,3 +22,4 @@ func _initialize() -> void:
 	quit()
 
 func trim(image: Image) -> Image:
+	var first := image.get_size()
