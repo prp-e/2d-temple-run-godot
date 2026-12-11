@@ -31,6 +31,7 @@ const START_SPEED := 108.0
 const MAX_SPEED := 254.0
 const REDUCED_MAX_SPEED := 218.0
 const DEMON_WIDTH := 98.0
+const TITLE_ACTIONS := ["Start Run", "Options", "Quit Game"]
 const PAUSE_ACTIONS := ["Resume", "Back To Main Menu", "Quit Game", "Motion"]
 const CAUGHT_ACTIONS := ["Run Again", "Back To Main Menu", "Quit Game"]
 const SAVE_PATH := "user://emberbound.cfg"
