@@ -281,6 +281,7 @@ func step_run(delta: float) -> void:
 			audio.play_cue(RunAudio.Cue.LAND)
 	var is_sliding := sliding()
 	if is_sliding and not was_sliding:
+		audio.play_cue(RunAudio.Cue.SLIDE)
 	if elapsed < TUTORIAL_LENGTH:
 		spawn_tutorial()
 	else:
