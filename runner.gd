@@ -659,6 +659,7 @@ func draw_title() -> void:
 	var options := mode == Mode.OPTIONS
 	if options:
 		draw_rect(Rect2(19, 110, 150, 100), Color("#050d18d9"))
+	var labels := front_actions()
 
 func draw_pause_menu() -> void:
 	var paused := mode == Mode.PAUSED
