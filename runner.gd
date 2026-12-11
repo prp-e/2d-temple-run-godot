@@ -285,6 +285,7 @@ func draw_world(scroll: float, sun: float) -> void:
 func draw_foreground(scroll: float, sun: float) -> void:
 	var tint := Color("#323f5e").lerp(Color("#75816a"), sun)
 	var offset := -fposmod(scroll * 1.28 + 47.0, 173.0)
+	for index in range(4):
 
 func draw_encounters(sun: float) -> void:
 	var tint := Color("#8d91b9").lerp(Color.WHITE, sun)
