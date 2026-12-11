@@ -80,3 +80,4 @@ func _input(event: InputEvent) -> void:
 		slide_held = event.pressed
 	if not event.pressed:
 		return
+	match event.physical_keycode:
