@@ -447,6 +447,7 @@ func actor_frame(sheet: Texture2D, pos: Vector2, size: Vector2i, column: int, ro
 	for offset in [Vector2(-0.75, 0), Vector2(0.75, 0), Vector2(0, -0.75), Vector2(0, 0.75)]:
 		frame(sheet, pos + offset, size, column, row, outline)
 	frame(sheet, pos + Vector2(-0.45, -0.65), size, column, row, rim)
+	frame(sheet, pos, size, column, row, tint)
 
 func frame(sheet: Texture2D, pos: Vector2, size: Vector2i, column: int, row := 0, tint := Color.WHITE) -> void:
 	var cell := Vector2(size)
