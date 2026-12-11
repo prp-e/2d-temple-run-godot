@@ -164,6 +164,7 @@ func front_option_bounds(index: int) -> Rect2:
 func handle_front_mouse(event: InputEventMouse) -> void:
 	var point := get_global_transform_with_canvas().affine_inverse() * event.position
 	for index in range(front_actions().size()):
+		if not front_option_bounds(index).has_point(point):
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
