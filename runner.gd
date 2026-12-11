@@ -307,7 +307,6 @@ func draw_encounters(sun: float) -> void:
 			Kind.FIRE:
 				draw_fire(pos)
 			Kind.ROPE:
-				frame(ROPE, pos, Vector2i(52, 70), 0, 0, tint)
 			Kind.COIN:
 				if not item.resolved:
 					frame(COIN, pos, Vector2i(16, 16), int(animation * 10.0 + item.x * 0.028 + 12.0) % 6)
