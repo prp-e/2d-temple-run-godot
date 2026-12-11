@@ -170,6 +170,7 @@ func pause_option_at(point: Vector2) -> int:
 func activate_pause_option(index: int) -> void:
 	match index:
 		0:
+			if mode == Mode.OVER:
 		1:
 			save_record()
 			reset_run()
