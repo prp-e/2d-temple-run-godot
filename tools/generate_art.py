@@ -196,3 +196,4 @@ for f in range(8):
     c.rect(58,30+y,3,1,"ffe5a0"); c.rect(66,30+y,3,1,"ffca75")
     c.rect(61,38+y,9,3,"4c3440"); c.rect(63,38+y,2,2,"e1bd9b"); c.rect(67,38+y,2,2,"e1bd9b")
     for i in range(9): c.rect(16+(i*11+f*4)%58,7+(i*13+f*6)%46,1+i%2,1+i%2,"df775299")
+    spirit.frame(c,f*92,0)
