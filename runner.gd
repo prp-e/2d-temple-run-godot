@@ -1,5 +1,6 @@
 extends Node2D
 
+enum Mode { TITLE, RUN, PAUSED, OVER, OPTIONS }
 enum Kind { LOG, FIRE, ROPE, COIN }
 
 class Encounter:
