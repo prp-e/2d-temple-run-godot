@@ -8,3 +8,4 @@
   --line: #40554f;
   --display: Georgia, "Times New Roman", serif;
   font-family: system-ui, sans-serif;
+  background: var(--night);
