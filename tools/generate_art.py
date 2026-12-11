@@ -164,6 +164,7 @@ ground.rect(0, 222, 480, 6, "776549")
 ground.rect(0, 228, 480, 8, "413f33")
 for i in range(940):
     x, y = rng.uniform(0, 480), rng.uniform(221, 270)
+    colors = ("ad9465", "678154", "536a46") if y < 228 else ("2a3d37", "574b38", "435849", "223932")
 ground.save("ground")
 
 log=Canvas(44,30)
