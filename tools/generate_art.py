@@ -133,3 +133,4 @@ for f,w in enumerate((13,10,5,3,6,10)):
     if w>=9: c.poly([(7,4),(9,7),(7,10),(5,7)],"fef0a6")
     coins.frame(c,f*16,0)
 coins.save("coin")
+
