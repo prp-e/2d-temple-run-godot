@@ -335,6 +335,7 @@ func daylight() -> float:
 
 func _draw() -> void:
 	var preview := mode == Mode.TITLE
+	var blend := Engine.get_physics_interpolation_fraction() if mode == Mode.RUN else 1.0
 	var sun := daylight()
 	draw_world(scroll, sun)
 	if not preview:
