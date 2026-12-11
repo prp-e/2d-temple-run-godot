@@ -89,6 +89,7 @@ for i in range(3):
 sky.save("sky")
 
 palettes = [
+    ("5b7772", "6c8c79", "80968a", "96a184"),
 
 ground=Canvas(480,270)
 ground.rect(0,221,480,49,"142825")
