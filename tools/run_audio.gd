@@ -8,6 +8,7 @@ const LEAVES_LEFT := preload("res://assets/audio/leaves01.ogg")
 const LEAVES_RIGHT := preload("res://assets/audio/leaves02.ogg")
 const LAND := preload("res://assets/audio/landing.wav")
 const FIRE := preload("res://assets/audio/fire.ogg")
+const THEME := preload("res://assets/audio/moonlit_rainforest_chase.ogg")
 
 var cues: Array[AudioStreamPlayer] = []
 var fire: AudioStreamPlayer
