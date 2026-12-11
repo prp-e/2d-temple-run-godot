@@ -489,6 +489,7 @@ func _draw() -> void:
 	draw_actors(sun, visual_foot, lead)
 	draw_foreground(scenery_scroll(camera), sun)
 	draw_hud()
+	if menu_visible():
 
 func camera_lead(travel: float) -> float:
 	return 40.0 * (1.0 - exp(-travel / 260.0)) + 48.0 * (1.0 - exp(-travel / 2900.0))
