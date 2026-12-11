@@ -307,7 +307,6 @@ func draw_encounters(sun: float) -> void:
 			Kind.FIRE:
 				draw_fire(pos)
 			Kind.ROPE:
-					var top := pos + Vector2(strand, 0)
 					draw_line(top - Vector2(0, 42), top, Color("#7b6648") * tint, 2.0)
 				frame(ROPE, pos, Vector2i(52, 70), 0, 0, tint)
 			Kind.COIN:
