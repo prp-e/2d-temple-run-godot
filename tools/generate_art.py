@@ -112,3 +112,4 @@ for f in range(6):
 fire.save("fire")
 
 rope=Canvas(52,70)
+for x in (4,45):
