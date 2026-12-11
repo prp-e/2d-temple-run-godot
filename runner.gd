@@ -41,6 +41,7 @@ const FORESTS := [
 	preload("res://assets/ember/day_2.png"),
 	preload("res://assets/ember/day_3.png"),
 	preload("res://assets/ember/day_4.png"),
+	preload("res://assets/ember/day_5.png"),
 const GROUND := preload("res://assets/ember/path.png")
 const FERNS := preload("res://assets/ember/ferns.png")
 const LOG := preload("res://assets/ember/trunk.png")
