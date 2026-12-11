@@ -61,3 +61,4 @@ for layer,base in enumerate((119,136,157)):
         y=base+round(math.sin(local*math.tau/480*(layer+1))*17)+rr.randrange(-14,12)
         c.rect(x,y+15,13,270-y,palette[0])
         c.oval(x-rr.randrange(2,10),y,rr.randrange(15,35),31,palette[0])
+        if layer==0: continue
