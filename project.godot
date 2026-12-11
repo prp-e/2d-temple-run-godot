@@ -1,7 +1,6 @@
 config_version=5
 
 [application]
-config/name="Emberbound"
 run/main_scene="res://main.tscn"
 config/icon="res://assets/ember/coin.png"
 
