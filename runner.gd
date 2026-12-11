@@ -110,7 +110,6 @@ func _input(event: InputEvent) -> void:
 		KEY_ENTER, KEY_KP_ENTER:
 			if mode == Mode.TITLE or mode == Mode.OVER:
 				start_run()
-				mode = Mode.RUN
 		KEY_SPACE:
 			if mode == Mode.TITLE:
 				start_run()
