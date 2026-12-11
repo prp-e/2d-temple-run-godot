@@ -32,3 +32,4 @@ const JUNGLE := [
 const GROUND := preload("res://assets/ground.png")
 const LOG := preload("res://assets/log.png")
 const FIRE := preload("res://assets/fire.png")
+const ROPE := preload("res://assets/rope.png")
