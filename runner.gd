@@ -122,3 +122,4 @@ func _physics_process(delta: float) -> void:
 	if mode == Mode.RUN:
 		step_run(delta)
 	queue_redraw()
+
