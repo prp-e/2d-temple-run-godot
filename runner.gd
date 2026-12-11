@@ -400,6 +400,7 @@ func _draw() -> void:
 			draw_pause_menu()
 
 func scenery_scroll(world_distance: float) -> float:
+	return 0.0 if reduced_motion else world_distance
 
 func draw_world(scroll: float, sun: float) -> void:
 	var jungle_tint := Color("#3a4d6c").lerp(Color("#bbcac1"), sun)
