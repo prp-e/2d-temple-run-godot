@@ -126,6 +126,7 @@ func pause_run() -> void:
 	previous_distance = distance
 	previous_foot = foot
 
+func handle_pause_key(key: int) -> void:
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
