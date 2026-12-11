@@ -144,3 +144,4 @@ for row,count in enumerate((8,4,4,1)):
         x,y=h
         hip=(x-5,y+15) if row!=2 else (x-12,y-1)
         if row==0:
+            s=round(11*math.sin(phase))
