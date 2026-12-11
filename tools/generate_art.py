@@ -169,6 +169,7 @@ for i in range(940):
 for x in range(2, 479, 7):
     if rng.random() < .32:
         for dx in (-2, 0, 2):
+            ground.line((x, 223), (x+dx, 223-rng.randrange(1, 6)), .5, rng.choice(("a3a561", "7c945b")))
 ground.save("ground")
 
 log=Canvas(44,30)
