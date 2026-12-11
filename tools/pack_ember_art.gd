@@ -21,3 +21,4 @@ func _initialize() -> void:
 	pack_tile(trail, "ferns", Rect2(.66, .61, .34, .29), Vector2i.ZERO)
 	quit()
 
+func trim(image: Image) -> Image:
