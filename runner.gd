@@ -154,6 +154,7 @@ func front_menu_visible() -> bool:
 func front_actions() -> Array:
 	if mode == Mode.TITLE:
 		return TITLE_ACTIONS
+	var motion := "Reduced" if reduced_motion else "Full"
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
