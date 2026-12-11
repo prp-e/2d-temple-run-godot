@@ -9,3 +9,4 @@ Import `project.godot` in Godot 4.7 and press **F6** with the main scene open or
 From a terminal, run:
 
 ```sh
+godot --path ~/w/2d-temple-run-godot --editor
