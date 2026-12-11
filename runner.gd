@@ -133,6 +133,7 @@ func handle_pause_key(key: int) -> void:
 		KEY_DOWN:
 			pause_selection = posmod(pause_selection + 1, PAUSE_ACTIONS.size())
 		KEY_ENTER, KEY_KP_ENTER, KEY_SPACE:
+			activate_pause_option(pause_selection)
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
