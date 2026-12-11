@@ -27,3 +27,4 @@ const SKY := preload("res://assets/sky.png")
 const JUNGLE := [
 	preload("res://assets/jungle_1.png"),
 	preload("res://assets/jungle_2.png"),
+	preload("res://assets/jungle_3.png"),
