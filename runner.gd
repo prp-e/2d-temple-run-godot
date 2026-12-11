@@ -477,6 +477,7 @@ func daylight() -> float:
 func _draw() -> void:
 	if front_menu_visible():
 		draw_title()
+		return
 	var blend := Engine.get_physics_interpolation_fraction() if mode == Mode.RUN else 1.0
 	var visual_distance := lerpf(previous_distance, distance, blend)
 	var visual_foot := lerpf(previous_foot, foot, blend)
