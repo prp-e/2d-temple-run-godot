@@ -6,7 +6,6 @@ run/main_scene="res://main.tscn"
 config/icon="res://assets/coin.png"
 
 [display]
-window/size/window_width_override=960
 window/size/window_height_override=540
 window/stretch/mode="viewport"
 window/stretch/aspect="keep"
