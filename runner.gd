@@ -211,3 +211,4 @@ func take_hit() -> void:
 
 func meters() -> int:
 	return int(distance / 7.0)
+
