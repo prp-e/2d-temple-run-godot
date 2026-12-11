@@ -258,3 +258,4 @@ func wrap_layer(texture: Texture2D, scroll: float, tint: Color) -> void:
 	draw_texture(texture, Vector2(x, 0), tint)
 	draw_texture(texture, Vector2(x + W, 0), tint)
 
+func draw_encounters(sun: float) -> void:
