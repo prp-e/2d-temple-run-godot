@@ -199,3 +199,4 @@ func encounter_bounds(item: Encounter) -> Rect2:
 			return Rect2(item.x + 2.0, item.y + 2.0, 12.0, 12.0)
 
 func take_hit() -> void:
+	health -= 1
