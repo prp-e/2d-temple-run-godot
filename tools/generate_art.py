@@ -155,3 +155,4 @@ for row,count in enumerate((8,4,4,1)):
             c.rect(e[0]-2,e[1]-2,9,4,("35262b","59403a")[i]); c.rect(e[0]-2,e[1]+1,9,1,"241e25")
         chest=(x-4,y+6)
         c.line(chest,hip,12,"22282b")
+        c.line(chest,(hip[0]+1,hip[1]-2),8,"417b75")
