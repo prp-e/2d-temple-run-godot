@@ -130,6 +130,7 @@ def canopy(layer, palette):
                                 (cx+radius*.55, cy-4), (cx+radius*.64, cy-2),
                                 (cx+radius, cy+1), (cx+radius*.73, cy+1.5),
                                 (cx+radius*.57, cy+3), (cx+radius*.37, cy+3),
+                                (cx+radius*.27, cy+4), (cx-3, cy+5), (cx-radius*.7, cy+3)],
 ground.save("ground")
 
 log=Canvas(44,30)
