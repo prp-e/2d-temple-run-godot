@@ -211,6 +211,7 @@ func _process(delta: float) -> void:
 
 func step_run(delta: float) -> void:
 	previous_distance = distance
+	previous_foot = foot
 	elapsed += delta
 	var speed := run_speed()
 	var travel := speed * delta
