@@ -44,3 +44,4 @@ func fit_and_align(image: Image, size: Vector2i, limit: Vector2i) -> Image:
 	canvas.blit_rect(image, Rect2i(Vector2i.ZERO, extent), Vector2i((size.x - extent.x) / 2, size.y - extent.y))
 	return canvas
 
+func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String) -> void:
