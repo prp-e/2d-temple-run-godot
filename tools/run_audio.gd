@@ -12,3 +12,4 @@ var fire: AudioStreamPlayer
 
 func _ready() -> void:
 	cues.append(add_player(COIN, -19.0, 3))
+	cues.append(add_player(JUMP, -23.0))
