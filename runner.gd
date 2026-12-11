@@ -444,6 +444,7 @@ func draw_actors(sun: float, visual_foot: float) -> void:
 		print_left("+1", Vector2(x + 13.0, visual_foot - 44.0 - (0.24 - pickup_time) * 31.0), 10, GOLD)
 
 func actor_frame(sheet: Texture2D, pos: Vector2, size: Vector2i, column: int, row: int, tint: Color, outline: Color, rim: Color) -> void:
+	for offset in [Vector2(-0.75, 0), Vector2(0.75, 0), Vector2(0, -0.75), Vector2(0, 0.75)]:
 
 func frame(sheet: Texture2D, pos: Vector2, size: Vector2i, column: int, row := 0, tint := Color.WHITE) -> void:
 	var cell := Vector2(size)
