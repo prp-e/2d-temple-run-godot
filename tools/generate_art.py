@@ -74,6 +74,7 @@ for scan in range(540):
     y = scan / 2
     t = min(y / 218, 1)
     color = bytes(round(a + (b - a) * t) for a, b in zip((25, 68, 84), (203, 169, 117)))
+    sky.rect(0, y, 480, .5, color.hex())
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
