@@ -221,3 +221,4 @@ func _draw() -> void:
 	var scroll := animation * 22.0 if preview else distance
 	var sun := daylight()
 	draw_world(scroll, sun)
+	if not preview:
