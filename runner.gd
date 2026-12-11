@@ -316,3 +316,4 @@ func draw_hud() -> void:
 	print_left("%03d" % coins, Vector2(143, 30), 12, GOLD)
 	print_left("DAY %02d" % (int(elapsed / DAY_LENGTH) + 1), Vector2(222, 22), 9, CREAM)
 	draw_rect(Rect2(222, 28, 54, 4), Color("#354840"))
+	draw_rect(Rect2(222, 28, 54.0 * daylight(), 4), GOLD)
