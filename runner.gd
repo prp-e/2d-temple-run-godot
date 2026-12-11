@@ -434,6 +434,7 @@ func draw_backdrop(scroll: float, tint: Color) -> void:
 	var index := backdrop_index()
 	var parallax := scroll * 0.11
 	var tile := Rect2(0, 0, 692, 236)
+	var dawn := fposmod(elapsed, DAY_LENGTH)
 
 func draw_foreground(scroll: float, sun: float) -> void:
 	var tint := Color("#323f5e").lerp(Color("#75816a"), sun)
