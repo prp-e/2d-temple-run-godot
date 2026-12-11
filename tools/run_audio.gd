@@ -14,6 +14,7 @@ var fire: AudioStreamPlayer
 var left_step := true
 
 func _ready() -> void:
+	cues.append(add_player(COIN, -21.0, 3))
 	cues.append(add_player(LAND, -25.0))
 	cues.append(add_player(LAND, -19.0))
 	cues[Cue.HIT].pitch_scale = 0.73
