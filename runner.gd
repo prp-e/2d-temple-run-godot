@@ -364,6 +364,7 @@ func save_record() -> void:
 	if result <= record:
 		return
 	record = result
+	write_save()
 	var save := ConfigFile.new()
 	save.set_value("run", "record", record)
 	save.save(SAVE_PATH)
