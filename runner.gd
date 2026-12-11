@@ -197,3 +197,4 @@ func encounter_bounds(item: Encounter) -> Rect2:
 			return Rect2(item.x + 5.0, item.y, 43.0, 57.0)
 		_:
 			return Rect2(item.x + 2.0, item.y + 2.0, 12.0, 12.0)
+
