@@ -14,3 +14,4 @@ dest_files=["res://.godot/imported/coin.wav-e1bec9e9502a5df388e6fd33d4bb5689.sam
 
 force/8_bit=false
 force/mono=false
+force/max_rate=false
