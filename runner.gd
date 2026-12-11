@@ -82,7 +82,6 @@ func _notification(what: int) -> void:
 	if what == NOTIFICATION_APPLICATION_FOCUS_OUT:
 		slide_held = false
 		if mode == Mode.RUN:
-			mode = Mode.PAUSED
 
 func _input(event: InputEvent) -> void:
 	if event is not InputEventKey or event.echo:
