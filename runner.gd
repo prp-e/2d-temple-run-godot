@@ -340,3 +340,4 @@ func draw_title() -> void:
 	if record > 0:
 		print_left("Best   %d m" % record, Vector2(348, 249), 11, CREAM)
 
+func draw_overlay(title: String, action: String) -> void:
