@@ -228,3 +228,4 @@ func _draw() -> void:
 		draw_hud()
 	match mode:
 		Mode.TITLE:
+			draw_title()
