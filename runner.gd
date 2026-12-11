@@ -107,3 +107,4 @@ func start_run() -> void:
 	animation = 0.0
 	distance = 0.0
 	spacing = 200.0
+	health = 3
