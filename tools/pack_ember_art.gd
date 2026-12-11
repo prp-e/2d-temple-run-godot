@@ -13,3 +13,4 @@ func _initialize() -> void:
 		return
 	pack_actor(explorer, Vector2i(4, 4), Vector2i(216, 224), "explorer")
 	pack_actor(demon, Vector2i(4, 2), Vector2i(392, 296), "demon")
+	pack_tile(trail, "coin", Rect2(.09, .12, .15, .26), Vector2i(64, 64))
