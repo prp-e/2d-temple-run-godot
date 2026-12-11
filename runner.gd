@@ -369,6 +369,7 @@ func draw_hud() -> void:
 	draw_line(Vector2(10, 42), Vector2(470, 42), Color("#61745a"))
 	print_left("DISTANCE", Vector2(20, 21), 8, FADED)
 	print_left("%05d m" % meters(), Vector2(20, 35), 12, CREAM)
+	draw_coin(Vector2(124, 17))
 	print_left("%03d" % coins, Vector2(143, 30), 12, GOLD)
 	print_left("DAY %02d" % (int(elapsed / DAY_LENGTH) + 1), Vector2(222, 22), 9, CREAM)
 	draw_rect(Rect2(222, 28, 54, 4), Color("#354840"))
