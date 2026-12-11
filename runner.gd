@@ -339,3 +339,4 @@ func draw_title() -> void:
 	print_left("SPACE  Jump       DOWN  Slide", Vector2(33, 165), 10, CREAM)
 	if record > 0:
 		print_left("Best   %d m" % record, Vector2(348, 249), 11, CREAM)
+
