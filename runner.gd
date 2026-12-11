@@ -665,6 +665,7 @@ func draw_title() -> void:
 		var baseline := bounds.position + Vector2(4, 17)
 		var size := 13 if options else 16
 		var label: String = labels[index]
+		if index == front_selection:
 
 func draw_pause_menu() -> void:
 	var paused := mode == Mode.PAUSED
