@@ -229,3 +229,4 @@ func _draw() -> void:
 	match mode:
 		Mode.TITLE:
 			draw_title()
+		Mode.PAUSED:
