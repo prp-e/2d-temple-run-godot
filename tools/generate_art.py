@@ -134,6 +134,7 @@ def canopy(layer, palette):
                                roll.choices((shadow, bark, leaf, lit), (3, 10, 8, 1))[0])
                     for vein in range(7):
                         vx = cx + roll.uniform(-radius*.6, radius*.6)
+                        vy = cy + roll.uniform(-2, 3)
 ground.save("ground")
 
 log=Canvas(44,30)
