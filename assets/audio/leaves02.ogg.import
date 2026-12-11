@@ -13,3 +13,4 @@ dest_files=["res://.godot/imported/leaves02.ogg-c956a66592ff6f77dc2bf2be69c742ae
 [params]
 
 loop=false
+loop_offset=0
