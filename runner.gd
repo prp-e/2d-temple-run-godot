@@ -200,3 +200,4 @@ func encounter_bounds(item: Encounter) -> Rect2:
 
 func take_hit() -> void:
 	health -= 1
+	hit_time = 0.34
