@@ -435,4 +435,5 @@ func print_left(value: String, pos: Vector2, size: int, color: Color) -> void:
 	draw_set_transform(Vector2.ZERO)
 
 func print_center(value: String, y: float, size: int, color: Color) -> void:
+	var width := ThemeDB.fallback_font.get_string_size(value, HORIZONTAL_ALIGNMENT_LEFT, -1, size * int(ART_SCALE)).x / ART_SCALE
 	print_left(value, Vector2(roundf((W - width) / 2.0), y), size, color)
