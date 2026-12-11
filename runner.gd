@@ -119,7 +119,6 @@ func start_run() -> void:
 	coins = 0
 	hit_time = 0.0
 	pickup_time = 0.0
-	repeat_count = 1
 	add_pattern(Kind.LOG, 357.0)
 	queue_redraw()
 
