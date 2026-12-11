@@ -12,7 +12,6 @@ From a terminal, run:
 godot --path ~/w/2d-temple-run-godot --editor
 ```
 
-- **Enter** starts a run, resumes after pausing, or starts over.
 - **Space** jumps over logs and fire.
 - **Down Arrow** slides under ropes while held.
 - **P** or **Escape** opens the pause menu. Use the arrow keys and **Enter**, or click **Resume**, **Back To Main Menu**, or **Quit Game**.
