@@ -239,6 +239,7 @@ func _process(delta: float) -> void:
 func fire_proximity() -> float:
 	var closest := 125.0
 	for item in encounters:
+		if item.kind == Kind.FIRE:
 
 func step_run(delta: float) -> void:
 	previous_distance = distance
