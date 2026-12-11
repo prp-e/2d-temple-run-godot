@@ -206,6 +206,7 @@ func _process(delta: float) -> void:
 		var pace := (run_speed() - START_SPEED) / (MAX_SPEED - START_SPEED)
 		stride_phase = fposmod(stride_phase + delta * lerpf(9.1, 11.6, pace), 4.0)
 	if mode == Mode.RUN:
+		demon_x = lerpf(demon_x, demon_target(), 1.0 - exp(-delta * 1.5))
 	queue_redraw()
 
 func step_run(delta: float) -> void:
