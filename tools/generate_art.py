@@ -7,7 +7,6 @@ SCALE = 2
 
 
 class Canvas:
-        l,r = max(0,x),min(self.w,x+w)
         if l >= r: return
         for row in self.rows[max(0,y):max(0,min(self.h,y+h))]:
             row[l*4:r*4] = rgba*(r-l)
