@@ -344,3 +344,4 @@ func draw_overlay(title: String, action: String) -> void:
 	draw_rect(Rect2(0, 42, W, H - 42), Color("#0c1719aa"))
 	draw_rect(Rect2(88, 85, 304, 112), PANEL)
 	draw_line(Vector2(88, 85), Vector2(392, 85), GOLD)
+	print_center(title, 116, 22, CREAM)
