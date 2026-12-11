@@ -26,3 +26,4 @@ compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
+roughness/src_normal=""
