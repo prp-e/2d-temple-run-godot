@@ -61,3 +61,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 		for col in range(grid.x):
 			var sprite := sprites[col]
 			var extent := Vector2i(Vector2(sprite.get_size()) * scale)
+			if basename == "explorer" and row == 2:
