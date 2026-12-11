@@ -22,3 +22,4 @@ class Canvas:
             edges.sort()
             for l,r in zip(edges[::2],edges[1::2]): self.rect(l,y,r-l+1,1,c)
     def line(self,a,b,width,c):
+        n = max(abs(a[0]-b[0]),abs(a[1]-b[1]),1)
