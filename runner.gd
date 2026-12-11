@@ -11,3 +11,4 @@ class Encounter:
 
 	func _init(type: int, left: float, top: float) -> void:
 		kind = type
+		x = left
