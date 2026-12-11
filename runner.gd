@@ -4,3 +4,4 @@ enum Mode { TITLE, RUN, PAUSED, OVER }
 enum Kind { LOG, FIRE, ROPE, COIN }
 
 class Encounter:
+	var kind: int
