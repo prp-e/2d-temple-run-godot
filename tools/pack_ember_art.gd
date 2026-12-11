@@ -64,3 +64,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 			if basename == "explorer" and row == 2:
 				extent.x = clampi(roundi(sprite.get_width() * 0.58), 110, 195)
 			sprite.resize(extent.x, extent.y, Image.INTERPOLATE_NEAREST)
+			var offset := Vector2i((size.x - extent.x) / 2, size.y - extent.y - 5)
