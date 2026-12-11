@@ -11,3 +11,4 @@ var cues: Array[AudioStreamPlayer] = []
 var fire: AudioStreamPlayer
 
 func _ready() -> void:
+	cues.append(add_player(COIN, -19.0, 3))
