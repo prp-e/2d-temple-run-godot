@@ -68,3 +68,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 			canvas.blit_rect(sprite, Rect2i(Vector2i.ZERO, extent), Vector2i(col, row) * size + offset)
 	save(canvas, basename)
 
+func pack_tile(source: Image, name: String, area: Rect2, size: Vector2i) -> void:
