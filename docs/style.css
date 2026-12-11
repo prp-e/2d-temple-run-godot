@@ -29,3 +29,4 @@ nav { display: flex; flex-wrap: wrap; gap: .25rem 1.35rem; padding-left: 1rem; }
 nav a, .site-footer a { color: var(--muted); font-size: .9rem; text-decoration: none; }
 nav a:hover, .site-footer a:hover { color: var(--ink); text-decoration: underline; }
 
+.hero { min-height: 35rem; display: grid; align-items: center; position: relative; isolation: isolate; overflow: hidden; border-block: 1px solid var(--line); }
