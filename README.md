@@ -24,4 +24,3 @@ The first minute teaches jumps and slides with harmless practice collisions. Aft
 
 The game uses a 1920 × 1080 reference canvas and starts in full screen. The forest backdrop, trail, and foreground foliage scroll at different rates.
 
-The game renders at 960 × 540. The explorer sheet uses 112 × 112 cells, with one row each for the run, jump, slide, and stumble. The chase spirit uses eight 184 × 152 cells. The coin and fire each use six frames.
