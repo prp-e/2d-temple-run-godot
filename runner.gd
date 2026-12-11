@@ -359,6 +359,7 @@ func draw_hud() -> void:
 func draw_tutorial() -> void:
 	var message := "Follow the gold to collect it."
 	if elapsed >= 4.0:
+		message = "SPACE   Jump over the fallen trunk"
 
 func draw_title() -> void:
 	draw_rect(Rect2(0, 0, W, H), Color("#101d2055"))
