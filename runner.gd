@@ -318,3 +318,4 @@ func draw_hud() -> void:
 	draw_rect(Rect2(222, 28, 54, 4), Color("#354840"))
 	draw_rect(Rect2(222, 28, 54.0 * daylight(), 4), GOLD)
 	print_left("SPIRIT", Vector2(373, 28), 9, FADED)
+	for index in range(3):
