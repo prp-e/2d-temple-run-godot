@@ -22,6 +22,5 @@ The first minute teaches jumps and slides with harmless practice collisions. Aft
 
 ## Artwork
 
-`assets/` contains the game's original RGBA pixel art. `tools/generate_art.py` reproduces it with Python 3 and the standard library.
 
 The game renders at 960 × 540. The explorer sheet uses 112 × 112 cells, with one row each for the run, jump, slide, and stumble. The chase spirit uses eight 184 × 152 cells. The coin and fire each use six frames.
