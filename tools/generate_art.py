@@ -70,6 +70,7 @@ class Canvas:
 
 rng = random.Random(632)
 sky = Canvas(480, 270)
+for scan in range(540):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
