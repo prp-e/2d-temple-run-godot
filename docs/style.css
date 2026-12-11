@@ -13,3 +13,4 @@
   line-height: 1.65;
 }
 
+*, *::before, *::after { box-sizing: border-box; }
