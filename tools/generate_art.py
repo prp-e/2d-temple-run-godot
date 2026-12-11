@@ -88,7 +88,6 @@ for i in range(3):
 
 sky.save("sky")
 
-    c.save(f"jungle_{layer+1}")
 
 ground=Canvas(480,270)
 ground.rect(0,221,480,49,"142825")
