@@ -10,3 +10,4 @@ const FIRE := preload("res://assets/audio/fire.ogg")
 var cues: Array[AudioStreamPlayer] = []
 var fire: AudioStreamPlayer
 
+func _ready() -> void:
