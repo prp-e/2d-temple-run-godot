@@ -30,3 +30,4 @@ const JUNGLE := [
 	preload("res://assets/jungle_3.png"),
 ]
 const GROUND := preload("res://assets/ground.png")
+const LOG := preload("res://assets/log.png")
