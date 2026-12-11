@@ -6,3 +6,4 @@ const OUTPUT := "res://assets/ember/"
 func _initialize() -> void:
 	var explorer := Image.load_from_file(SOURCE + "explorer.png")
 	var demon := Image.load_from_file(SOURCE + "demon.png")
+	var trail := Image.load_from_file(SOURCE + "trail.png")
