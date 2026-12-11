@@ -152,6 +152,7 @@ func front_menu_visible() -> bool:
 	return mode == Mode.TITLE or mode == Mode.OPTIONS
 
 func front_actions() -> Array:
+	if mode == Mode.TITLE:
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
