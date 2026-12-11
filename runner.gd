@@ -185,3 +185,4 @@ func sliding() -> bool:
 
 func player_bounds() -> Rect2:
 	var height := 11.0 if sliding() else 31.0
+	return Rect2(PLAYER - 9.0, foot - height, 18.0, height - 2.0)
