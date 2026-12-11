@@ -88,3 +88,4 @@ func extract(source: Image, area: Rect2) -> Image:
 	return result
 
 func save(image: Image, name: String) -> void:
+	if image.save_png(OUTPUT + name + ".png") != OK:
