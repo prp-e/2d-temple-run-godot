@@ -19,6 +19,7 @@ godot --path ~/w/2d-temple-run-godot --editor
 - **M** or the pause menu switches between Reduced Motion and Full Motion. Reduced Motion is on by default and holds the scenery still.
 - **F11** switches between full screen and a large window sized to the current monitor.
 
+The first minute teaches jumps and slides with harmless practice collisions. After that, the trail speeds up, obstacle gaps shrink, and the demon falls farther behind as you build a lead. Each hit brings it closer, and the third ends the run. Gold counts toward the run total. The game stores your best distance locally. A full day takes 4 minutes of active play, with the darkest point halfway through. Seven jungle backdrops rotate in order and blend into one another at dawn. The landscape returns to the kapok grove on Day 8 while the chase keeps going. The sky, three jungle layers, and ground scroll at different rates.
 
 ## Artwork
 
