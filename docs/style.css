@@ -24,3 +24,4 @@ p { color: var(--muted); }
 
 .frame { width: min(100% - 3.5rem, 76rem); margin-inline: auto; }
 .site-header { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding-block: 1.2rem; }
+.wordmark { font-family: var(--display); font-size: 1.15rem; text-decoration: none; }
