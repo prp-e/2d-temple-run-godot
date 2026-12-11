@@ -32,3 +32,4 @@ class Canvas:
             l=round(w/2*(1-k))
             self.rect(x+l,y+j,w-2*l,1,c)
     def save(self,name):
+        def chunk(tag,data):
