@@ -8,3 +8,4 @@ class Encounter:
 	var x: float
 	var y: float
 	var resolved := false
+
