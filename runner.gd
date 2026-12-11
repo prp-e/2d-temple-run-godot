@@ -288,3 +288,4 @@ func draw_actors(sun: float) -> void:
 	frame(SPIRIT, Vector2(spirit_x, FLOOR - 73.0), Vector2i(92, 76), int(animation * 11.0) % 8)
 	var row := 0
 	var column := int(animation * 13.0) % 8
+	if foot < FLOOR:
