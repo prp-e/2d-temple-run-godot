@@ -197,6 +197,7 @@ func activate_front_option(index: int) -> void:
 		return
 	match index:
 		0:
+			start_run()
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
