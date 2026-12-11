@@ -72,3 +72,4 @@ func _notification(what: int) -> void:
 		slide_held = false
 		if mode == Mode.RUN:
 			mode = Mode.PAUSED
+
