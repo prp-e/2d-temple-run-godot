@@ -88,7 +88,6 @@ for i in range(3):
 
 sky.save("sky")
 
-            c.line((x+4,top+36),(x-12,top+15),3,palette[0])
             c.oval(x-22,top-6,43,22,palette[0])
             c.oval(x-16,top-8,28,12,palette[1])
             c.oval(x+2,top+2,21,10,palette[2])
