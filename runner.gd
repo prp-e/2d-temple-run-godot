@@ -517,6 +517,7 @@ func draw_pause_menu() -> void:
 	print_center("%d m   /   %d gold" % [meters(), coins], 102, 9, FADED)
 	for index in range(PAUSE_ACTIONS.size()):
 		var bounds := pause_option_bounds(index)
+		var selected := index == pause_selection
 func draw_overlay(title: String, action: String) -> void:
 	draw_rect(Rect2(0, 42, W, H - 42), Color("#0c1719aa"))
 	draw_rect(Rect2(88, 85, 304, 112), PANEL)
