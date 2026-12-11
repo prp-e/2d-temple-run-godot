@@ -327,3 +327,4 @@ func draw_hud() -> void:
 		print_center("SPACE  Jump     /     DOWN  Hold to slide", 251, 10, CREAM)
 
 func draw_title() -> void:
+	draw_rect(Rect2(0, 0, W, H), Color("#101d2055"))
