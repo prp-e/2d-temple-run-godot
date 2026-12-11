@@ -121,6 +121,7 @@ func _input(event: InputEvent) -> void:
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
+	pause_selection = 0
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
