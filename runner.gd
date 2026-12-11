@@ -135,6 +135,7 @@ func handle_pause_key(key: int) -> void:
 		KEY_ENTER, KEY_KP_ENTER, KEY_SPACE:
 			activate_pause_option(pause_selection)
 		KEY_ESCAPE, KEY_P:
+			activate_pause_option(0)
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
