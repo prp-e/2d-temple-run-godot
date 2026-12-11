@@ -12,6 +12,7 @@ class Canvas:
         self.rows = [bytearray(self.w * 4) for _ in range(self.h)]
 
     def _rect(self, x, y, width, height, color):
+        rgba = bytes.fromhex(color) + (b"\xff" if len(color) == 6 else b"")
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
