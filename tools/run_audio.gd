@@ -11,6 +11,7 @@ const FIRE := preload("res://assets/audio/fire.ogg")
 
 var cues: Array[AudioStreamPlayer] = []
 var fire: AudioStreamPlayer
+var left_step := true
 
 func _ready() -> void:
 	cues.append(add_player(COIN, -19.0, 3))
