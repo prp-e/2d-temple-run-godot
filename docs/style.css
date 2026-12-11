@@ -80,3 +80,4 @@ kbd { font: inherit; font-weight: 650; }
   .chase-image { order: 3; }
 }
 
+@media (max-width: 365px) {
