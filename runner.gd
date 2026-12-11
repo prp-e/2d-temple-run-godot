@@ -517,6 +517,7 @@ func draw_actors(sun: float, visual_foot: float, lead: float) -> void:
 	var tint := Color("#d0cbe8").lerp(Color("#fff8e9"), sun)
 	var spirit_x := demon_x + lead
 	if mode == Mode.OVER:
+		spirit_x = PLAYER + lead - 91.0
 	if mode == Mode.TITLE:
 		spirit_x = 257.0
 	if spirit_x > -DEMON_WIDTH:
