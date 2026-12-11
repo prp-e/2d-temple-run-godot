@@ -4,6 +4,7 @@ enum Cue { COIN, JUMP, LAND, HIT, STEP_LEFT, STEP_RIGHT, SLIDE }
 
 const COIN := preload("res://assets/audio/coin.wav")
 const GRAVEL := preload("res://assets/audio/gravel.ogg")
+const LEAVES_LEFT := preload("res://assets/audio/leaves01.ogg")
 const LAND := preload("res://assets/audio/landing.wav")
 const FIRE := preload("res://assets/audio/fire.ogg")
 
