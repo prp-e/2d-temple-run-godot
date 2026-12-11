@@ -75,3 +75,4 @@ func pack_tile(source: Image, name: String, area: Rect2, size: Vector2i) -> void
 	if size != Vector2i.ZERO:
 		var limit := size
 		if name == "trunk":
+			limit.y = 95
