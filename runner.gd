@@ -68,3 +68,4 @@ func _ready() -> void:
 		record = maxi(0, int(save.get_value("run", "record", 0)))
 
 func _notification(what: int) -> void:
+	if what == NOTIFICATION_APPLICATION_FOCUS_OUT:
