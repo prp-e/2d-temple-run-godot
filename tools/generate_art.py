@@ -4,6 +4,7 @@ from pathlib import Path
 OUT = Path(__file__).parents[1] / "assets"
 
 SCALE = 2
+
 class Canvas:
     def __init__(self, w, h):
         self.w, self.h = w,h
