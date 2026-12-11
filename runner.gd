@@ -123,6 +123,7 @@ func pause_run() -> void:
 	mode = Mode.PAUSED
 	pause_selection = 0
 	slide_held = false
+	previous_distance = distance
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
