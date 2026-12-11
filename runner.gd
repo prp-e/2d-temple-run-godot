@@ -156,3 +156,4 @@ func step_run(delta: float) -> void:
 			if mode == Mode.OVER:
 				break
 	encounters = encounters.filter(func(item: Encounter) -> bool: return item.x > -70.0)
+
