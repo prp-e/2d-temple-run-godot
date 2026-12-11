@@ -28,3 +28,4 @@ The game uses a 1920 × 1080 reference canvas and starts in full screen. The for
 The approved jungle art and demon are integrated as PNG textures in `assets/ember/`. The explorer uses a 4 × 4 atlas for the run, jump, slide, and stumble. The demon uses eight sprint poses.
 
 The source sprite and prop atlases live in `art_source/`. Run `godot --headless --path . --script res://tools/pack_ember_art.gd` to rebuild the aligned gameplay textures.
+
