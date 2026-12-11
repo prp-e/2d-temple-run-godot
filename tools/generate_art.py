@@ -63,3 +63,4 @@ for layer,base in enumerate((119,136,157)):
         c.oval(x-rr.randrange(2,10),y,rr.randrange(15,35),31,palette[0])
         if layer==0: continue
         if rr.random()<.30:
+            top=y-rr.randrange(18,65)
