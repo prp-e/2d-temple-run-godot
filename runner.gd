@@ -32,6 +32,7 @@ const MAX_SPEED := 254.0
 const REDUCED_MAX_SPEED := 218.0
 const DEMON_WIDTH := 98.0
 const PAUSE_ACTIONS := ["Resume", "Back To Main Menu", "Quit Game", "Motion"]
+const CAUGHT_ACTIONS := ["Run Again", "Back To Main Menu", "Quit Game"]
 const SAVE_PATH := "user://emberbound.cfg"
 const FOREST := preload("res://assets/ember/forest.png")
 const GROUND := preload("res://assets/ember/path.png")
