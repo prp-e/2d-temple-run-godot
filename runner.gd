@@ -314,6 +314,7 @@ func draw_encounters(sun: float) -> void:
 				draw_texture_rect(ROPE, Rect2(rope_top, Vector2(52, 32)), false, tint)
 			Kind.COIN:
 				if not item.resolved:
+					var spin := maxf(0.19, absf(cos(animation * 5.7 + item.x * 0.02)))
 
 func draw_actors(sun: float) -> void:
 	var chase := float(3 - health) * 13.0
