@@ -294,3 +294,4 @@ func draw_actors(sun: float) -> void:
 	if sliding():
 		row = 2
 		column = int(animation * 12.0) % 4
+	if hit_time > 0.0 or mode == Mode.OVER:
