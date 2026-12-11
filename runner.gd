@@ -582,7 +582,6 @@ func draw_actors(sun: float, visual_foot: float, lead: float) -> void:
 	var spirit_x := demon_x + lead
 	if mode == Mode.OVER:
 		spirit_x = PLAYER + lead - 91.0
-		spirit_x = 257.0
 	if spirit_x > -DEMON_WIDTH:
 		var demon_frame := int(animation * 11.0) % 8
 		actor_frame(SPIRIT, Vector2(spirit_x, FLOOR - 73.0), Vector2i(98, 74),
