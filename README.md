@@ -24,3 +24,4 @@ The first minute teaches jumps and slides with harmless practice collisions. Aft
 
 The game uses a 1920 × 1080 reference canvas and starts in full screen. The forest backdrop, trail, and foreground foliage scroll at different rates.
 
+The approved jungle art and demon are integrated as PNG textures in `assets/ember/`. The explorer uses a 4 × 4 atlas for the run, jump, slide, and stumble. The demon uses eight sprint poses.
