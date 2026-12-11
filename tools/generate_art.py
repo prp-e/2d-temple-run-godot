@@ -23,6 +23,7 @@ class Canvas:
 
     def rect(self, x, y, width, height, color):
         self._rect(round(x * SCALE), round(y * SCALE),
+                   round(width * SCALE), round(height * SCALE), color)
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
