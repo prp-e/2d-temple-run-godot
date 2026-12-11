@@ -131,3 +131,4 @@ for f,w in enumerate((13,10,5,3,6,10)):
     c.oval(x+1,2,max(1,w-3),10,"a96330")
     c.oval(x+2,3,max(1,w-5),8,"f9d67a")
     if w>=9: c.poly([(7,4),(9,7),(7,10),(5,7)],"fef0a6")
+    coins.frame(c,f*16,0)
