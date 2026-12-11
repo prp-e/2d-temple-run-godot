@@ -32,5 +32,6 @@ The source sprite and prop atlases live in `art_source/`. Run `godot --headless 
 
 ## Sound credits
 
+- Coin pickups use a trimmed recording from [Coin Drop](https://opengameart.org/content/coin-drop) by Vinrax, [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - Landing and impact use [Jump Landing Sound](https://opengameart.org/content/jump-landing-sound) by MentalSanityOff, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The impact plays at a lower pitch.
 - Nearby fire uses [Fire Crackling](https://opengameart.org/content/fire-crackling) by AntumDeluge, [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
