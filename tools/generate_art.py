@@ -178,3 +178,4 @@ for row,count in enumerate((8,4,4,1)):
 runner.save("runner")
 
 spirit=Canvas(92*8,76)
+for f in range(8):
