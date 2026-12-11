@@ -82,3 +82,4 @@ func pack_tile(source: Image, name: String, area: Rect2, size: Vector2i) -> void
 	save(item, name)
 
 func extract(source: Image, area: Rect2) -> Image:
+	var dims := Vector2(source.get_size())
