@@ -271,6 +271,7 @@ func _draw() -> void:
 			draw_overlay("The spirit caught you", "ENTER   Run again")
 
 func draw_world(scroll: float, sun: float) -> void:
+	var jungle_tint := Color("#40587d").lerp(Color.WHITE, sun)
 
 func wrap_layer(texture: Texture2D, scroll: float, tint: Color) -> void:
 	var x := -floorf(fposmod(scroll, W))
