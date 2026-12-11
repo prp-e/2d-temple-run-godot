@@ -351,7 +351,6 @@ func _draw() -> void:
 		Mode.TITLE:
 			draw_title()
 		Mode.PAUSED:
-			draw_overlay("Trail paused", "ENTER / P   Resume")
 		Mode.OVER:
 			draw_overlay("The spirit caught you", "ENTER   Run again")
 
