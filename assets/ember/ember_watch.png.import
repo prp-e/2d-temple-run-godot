@@ -18,3 +18,4 @@ dest_files=["res://.godot/imported/ember_watch.png-7e8334f686eb6b8b988b36c9af78f
 compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
+compress/uastc_level=0
