@@ -90,3 +90,4 @@ func _input(event: InputEvent) -> void:
 			if mode == Mode.TITLE:
 				start_run()
 			elif mode == Mode.RUN:
+				jump_buffer = 0.13
