@@ -398,7 +398,6 @@ func _draw() -> void:
 			draw_title()
 		Mode.PAUSED, Mode.OVER:
 			draw_pause_menu()
-		Mode.OVER:
 			draw_overlay("The spirit caught you", "ENTER   Run again")
 
 func draw_world(scroll: float, sun: float) -> void:
