@@ -69,6 +69,7 @@ var repeat_count := 0
 var tutorial_wave := 0
 var previous_distance := 0.0
 var previous_foot := FLOOR
+var demon_x := 7.0
 
 func _ready() -> void:
 	rng.randomize()
