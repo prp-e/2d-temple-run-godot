@@ -138,6 +138,7 @@ func handle_pause_key(key: int) -> void:
 			activate_pause_option(0)
 
 func pause_option_bounds(index: int) -> Rect2:
+	return Rect2(130, 111.0 + index * 29.0, 220, 24)
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
