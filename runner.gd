@@ -117,7 +117,6 @@ func _input(event: InputEvent) -> void:
 				jump_buffer = 0.13
 		KEY_ESCAPE, KEY_P:
 			if mode == Mode.RUN:
-				mode = Mode.RUN
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
