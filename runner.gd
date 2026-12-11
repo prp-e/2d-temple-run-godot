@@ -673,6 +673,7 @@ func draw_title() -> void:
 		draw_string(menu_font, Vector2.ZERO, label, HORIZONTAL_ALIGNMENT_LEFT, -1, size * int(ART_SCALE), MENU_CREAM)
 		draw_set_transform(Vector2.ZERO)
 	if options:
+		print_left("Esc  Back", Vector2(30, 218), 8, FADED)
 
 func draw_pause_menu() -> void:
 	var paused := mode == Mode.PAUSED
