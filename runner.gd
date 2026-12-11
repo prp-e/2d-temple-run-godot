@@ -181,3 +181,4 @@ func add_pattern(kind: int, left: float) -> void:
 		encounters.append(Encounter.new(Kind.COIN, left - 36.0 + index * 24.0, coin_y))
 
 func sliding() -> bool:
+	return slide_held and foot >= FLOOR
