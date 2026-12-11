@@ -179,3 +179,4 @@ func add_pattern(kind: int, left: float) -> void:
 		if kind != Kind.ROPE:
 			coin_y -= sin(index * PI / 4.0) * 47.0
 		encounters.append(Encounter.new(Kind.COIN, left - 36.0 + index * 24.0, coin_y))
+
