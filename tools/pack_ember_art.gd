@@ -31,3 +31,4 @@ func trim(image: Image) -> Image:
 				image.set_pixel(x, y, Color.TRANSPARENT)
 			else:
 				first = first.min(Vector2i(x, y))
+				last = last.max(Vector2i(x, y))
