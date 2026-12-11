@@ -291,7 +291,6 @@ func step_run(delta: float) -> void:
 			spawn_pattern(speed)
 	var body := player_bounds()
 	for item in encounters:
-		item.x -= travel
 		if item.resolved or not body.intersects(encounter_bounds(item)):
 			continue
 		item.resolved = true
