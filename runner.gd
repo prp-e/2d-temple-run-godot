@@ -87,3 +87,4 @@ func _input(event: InputEvent) -> void:
 			elif mode == Mode.PAUSED:
 				mode = Mode.RUN
 		KEY_SPACE:
+			if mode == Mode.TITLE:
