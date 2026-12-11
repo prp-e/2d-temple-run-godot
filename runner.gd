@@ -168,3 +168,4 @@ func spawn_pattern(speed: float) -> void:
 
 func add_pattern(kind: int, left: float) -> void:
 	var top := FLOOR - 30.0
+	match kind:
