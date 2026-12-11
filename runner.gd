@@ -167,6 +167,7 @@ func handle_front_mouse(event: InputEventMouse) -> void:
 		if not front_option_bounds(index).has_point(point):
 			continue
 		if event is InputEventMouseMotion:
+			front_selection = index
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
