@@ -283,6 +283,7 @@ func draw_world(scroll: float, sun: float) -> void:
 		draw_rect(Rect2(floorf(x), floorf(y), 0.75, 0.75), Color(0.98, 0.83, 0.48, glow))
 
 func draw_foreground(scroll: float, sun: float) -> void:
+	var tint := Color("#323f5e").lerp(Color("#75816a"), sun)
 
 func draw_encounters(sun: float) -> void:
 	var tint := Color("#8d91b9").lerp(Color.WHITE, sun)
