@@ -305,7 +305,6 @@ func draw_encounters(sun: float) -> void:
 			Kind.LOG:
 				draw_texture_rect(LOG, Rect2(pos, Vector2(44, 30)), false, tint)
 			Kind.FIRE:
-				frame(FIRE, pos, Vector2i(36, 36), int(animation * 12.0) % 6)
 			Kind.ROPE:
 				for strand in [5, 46]:
 					var top := pos + Vector2(strand, 0)
