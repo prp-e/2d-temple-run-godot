@@ -124,6 +124,7 @@ func pause_run() -> void:
 	pause_selection = 0
 	slide_held = false
 	previous_distance = distance
+	previous_foot = foot
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
