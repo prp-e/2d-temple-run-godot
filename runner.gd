@@ -371,6 +371,7 @@ func draw_foreground(scroll: float, sun: float) -> void:
 	var tint := Color("#323f5e").lerp(Color("#75816a"), sun)
 	var offset := -fposmod(scroll * 0.64 + 47.0, 221.0)
 	for index in range(4):
+		var x := offset + index * 221.0
 
 func wrap_layer(texture: Texture2D, scroll: float, tile: Rect2, tint: Color) -> void:
 	var step := floori(scroll / tile.size.x)
