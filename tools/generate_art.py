@@ -48,6 +48,7 @@ class Canvas:
 
     def oval(self, x, y, width, height, color):
         width, height = round(width * SCALE), round(height * SCALE)
+        for j in range(height):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
