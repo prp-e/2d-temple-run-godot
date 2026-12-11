@@ -156,3 +156,4 @@ for row,count in enumerate((8,4,4,1)):
         chest=(x-4,y+6)
         c.line(chest,hip,12,"22282b")
         c.line(chest,(hip[0]+1,hip[1]-2),8,"417b75")
+        c.line((x-9,y+7),(hip[0]-4,hip[1]-3),3,"275250")
