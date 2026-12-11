@@ -109,6 +109,7 @@ func toggle_fullscreen() -> void:
 	if window.mode == Window.MODE_WINDOWED:
 		window.mode = Window.MODE_FULLSCREEN
 		return
+	var work_area := DisplayServer.screen_get_usable_rect(window.current_screen)
 
 func start_run() -> void:
 	mode = Mode.RUN
