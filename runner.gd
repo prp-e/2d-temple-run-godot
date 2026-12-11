@@ -147,3 +147,4 @@ func step_run(delta: float) -> void:
 		item.x -= travel
 		if item.resolved or not body.intersects(encounter_bounds(item)):
 			continue
+		item.resolved = true
