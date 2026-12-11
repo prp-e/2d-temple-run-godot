@@ -19,6 +19,7 @@ class Canvas:
             return
         stripe = rgba * (right - left)
         for row in self.rows[top:bottom]:
+            row[left * 4:right * 4] = stripe
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
