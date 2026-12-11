@@ -236,6 +236,7 @@ func _process(delta: float) -> void:
 	audio.update_fire(fire_proximity() if mode == Mode.RUN else 0.0, delta)
 	queue_redraw()
 
+
 func step_run(delta: float) -> void:
 	previous_distance = distance
 	previous_foot = foot
