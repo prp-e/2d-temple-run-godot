@@ -348,3 +348,4 @@ func draw_overlay(title: String, action: String) -> void:
 	print_center("%d m   /   %d gold   /   Best %d m" % [meters(), coins, maxi(record, meters())], 144, 12, FADED)
 	draw_rect(Rect2(158, 158, 164, 23), GOLD)
 	print_center(action, 174, 11, PANEL)
+
