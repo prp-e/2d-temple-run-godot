@@ -71,3 +71,4 @@ kbd { font: inherit; font-weight: 650; }
 @media (max-width: 760px) {
   .frame { width: min(100% - 2rem, 76rem); }
   .hero { display: flex; flex-direction: column; align-items: stretch; min-height: auto; }
+  .hero-art { position: relative; inset: auto; height: clamp(14rem, 56vw, 24rem); }
