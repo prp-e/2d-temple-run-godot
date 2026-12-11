@@ -30,6 +30,7 @@ class Canvas:
         edges = list(zip(points, points[1:] + points[:1]))
         start = max(0, min(y for _, y in points))
         end = min(self.h, max(y for _, y in points))
+        for y in range(start, end):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
