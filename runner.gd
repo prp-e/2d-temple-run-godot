@@ -67,6 +67,7 @@ var hit_time := 0.0
 var pickup_time := 0.0
 var last_kind := -1
 var repeat_count := 0
+var tutorial_wave := 0
 
 func _ready() -> void:
 	rng.randomize()
