@@ -88,3 +88,4 @@ for i in range(420):
     ground.rect(x,y,rng.randrange(1,11),rng.choice((1,1,2)),rng.choice(colors))
 ground.save("ground")
 
+log=Canvas(44,30)
