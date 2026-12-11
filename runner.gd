@@ -199,6 +199,7 @@ func reset_run() -> void:
 func _physics_process(delta: float) -> void:
 	if mode == Mode.RUN:
 		step_run(delta)
+
 	queue_redraw()
 
 func step_run(delta: float) -> void:
