@@ -18,7 +18,6 @@ const W := 480
 const H := 270
 const FLOOR := 221.0
 const PLAYER := 133.0
-const ART_SCALE := 2.0
 const TUTORIAL_LENGTH := 60.0
 const TUTORIAL_WAVES := [
 	[4.0, Kind.LOG], [10.0, Kind.LOG], [17.0, Kind.FIRE], [23.0, Kind.FIRE],
