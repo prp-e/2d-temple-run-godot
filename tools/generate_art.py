@@ -168,6 +168,7 @@ for i in range(940):
     ground.rect(x, y, rng.randrange(1, 11) / 2, rng.choice((.5, 1, 1.5)), rng.choice(colors))
 for x in range(2, 479, 7):
     if rng.random() < .32:
+        for dx in (-2, 0, 2):
 ground.save("ground")
 
 log=Canvas(44,30)
