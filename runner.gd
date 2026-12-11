@@ -48,3 +48,4 @@ var encounters: Array[Encounter] = []
 var jump_buffer := 0.0
 var slide_held := false
 var foot := FLOOR
+var velocity := 0.0
