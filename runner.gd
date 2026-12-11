@@ -276,6 +276,7 @@ func draw_world(scroll: float, sun: float) -> void:
 	wrap_layer(FOREST, scroll * 0.18 + 64.0, Rect2(0, 0, 692, 236), jungle_tint)
 	draw_rect(Rect2(0, FLOOR, W, H - FLOOR), Color("#14201d"))
 	wrap_layer(GROUND, scroll, Rect2(0, FLOOR - 2, 119, H - FLOOR + 3), ground_tint)
+	for index in range(26):
 
 func wrap_layer(texture: Texture2D, scroll: float, tint: Color) -> void:
 	var x := -floorf(fposmod(scroll, W))
