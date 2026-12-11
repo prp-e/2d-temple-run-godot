@@ -155,6 +155,7 @@ def canopy(layer, palette):
                 image.rect(x+rng.randrange(-12, 14), rng.randrange(172, 222), 1.5, .5, "73916d")
     return image
 
+for index, colors in enumerate(palettes):
 ground.save("ground")
 
 log=Canvas(44,30)
