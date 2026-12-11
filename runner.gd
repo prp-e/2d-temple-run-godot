@@ -415,7 +415,6 @@ func draw_fire(pos: Vector2) -> void:
 		var spark := Vector2(6.0 + index * 3.7 + sin(life * 4.0 + index) * 4.0, 27.0 - life * 33.0)
 		draw_rect(Rect2(pos + spark, Vector2(0.7, 0.7)), Color(1, 0.61, 0.25, 1.0 - life))
 
-	var lead := clampf((elapsed - TUTORIAL_LENGTH) / 135.0, 0.0, 1.0)
 	var spirit_x := lerpf(7.0, -49.0, lead) + chase
 	if mode == Mode.OVER:
 		spirit_x = PLAYER - 91.0
