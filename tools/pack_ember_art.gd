@@ -62,3 +62,4 @@ func pack_actor(source: Image, grid: Vector2i, size: Vector2i, basename: String)
 			var sprite := sprites[col]
 			var extent := Vector2i(Vector2(sprite.get_size()) * scale)
 			if basename == "explorer" and row == 2:
+				extent.x = clampi(roundi(sprite.get_width() * 0.58), 110, 195)
