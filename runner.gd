@@ -147,7 +147,6 @@ func step_run(delta: float) -> void:
 		foot = minf(FLOOR, foot + velocity * delta)
 		if foot >= FLOOR:
 			velocity = 0.0
-		spawn_pattern(speed)
 	var body := player_bounds()
 	for item in encounters:
 		item.x -= travel
