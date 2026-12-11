@@ -29,6 +29,7 @@ const DAY_LENGTH := 240.0
 const JUMP_SPEED := 310.0
 const START_SPEED := 108.0
 const MAX_SPEED := 254.0
+const REDUCED_MAX_SPEED := 218.0
 const DEMON_WIDTH := 98.0
 const PAUSE_ACTIONS := ["Resume", "Back To Main Menu", "Quit Game"]
 const SAVE_PATH := "user://emberbound.cfg"
