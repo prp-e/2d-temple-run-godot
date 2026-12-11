@@ -68,6 +68,7 @@ class Canvas:
             self.rows[y + j][x * 4:(x + source.w) * 4] = pixels
 
 
+rng = random.Random(632)
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
