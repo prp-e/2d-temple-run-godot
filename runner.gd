@@ -672,6 +672,7 @@ func draw_title() -> void:
 		draw_set_transform(baseline, 0.0, Vector2.ONE / ART_SCALE)
 		draw_string(menu_font, Vector2.ZERO, label, HORIZONTAL_ALIGNMENT_LEFT, -1, size * int(ART_SCALE), MENU_CREAM)
 		draw_set_transform(Vector2.ZERO)
+	if options:
 
 func draw_pause_menu() -> void:
 	var paused := mode == Mode.PAUSED
