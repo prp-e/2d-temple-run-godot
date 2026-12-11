@@ -253,3 +253,4 @@ func draw_world(scroll: float, sun: float) -> void:
 		var flicker := 0.42 + sin(animation * 3.2 + index) * 0.26
 		draw_rect(Rect2(floorf(x), floorf(y), 1, 1), Color(0.96, 0.75, 0.4, flicker))
 
+func wrap_layer(texture: Texture2D, scroll: float, tint: Color) -> void:
