@@ -156,6 +156,7 @@ def canopy(layer, palette):
     return image
 
 for index, colors in enumerate(palettes):
+    canopy(index, colors).save(f"jungle_{index + 1}")
 ground.save("ground")
 
 log=Canvas(44,30)
