@@ -254,6 +254,7 @@ func step_run(delta: float) -> void:
 	pickup_time = maxf(0.0, pickup_time - delta)
 	if jump_buffer > 0.0 and foot >= FLOOR:
 		velocity = -JUMP_SPEED
+		audio.play_cue(RunAudio.Cue.JUMP)
 		jump_buffer = 0.0
 	jump_buffer = maxf(0.0, jump_buffer - delta)
 	if velocity < 0.0 or foot < FLOOR:
