@@ -290,6 +290,7 @@ func draw_foreground(scroll: float, sun: float) -> void:
 		draw_texture_rect(FERNS, Rect2(x, 229.0 + index % 2 * 6.0, 121, 55), false, tint)
 
 func wrap_layer(texture: Texture2D, scroll: float, tile: Rect2, tint: Color) -> void:
+	var step := floori(scroll / tile.size.x)
 
 func draw_encounters(sun: float) -> void:
 	var tint := Color("#8d91b9").lerp(Color.WHITE, sun)
