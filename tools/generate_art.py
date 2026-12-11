@@ -121,6 +121,7 @@ def canopy(layer, palette):
                 elbow = ((root[0] + tip[0]) / 2, tip[1] + 8)
                 image.line(root, elbow, max(1, width/2), bark)
                 image.line(elbow, tip, max(.5, width/3), bark)
+                for tuft in range(11):
 ground.save("ground")
 
 log=Canvas(44,30)
