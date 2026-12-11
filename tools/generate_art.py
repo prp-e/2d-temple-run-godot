@@ -44,3 +44,4 @@ rng=random.Random(632)
 sky=Canvas(480,270)
 for y in range(270):
     t=min(y/213,1)
+    sky.rect(0,y,480,1,bytes(round(a+(b-a)*t) for a,b in zip((22,44,54),(119,133,96))).hex())
