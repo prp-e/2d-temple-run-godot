@@ -12,3 +12,4 @@ dest_files=["res://.godot/imported/fire.ogg-795d5a0dac94a26f95f9b7d1f2a26423.ogg
 
 [params]
 
+loop=false
