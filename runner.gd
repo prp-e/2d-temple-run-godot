@@ -151,6 +151,7 @@ func handle_pause_key(key: int) -> void:
 		KEY_UP:
 			pause_selection = posmod(pause_selection - 1, menu_actions().size())
 		KEY_DOWN:
+			pause_selection = posmod(pause_selection + 1, menu_actions().size())
 		KEY_ENTER, KEY_KP_ENTER, KEY_SPACE:
 			activate_pause_option(pause_selection)
 		KEY_ESCAPE, KEY_P:
