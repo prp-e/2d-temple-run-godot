@@ -8,3 +8,4 @@ func _initialize() -> void:
 	var demon := Image.load_from_file(SOURCE + "demon.png")
 	var trail := Image.load_from_file(SOURCE + "trail.png")
 	if explorer == null or demon == null or trail == null:
+		push_error("Missing one or more Emberbound source atlases.")
