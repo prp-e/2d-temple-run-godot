@@ -148,3 +148,4 @@ func step_run(delta: float) -> void:
 		if item.resolved or not body.intersects(encounter_bounds(item)):
 			continue
 		item.resolved = true
+		if item.kind == Kind.COIN:
