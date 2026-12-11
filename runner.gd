@@ -417,7 +417,6 @@ func _draw() -> void:
 	var sun := daylight()
 	draw_world(trail_scroll, sun)
 	if not preview:
-		draw_encounters(sun, distance - visual_distance)
 	draw_actors(sun, visual_foot)
 	draw_foreground(scroll, sun)
 	if not preview:
