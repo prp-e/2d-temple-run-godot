@@ -287,6 +287,7 @@ func draw_foreground(scroll: float, sun: float) -> void:
 	var offset := -fposmod(scroll * 1.28 + 47.0, 173.0)
 	for index in range(4):
 		var x := floorf(offset + index * 173.0)
+		draw_texture_rect(FERNS, Rect2(x, 229.0 + index % 2 * 6.0, 121, 55), false, tint)
 
 func draw_encounters(sun: float) -> void:
 	var tint := Color("#8d91b9").lerp(Color.WHITE, sun)
