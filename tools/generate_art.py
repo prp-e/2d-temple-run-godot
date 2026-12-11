@@ -50,6 +50,7 @@ class Canvas:
         width, height = round(width * SCALE), round(height * SCALE)
         for j in range(height):
             half = math.sqrt(max(0, 1 - ((j + .5 - height / 2) / (height / 2)) ** 2))
+            left = round(width / 2 * (1 - half))
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
