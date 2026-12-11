@@ -184,3 +184,4 @@ func sliding() -> bool:
 	return slide_held and foot >= FLOOR
 
 func player_bounds() -> Rect2:
+	var height := 11.0 if sliding() else 31.0
