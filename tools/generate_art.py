@@ -77,3 +77,4 @@ for layer,base in enumerate((119,136,157)):
             c.rect(x-7,222,34,8,"254840")
             c.rect(x+7,189,2,18,"23443c")
     c.save(f"jungle_{layer+1}")
+
