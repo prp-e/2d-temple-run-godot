@@ -370,6 +370,7 @@ func draw_tutorial() -> void:
 		message = "HOLD DOWN   Slide under the final rope"
 	if hit_time > 0.0:
 		message = "Keep practicing. Hits cost no health here."
+	var remaining := ceili(TUTORIAL_LENGTH - elapsed)
 
 func draw_title() -> void:
 	draw_rect(Rect2(0, 0, W, H), Color("#101d2055"))
