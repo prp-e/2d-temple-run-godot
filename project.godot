@@ -8,3 +8,4 @@ config/icon="res://assets/coin.png"
 [display]
 window/size/viewport_width=480
 window/size/viewport_height=270
+window/size/window_width_override=960
