@@ -350,7 +350,6 @@ func draw_hud() -> void:
 		var color := RED if index < health else Color("#3d5147")
 		var x := 414.0 + index * 15.0
 		draw_colored_polygon(PackedVector2Array([Vector2(x, 18), Vector2(x + 5, 24), Vector2(x, 31), Vector2(x - 5, 24)]), color)
-		print_center("SPACE  Jump     /     DOWN  Hold to slide", 251, 10, CREAM)
 
 func draw_title() -> void:
 	draw_rect(Rect2(0, 0, W, H), Color("#101d2055"))
