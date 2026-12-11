@@ -124,3 +124,4 @@ func _physics_process(delta: float) -> void:
 	queue_redraw()
 
 func step_run(delta: float) -> void:
+	elapsed += delta
