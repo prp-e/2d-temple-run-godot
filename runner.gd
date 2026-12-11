@@ -174,3 +174,4 @@ func add_pattern(kind: int, left: float) -> void:
 		Kind.ROPE:
 			top = FLOOR - 68.0
 	encounters.append(Encounter.new(kind, left, top))
+	for index in range(5):
