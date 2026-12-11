@@ -188,3 +188,4 @@ func player_bounds() -> Rect2:
 	return Rect2(PLAYER - 9.0, foot - height, 18.0, height - 2.0)
 
 func encounter_bounds(item: Encounter) -> Rect2:
+	match item.kind:
