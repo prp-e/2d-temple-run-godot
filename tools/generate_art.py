@@ -79,6 +79,7 @@ sky.oval(344, 36, 62, 62, "e0b87d")
 sky.oval(349, 40, 54, 54, "efd29b")
 for i in range(83):
     x, y = rng.randrange(480), rng.randrange(38, 193)
+    sky.rect(x, y, rng.randrange(3, 43), rng.choice((.5, 1, 1.5)), "f2d3ab55")
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
