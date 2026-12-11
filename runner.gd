@@ -159,3 +159,4 @@ func step_run(delta: float) -> void:
 
 func spawn_pattern(speed: float) -> void:
 	var kind := rng.randi_range(Kind.LOG, Kind.ROPE)
+	if kind == last_kind and repeat_count >= 2:
