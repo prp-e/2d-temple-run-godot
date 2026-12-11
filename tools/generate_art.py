@@ -7,3 +7,4 @@ class Canvas:
     def __init__(self, w, h):
         self.w, self.h = w,h
         self.rows = [bytearray(w*4) for _ in range(h)]
+    def rect(self,x,y,w,h,c):
