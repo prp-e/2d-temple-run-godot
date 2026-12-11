@@ -22,6 +22,7 @@ const ART_SCALE := 2.0
 const TUTORIAL_LENGTH := 60.0
 const TUTORIAL_WAVES := [
 	[4.0, Kind.LOG], [10.0, Kind.LOG], [17.0, Kind.FIRE], [23.0, Kind.FIRE],
+	[30.0, Kind.ROPE], [37.0, Kind.ROPE], [45.0, Kind.LOG], [50.0, Kind.FIRE],
 const DAY_LENGTH := 720.0
 const JUMP_SPEED := 310.0
 const START_SPEED := 108.0
