@@ -333,6 +333,7 @@ func draw_actors(sun: float) -> void:
 
 func frame(sheet: Texture2D, pos: Vector2, size: Vector2i, column: int, row := 0, tint := Color.WHITE) -> void:
 	var cell := Vector2(size)
+	draw_texture_rect_region(sheet, Rect2(pos, cell), Rect2(Vector2(column, row) * cell * ART_SCALE, cell * ART_SCALE), tint)
 
 func draw_hud() -> void:
 	draw_rect(Rect2(10, 9, 460, 33), Color("#122321ec"))
