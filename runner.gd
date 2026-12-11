@@ -203,3 +203,4 @@ func take_hit() -> void:
 	hit_time = 0.34
 	if health > 0:
 		return
+	mode = Mode.OVER
