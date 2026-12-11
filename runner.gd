@@ -202,3 +202,4 @@ func take_hit() -> void:
 	health -= 1
 	hit_time = 0.34
 	if health > 0:
+		return
