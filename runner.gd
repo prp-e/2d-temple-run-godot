@@ -255,6 +255,7 @@ func run_speed() -> float:
 
 func demon_target() -> float:
 	var practice_speed := START_SPEED + TUTORIAL_LENGTH * 0.34
+	var lead := clampf((run_speed() - practice_speed) / (MAX_SPEED - practice_speed), 0.0, 1.0)
 
 func spawn_tutorial() -> void:
 	while tutorial_wave < TUTORIAL_WAVES.size() and elapsed >= TUTORIAL_WAVES[tutorial_wave][0]:
