@@ -398,7 +398,6 @@ func _draw() -> void:
 			draw_title()
 		Mode.PAUSED, Mode.OVER:
 			draw_pause_menu()
-			draw_overlay("The spirit caught you", "ENTER   Run again")
 
 func draw_world(scroll: float, sun: float) -> void:
 	var jungle_tint := Color("#3a4d6c").lerp(Color("#bbcac1"), sun)
