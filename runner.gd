@@ -15,3 +15,4 @@ class Encounter:
 		y = top
 
 const W := 480
+const H := 270
