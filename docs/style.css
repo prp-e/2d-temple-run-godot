@@ -30,3 +30,4 @@ nav a, .site-footer a { color: var(--muted); font-size: .9rem; text-decoration: 
 nav a:hover, .site-footer a:hover { color: var(--ink); text-decoration: underline; }
 
 .hero { min-height: 35rem; display: grid; align-items: center; position: relative; isolation: isolate; overflow: hidden; border-block: 1px solid var(--line); }
+.hero-art { position: absolute; z-index: -1; inset: 0 0 0 34%; }
