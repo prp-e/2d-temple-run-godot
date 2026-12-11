@@ -184,6 +184,7 @@ func spawn_pattern(speed: float) -> void:
 		kind = (kind + rng.randi_range(1, 2)) % 3
 	repeat_count = repeat_count + 1 if kind == last_kind else 1
 	last_kind = kind
+	var difficulty := clampf((elapsed - TUTORIAL_LENGTH) / 180.0, 0.0, 1.0)
 	add_pattern(kind, float(W + 48))
 	spacing = maxf(184.0, speed * 1.52) + rng.randf_range(0.0, 60.0)
 
