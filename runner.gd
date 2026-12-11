@@ -399,6 +399,7 @@ func _draw() -> void:
 		Mode.PAUSED, Mode.OVER:
 			draw_pause_menu()
 
+
 func draw_world(scroll: float, sun: float) -> void:
 	var jungle_tint := Color("#3a4d6c").lerp(Color("#bbcac1"), sun)
 	var ground_tint := Color("#606e88").lerp(Color("#bfb8a6"), sun)
