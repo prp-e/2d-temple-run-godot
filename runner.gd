@@ -344,7 +344,6 @@ func draw_actors(sun: float) -> void:
 	var demon_frame := int(animation * 12.0) % 8
 	frame(SPIRIT, Vector2(spirit_x, FLOOR - 73.0), Vector2i(98, 74), demon_frame % 4, demon_frame / 4)
 	var row := 0
-	var column := int(animation * 13.0) % 8
 	if foot < FLOOR:
 		row = 1
 		column = clampi(int((velocity + JUMP_SPEED) / (JUMP_SPEED / 2.0)), 0, 3)
