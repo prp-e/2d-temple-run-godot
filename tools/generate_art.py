@@ -64,6 +64,7 @@ class Canvas:
 
     def frame(self, source, x, y):
         x, y = x * SCALE, y * SCALE
+        for j, pixels in enumerate(source.rows):
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
