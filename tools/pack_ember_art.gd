@@ -72,3 +72,4 @@ func pack_tile(source: Image, name: String, area: Rect2, size: Vector2i) -> void
 	var item := trim(extract(source, area))
 	if name == "path":
 		item = item.get_region(Rect2i(3, 10, item.get_width() - 6, item.get_height() - 13))
+	if size != Vector2i.ZERO:
