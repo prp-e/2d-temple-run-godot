@@ -441,7 +441,6 @@ func draw_actors(sun: float, visual_foot: float) -> void:
 	var pos := Vector2(x - 27.0, visual_foot - 55.0)
 	actor_frame(RUNNER, pos, Vector2i(54, 56), column, row, tint, Color("#090f12e6"), Color("#ffe4aaab"))
 	if pickup_time > 0.0:
-		print_left("+1", Vector2(x + 13.0, foot - 44.0 - (0.24 - pickup_time) * 31.0), 10, GOLD)
 
 func frame(sheet: Texture2D, pos: Vector2, size: Vector2i, column: int, row := 0, tint := Color.WHITE) -> void:
 	var cell := Vector2(size)
