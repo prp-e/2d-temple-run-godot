@@ -181,6 +181,7 @@ func reset_run() -> void:
 	jump_buffer = 0.0
 	elapsed = 0.0
 	animation = 0.0
+	stride_phase = 0.0
 	distance = 0.0
 	spacing = 0.0
 	health = 3
