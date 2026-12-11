@@ -82,6 +82,7 @@ for i in range(83):
     sky.rect(x, y, rng.randrange(3, 43), rng.choice((.5, 1, 1.5)), "f2d3ab55")
 for i in range(3):
     offset = i * 7
+    sky.poly([(60+offset, 75+offset), (65+offset, 72+offset), (69+offset, 74+offset),
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
