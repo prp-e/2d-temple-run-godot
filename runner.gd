@@ -422,7 +422,6 @@ func draw_actors(sun: float, visual_foot: float) -> void:
 		spirit_x = PLAYER - 91.0
 	if mode == Mode.TITLE:
 		spirit_x = 257.0
-	var demon_frame := int(animation * 12.0) % 8
 	frame(SPIRIT, Vector2(spirit_x, FLOOR - 73.0), Vector2i(98, 74), demon_frame % 4, demon_frame / 4)
 	var row := 0
 	var column := int(animation * 12.0) % 4
