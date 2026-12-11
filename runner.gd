@@ -13,3 +13,4 @@ class Encounter:
 		kind = type
 		x = left
 		y = top
+
