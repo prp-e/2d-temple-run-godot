@@ -188,6 +188,7 @@ func handle_front_key(key: int) -> void:
 func activate_front_option(index: int) -> void:
 	if mode == Mode.OPTIONS:
 		match index:
+			0:
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
