@@ -59,3 +59,4 @@ for layer,base in enumerate((119,136,157)):
         local=x%480
         rr=random.Random(500+layer*199+local)
         y=base+round(math.sin(local*math.tau/480*(layer+1))*17)+rr.randrange(-14,12)
+        c.rect(x,y+15,13,270-y,palette[0])
