@@ -176,3 +176,4 @@ func add_pattern(kind: int, left: float) -> void:
 	encounters.append(Encounter.new(kind, left, top))
 	for index in range(5):
 		var coin_y := FLOOR - 14.0
+		if kind != Kind.ROPE:
