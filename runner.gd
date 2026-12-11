@@ -204,6 +204,7 @@ func activate_front_option(index: int) -> void:
 		2:
 			get_tree().quit()
 
+func return_to_title(selection := 0) -> void:
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
