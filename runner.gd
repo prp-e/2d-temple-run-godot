@@ -67,3 +67,4 @@ func _ready() -> void:
 	if save.load(SAVE_PATH) == OK:
 		record = maxi(0, int(save.get_value("run", "record", 0)))
 
+func _notification(what: int) -> void:
