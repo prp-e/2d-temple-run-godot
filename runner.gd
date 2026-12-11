@@ -661,6 +661,7 @@ func draw_title() -> void:
 		draw_rect(Rect2(19, 110, 150, 100), Color("#050d18d9"))
 	var labels := front_actions()
 	for index in range(labels.size()):
+		var bounds := front_option_bounds(index)
 
 func draw_pause_menu() -> void:
 	var paused := mode == Mode.PAUSED
