@@ -181,6 +181,7 @@ func activate_pause_option(index: int) -> void:
 		2:
 			save_record()
 			get_tree().quit()
+		3:
 
 func toggle_fullscreen() -> void:
 	var window := get_window()
