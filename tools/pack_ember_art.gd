@@ -32,3 +32,4 @@ func trim(image: Image) -> Image:
 			else:
 				first = first.min(Vector2i(x, y))
 				last = last.max(Vector2i(x, y))
+	var bounds := Rect2i(first, last - first + Vector2i.ONE)
