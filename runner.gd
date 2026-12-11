@@ -91,3 +91,4 @@ func _input(event: InputEvent) -> void:
 				start_run()
 			elif mode == Mode.RUN:
 				jump_buffer = 0.13
+		KEY_ESCAPE, KEY_P:
