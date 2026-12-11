@@ -81,3 +81,4 @@ func pack_tile(source: Image, name: String, area: Rect2, size: Vector2i) -> void
 		item = fit_and_align(item, size, limit)
 	save(item, name)
 
+func extract(source: Image, area: Rect2) -> Image:
