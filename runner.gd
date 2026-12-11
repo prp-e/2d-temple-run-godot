@@ -111,6 +111,7 @@ func _input(event: InputEvent) -> void:
 		toggle_fullscreen()
 		return
 	if event.physical_keycode == KEY_M:
+		toggle_motion()
 		handle_pause_key(event.physical_keycode)
 		return
 	match event.physical_keycode:
