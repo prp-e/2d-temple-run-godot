@@ -177,6 +177,7 @@ func handle_front_key(key: int) -> void:
 	match key:
 		KEY_UP:
 			front_selection = posmod(front_selection - 1, front_actions().size())
+		KEY_DOWN:
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
