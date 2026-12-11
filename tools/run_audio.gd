@@ -34,3 +34,4 @@ func play_cue(cue: Cue) -> void:
 
 func update_fire(proximity: float, delta: float) -> void:
 	if proximity > 0.0 and not fire.playing:
+		fire.volume_linear = 0.0
