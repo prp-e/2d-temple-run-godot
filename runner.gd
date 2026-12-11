@@ -90,6 +90,7 @@ var previous_foot := FLOOR
 var demon_x := 7.0
 var pause_selection := 0
 var front_selection := 0
+var menu_font := SystemFont.new()
 var reduced_motion := true
 var audio := RunAudio.new()
 
