@@ -148,3 +148,4 @@ for row,count in enumerate((8,4,4,1)):
             knees=[(hip[0]+s+3,hip[1]+6),(hip[0]-s+3,hip[1]+6)]
             feet=[(hip[0]+s-3,53-max(0,-s)//2),(hip[0]-s-3,53-max(0,s)//2)]
         elif row==1: knees=[(21,39),(36,37)]; feet=[(16,34+f),(31,47+f)]
+        elif row==2: knees=[(21,43),(35,46)]; feet=[(8+f,52),(44,53)]
