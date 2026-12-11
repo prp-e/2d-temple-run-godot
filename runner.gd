@@ -321,3 +321,4 @@ func draw_hud() -> void:
 	for index in range(3):
 		var color := RED if index < health else Color("#3d5147")
 		var x := 414.0 + index * 15.0
+		draw_colored_polygon(PackedVector2Array([Vector2(x, 18), Vector2(x + 5, 24), Vector2(x, 31), Vector2(x - 5, 24)]), color)
