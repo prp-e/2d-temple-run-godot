@@ -69,3 +69,4 @@ kbd { font: inherit; font-weight: 650; }
 .site-footer { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.5rem; justify-content: space-between; border-top: 1px solid var(--line); padding-block: 1.4rem 2rem; color: var(--muted); font-size: .9rem; }
 
 @media (max-width: 760px) {
+  .frame { width: min(100% - 2rem, 76rem); }
