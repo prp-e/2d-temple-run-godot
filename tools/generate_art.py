@@ -167,6 +167,7 @@ for i in range(940):
     colors = ("ad9465", "678154", "536a46") if y < 228 else ("2a3d37", "574b38", "435849", "223932")
     ground.rect(x, y, rng.randrange(1, 11) / 2, rng.choice((.5, 1, 1.5)), rng.choice(colors))
 for x in range(2, 479, 7):
+    if rng.random() < .32:
 ground.save("ground")
 
 log=Canvas(44,30)
