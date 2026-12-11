@@ -259,6 +259,7 @@ func _draw() -> void:
 	if not preview:
 		draw_encounters(sun)
 	draw_actors(sun)
+	draw_foreground(scroll, sun)
 	if not preview:
 		draw_hud()
 	match mode:
