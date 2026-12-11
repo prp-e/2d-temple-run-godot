@@ -150,6 +150,7 @@ func step_run(delta: float) -> void:
 	if elapsed < TUTORIAL_LENGTH:
 		spawn_tutorial()
 	else:
+		spacing -= travel
 	var body := player_bounds()
 	for item in encounters:
 		item.x -= travel
