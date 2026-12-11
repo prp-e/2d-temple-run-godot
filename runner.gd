@@ -291,6 +291,7 @@ func run_speed() -> float:
 	return lerpf(practice_speed, speed_cap(), 1.0 - exp(-chase_time / 105.0))
 
 func speed_cap() -> float:
+	return REDUCED_MAX_SPEED if reduced_motion else MAX_SPEED
 
 func demon_target() -> float:
 	var practice_speed := START_SPEED + TUTORIAL_LENGTH * 0.34
