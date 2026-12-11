@@ -61,6 +61,7 @@ class Canvas:
         png = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header)
         png += chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b"")
         (OUT / f"{name}.png").write_bytes(png)
+
 sky.save("sky")
 
 for layer,base in enumerate((119,136,157)):
