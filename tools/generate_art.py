@@ -100,3 +100,4 @@ log.rect(11,14,13,2,"748b4a")
 log.save("log")
 
 fire=Canvas(36*6,36)
+for f in range(6):
