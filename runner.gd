@@ -120,3 +120,4 @@ func _physics_process(delta: float) -> void:
 	if mode != Mode.PAUSED and mode != Mode.OVER:
 		animation += delta
 	if mode == Mode.RUN:
+		step_run(delta)
