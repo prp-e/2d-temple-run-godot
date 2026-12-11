@@ -86,6 +86,7 @@ func _input(event: InputEvent) -> void:
 		return
 	if event.physical_keycode == KEY_F11:
 		toggle_fullscreen()
+		return
 	match event.physical_keycode:
 		KEY_ENTER, KEY_KP_ENTER:
 			if mode == Mode.TITLE or mode == Mode.OVER:
