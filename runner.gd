@@ -303,3 +303,4 @@ func draw_actors(sun: float) -> void:
 	if pickup_time > 0.0:
 		print_left("+1", Vector2(x + 13.0, foot - 44.0 - (0.24 - pickup_time) * 31.0), 10, GOLD)
 
+func frame(sheet: Texture2D, pos: Vector2, size: Vector2i, column: int, row := 0, tint := Color.WHITE) -> void:
