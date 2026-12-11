@@ -572,7 +572,6 @@ func draw_pause_menu() -> void:
 		if label == "Motion":
 			label = "Motion: Reduced" if reduced_motion else "Motion: Full"
 		draw_rect(bounds, GOLD if selected else Color("#2c413a"))
-	print_center(action, 174, 11, PANEL)
 
 func print_left(value: String, pos: Vector2, size: int, color: Color) -> void:
 	draw_set_transform(pos, 0.0, Vector2.ONE / ART_SCALE)
