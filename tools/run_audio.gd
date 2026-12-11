@@ -31,6 +31,7 @@ func _ready() -> void:
 	var theme := THEME.duplicate() as AudioStreamOggVorbis
 	theme.loop = true
 	music = add_player(theme, -17.0)
+	music.play()
 
 func add_player(stream: AudioStream, volume: float, polyphony := 1) -> AudioStreamPlayer:
 	var player := AudioStreamPlayer.new()
