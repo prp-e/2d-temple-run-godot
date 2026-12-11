@@ -271,7 +271,6 @@ func _draw() -> void:
 			draw_overlay("The spirit caught you", "ENTER   Run again")
 
 func draw_world(scroll: float, sun: float) -> void:
-			draw_rect(Rect2(x, y, 1, 1), Color(0.83, 0.9, 1.0, (0.55 - sun) * 1.6))
 	for layer in range(JUNGLE.size()):
 		var factor: float = [0.09, 0.24, 0.53][layer]
 		wrap_layer(JUNGLE[layer], scroll * factor, jungle_tint)
