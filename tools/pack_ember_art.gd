@@ -29,3 +29,4 @@ func trim(image: Image) -> Image:
 			var pixel := image.get_pixel(x, y)
 			if pixel.a < 0.10:
 				image.set_pixel(x, y, Color.TRANSPARENT)
+			else:
