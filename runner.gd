@@ -191,6 +191,7 @@ func activate_front_option(index: int) -> void:
 			0:
 				toggle_motion()
 			1:
+				toggle_fullscreen()
 
 func pause_run() -> void:
 	mode = Mode.PAUSED
