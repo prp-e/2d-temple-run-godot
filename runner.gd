@@ -20,3 +20,4 @@ const FLOOR := 221.0
 const PLAYER := 133.0
 const DAY_LENGTH := 720.0
 const JUMP_SPEED := 310.0
+const START_SPEED := 108.0
