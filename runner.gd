@@ -239,3 +239,4 @@ func draw_world(scroll: float, sun: float) -> void:
 	var jungle_tint := Color("#476087").lerp(Color.WHITE, sun)
 	draw_texture(SKY, Vector2.ZERO, sky_tint)
 	if sun < 0.55:
+		for index in range(40):
