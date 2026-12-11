@@ -246,3 +246,4 @@ func draw_world(scroll: float, sun: float) -> void:
 	for layer in range(JUNGLE.size()):
 		var factor: float = [0.09, 0.24, 0.53][layer]
 		wrap_layer(JUNGLE[layer], scroll * factor, jungle_tint)
+	wrap_layer(GROUND, scroll, jungle_tint)
