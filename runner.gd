@@ -385,7 +385,6 @@ func wrap_layer(texture: Texture2D, scroll: float, tile: Rect2, tint: Color) -> 
 func draw_encounters(sun: float, interpolation_offset: float) -> void:
 	var tint := Color("#858db7").lerp(Color.WHITE, sun)
 	for item in encounters:
-		var pos := Vector2(floorf(item.x), item.y)
 		match item.kind:
 			Kind.LOG:
 				draw_texture_rect(LOG, Rect2(pos, Vector2(44, 30)), false, tint)
