@@ -52,3 +52,4 @@ for i in range(68):
     sky.rect(x,y,rng.randrange(3,28),1,"a6a57b55")
 sky.save("sky")
 
+for layer,base in enumerate((119,136,157)):
