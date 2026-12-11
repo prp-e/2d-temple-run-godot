@@ -439,6 +439,7 @@ func draw_backdrop(scroll: float, tint: Color) -> void:
 		var previous := posmod(index - 1, FORESTS.size())
 		wrap_layer(FORESTS[previous], parallax + BACKDROP_OFFSETS[previous], tile, tint)
 		tint.a *= smoothstep(0.0, DAWN_BLEND, dawn)
+	wrap_layer(FORESTS[index], parallax + BACKDROP_OFFSETS[index], tile, tint)
 
 func draw_foreground(scroll: float, sun: float) -> void:
 	var tint := Color("#323f5e").lerp(Color("#75816a"), sun)
