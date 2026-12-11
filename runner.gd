@@ -378,6 +378,7 @@ func wrap_layer(texture: Texture2D, scroll: float, tile: Rect2, tint: Color) -> 
 	var step := floori(scroll / tile.size.x)
 	var left := tile.position.x - fposmod(scroll, tile.size.x)
 	for index in range(ceili(float(W) / tile.size.x) + 1):
+		var x := left + index * tile.size.x
 		var width := tile.size.x if (step + index) % 2 == 0 else -tile.size.x
 		draw_texture_rect(texture, Rect2(x, tile.position.y, width, tile.size.y), false, tint)
 
