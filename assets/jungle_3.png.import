@@ -18,3 +18,4 @@ dest_files=["res://.godot/imported/jungle_3.png-f29d16287969b1f1feaa1e6eff6498d8
 compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
+compress/uastc_level=0
