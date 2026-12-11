@@ -68,6 +68,7 @@ var last_kind := -1
 var repeat_count := 0
 var tutorial_wave := 0
 var previous_distance := 0.0
+var previous_foot := FLOOR
 
 func _ready() -> void:
 	rng.randomize()
