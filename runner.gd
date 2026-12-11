@@ -310,3 +310,4 @@ func frame(sheet: Texture2D, pos: Vector2, size: Vector2i, column: int, row := 0
 func draw_hud() -> void:
 	draw_rect(Rect2(10, 9, 460, 33), Color("#122321ec"))
 	draw_line(Vector2(10, 42), Vector2(470, 42), Color("#61745a"))
+	print_left("DISTANCE", Vector2(20, 21), 8, FADED)
