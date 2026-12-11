@@ -237,6 +237,7 @@ func _process(delta: float) -> void:
 	queue_redraw()
 
 func fire_proximity() -> float:
+	var closest := 125.0
 
 func step_run(delta: float) -> void:
 	previous_distance = distance
