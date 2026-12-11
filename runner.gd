@@ -295,6 +295,7 @@ func speed_cap() -> float:
 
 func demon_target() -> float:
 	var practice_speed := START_SPEED + TUTORIAL_LENGTH * 0.34
+	var lead := clampf((run_speed() - practice_speed) / (speed_cap() - practice_speed), 0.0, 1.0)
 	return lerpf(7.0, -135.0, lead) + (3 - health) * 18.0
 
 func spawn_tutorial() -> void:
