@@ -16,3 +16,4 @@ dest_files=["res://.godot/imported/ferns.png-0961dfff0c893a9a38156debb2ae393e.ct
 [params]
 
 compress/mode=0
+compress/high_quality=false
