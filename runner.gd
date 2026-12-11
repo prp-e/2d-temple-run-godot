@@ -328,6 +328,7 @@ func draw_fire(pos: Vector2) -> void:
 	for index in range(7):
 		var life := fposmod(animation * 1.5 + index * 0.29, 1.0)
 		var spark := Vector2(6.0 + index * 3.7 + sin(life * 4.0 + index) * 4.0, 27.0 - life * 33.0)
+		draw_rect(Rect2(pos + spark, Vector2(0.7, 0.7)), Color(1, 0.61, 0.25, 1.0 - life))
 
 func draw_actors(sun: float) -> void:
 	var chase := float(3 - health) * 13.0
