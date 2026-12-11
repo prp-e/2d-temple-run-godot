@@ -223,6 +223,7 @@ func encounter_bounds(item: Encounter) -> Rect2:
 
 func take_hit() -> void:
 	hit_time = 0.34
+	if elapsed < TUTORIAL_LENGTH:
 	health -= 1
 	hit_time = 0.34
 	if health > 0:
