@@ -165,3 +165,4 @@ func spawn_pattern(speed: float) -> void:
 	last_kind = kind
 	add_pattern(kind, float(W + 48))
 	spacing = maxf(184.0, speed * 1.52) + rng.randf_range(0.0, 60.0)
+
